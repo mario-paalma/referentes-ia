@@ -1,0 +1,278 @@
+{
+ "updated": "2026-12-13",
+ "channels": [
+  {
+   "c": "Instagram y TikTok",
+   "n": "Colton Dean",
+   "h": "@colton.ai.dean",
+   "d": "Tutoriales cortos de Claude para trabajar, en inglés.",
+   "l": [
+    [
+     "Instagram",
+     "https://www.instagram.com/colton.ai.dean"
+    ]
+   ]
+  },
+  {
+   "c": "Instagram y TikTok",
+   "n": "AI with Remy",
+   "h": "@aiwithremy",
+   "d": "IA práctica para emprendedores, montajes de Claude listos para copiar.",
+   "l": [
+    [
+     "Instagram",
+     "https://www.instagram.com/aiwithremy"
+    ],
+    [
+     "X",
+     "https://x.com/aiwithremy"
+    ]
+   ]
+  },
+  {
+   "c": "Instagram y TikTok",
+   "n": "Cat",
+   "h": "@askcatgpt",
+   "d": "Prueba Claude y herramientas nuevas sin rodeos.",
+   "l": [
+    [
+     "Instagram",
+     "https://www.instagram.com/askcatgpt"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@askcatgpt"
+    ]
+   ]
+  },
+  {
+   "c": "Instagram y TikTok",
+   "n": "Aarón González",
+   "h": "@aaroon.gonzaleez",
+   "d": "IA y finanzas en español.",
+   "l": [
+    [
+     "Instagram",
+     "https://www.instagram.com/aaroon.gonzaleez"
+    ]
+   ]
+  },
+  {
+   "c": "YouTube",
+   "n": "Theo - t3.gg",
+   "h": "@theo",
+   "d": "Lo técnico: prueba cada modelo nuevo y dice si merece la pena.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@theo"
+    ]
+   ],
+   "yt": "UCbRP3c757lWg9M-U7TyEkXA"
+  },
+  {
+   "c": "YouTube",
+   "n": "Will Phillips",
+   "h": "@willphillipsclips",
+   "d": "Fundadores que montaron empresas con IA, con cifras.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@willphillipsclips"
+    ]
+   ],
+   "yt": "UCefxh9MfWURhoW4g7zXiTCQ"
+  },
+  {
+   "c": "YouTube",
+   "n": "Garret Flower",
+   "h": "@Garretflower",
+   "d": "Vendió su empresa apostando por la IA y lo cuenta desde dentro.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@Garretflower"
+    ]
+   ],
+   "yt": "UCuyIbwg4OA1WFiyPr5BnYvw"
+  },
+  {
+   "c": "Podcasts",
+   "n": "Cheeky Pint",
+   "h": "@CheekyPint",
+   "d": "John Collison (Stripe) entrevista a quienes dirigen la IA.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@CheekyPint"
+    ],
+    [
+     "Spotify",
+     "https://open.spotify.com/show/2IHbGJJMpiFoz5YrvRfTFw"
+    ],
+    [
+     "Apple Podcasts",
+     "https://podcasts.apple.com/us/podcast/cheeky-pint/id1821055332"
+    ]
+   ],
+   "yt": "UCXi7Hg2nSB40ujzM2CMtF-Q"
+  },
+  {
+   "c": "Podcasts",
+   "n": "The Startup Ideas Podcast",
+   "h": "@GregIsenberg",
+   "d": "Greg Isenberg: ideas de negocio con IA que se pueden montar hoy.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@GregIsenberg"
+    ],
+    [
+     "Apple Podcasts",
+     "https://podcasts.apple.com/us/podcast/the-startup-ideas-podcast/id1593424985"
+    ]
+   ],
+   "yt": "UCPjNBjflYl0-HQtUvOx0Ibw"
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Andrej Karpathy",
+   "h": "@karpathy",
+   "d": "Ex Tesla y OpenAI; explica la IA a fondo.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@AndrejKarpathy"
+    ],
+    [
+     "X",
+     "https://x.com/karpathy"
+    ]
+   ],
+   "yt": "UCXUPKJO5MZQN11PqgIvyuvQ"
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Boris Cherny",
+   "h": "@bcherny",
+   "d": "Creador de Claude Code.",
+   "l": [
+    [
+     "X",
+     "https://x.com/bcherny"
+    ]
+   ]
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Greg Brockman",
+   "h": "@gdb",
+   "d": "Cofundador de OpenAI; novedades de ChatGPT y Codex.",
+   "l": [
+    [
+     "X",
+     "https://x.com/gdb"
+    ]
+   ]
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Greg Isenberg",
+   "h": "@gregisenberg",
+   "d": "Ideas de negocio con IA, casi a diario.",
+   "l": [
+    [
+     "X",
+     "https://x.com/gregisenberg"
+    ]
+   ]
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Pieter Levels",
+   "h": "@levelsio",
+   "d": "Construye negocios con IA en público, con cifras reales.",
+   "l": [
+    [
+     "X",
+     "https://x.com/levelsio"
+    ]
+   ]
+  },
+  {
+   "c": "X (Twitter)",
+   "n": "Carlos Santana · DotCSV",
+   "h": "@DotCSV",
+   "d": "Divulgador de IA en español.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@DotCSV"
+    ],
+    [
+     "X",
+     "https://x.com/DotCSV"
+    ]
+   ],
+   "yt": "UCy5znSnfMsDwaLlROnZ7Qbg"
+  },
+  {
+   "c": "El autor de la guía",
+   "n": "Gonzalo López",
+   "h": "@gonzalo_lopezg",
+   "d": "Filtra el ruido de la IA y se queda con lo que sirve.",
+   "l": [
+    [
+     "Instagram",
+     "https://www.instagram.com/gonzalo_lopezg"
+    ],
+    [
+     "TikTok",
+     "https://www.tiktok.com/@gonzalo_lopezg"
+    ]
+   ]
+  },
+  {
+   "c": "Sugeridos",
+   "n": "Two Minute Papers",
+   "h": "@TwoMinutePapers",
+   "d": "Resúmenes cortos y visuales de investigación reciente en IA y gráficos.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@TwoMinutePapers"
+    ]
+   ],
+   "yt": "UCbfYPyITQ-7l4upoX8nvctg",
+   "sug": true
+  },
+  {
+   "c": "Sugeridos",
+   "n": "AI Explained",
+   "h": "@aiexplained-official",
+   "d": "Análisis de los modelos y noticias de IA más recientes.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@aiexplained-official"
+    ]
+   ],
+   "yt": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "sug": true
+  },
+  {
+   "c": "Sugeridos",
+   "n": "3Blue1Brown",
+   "h": "@3blue1brown",
+   "d": "Matemáticas explicadas visualmente, incluidas redes neuronales.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@3blue1brown"
+    ]
+   ],
+   "yt": "UCYO_jab_esuFRV4b17AJtAw",
+   "sug": true
+  }
+ ]
+}
