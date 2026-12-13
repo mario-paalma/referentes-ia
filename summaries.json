@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:02:39Z",
+ "updated": "2026-12-13T18:54:57Z",
  "items": {
   "pndtetTCyR0": {
    "t": "Be 10x more ambitious to get the most out of GPT-6.3 Astra",
@@ -278,12 +278,224 @@
    "f": "short",
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
+  },
+  "Xiz47XgrRCU": {
+   "t": "How to scale creator programs",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-08T21:00:08+00:00",
+   "s": "Short del episodio con Victor Guo (Composio) sobre cómo escalar un programa de creadores para ganar distribución con vídeos cortos.",
+   "p": [
+    "Más de 100 creadores y 20.000 vídeos con un CPM aproximado de 1 $",
+    "Muchos creadores con 10% de acierto rinden más que uno solo excelente"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "VdBshOWDRFc": {
+   "t": "Take a proven format to a new niche",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-08T18:00:14+00:00",
+   "s": "Short con Victor Guo (Composio): llevar un formato de vídeo que ya funciona a un nicho nuevo para aprovechar demanda sin competencia.",
+   "p": [
+    "Copiar formatos probados de otros nichos reduce el riesgo",
+    "Los formatos caducan cuando llegan los imitadores: la rapidez importa"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "Kp_RD-ceai8": {
+   "t": "La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?",
+   "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
+   "at": "2026-12-08T15:44:06+00:00",
+   "s": "DotCSV analiza por qué en 2026 es cada vez más difícil supervisar el razonamiento de los modelos de IA y por qué investigadores de grandes laboratorios llegaron a pedir frenar el desarrollo en septiembre.",
+   "p": [
+    "Riesgo clave: perder la capacidad de monitorizar el razonamiento de la IA",
+    "Investigadores de grandes compañías pidieron frenar el desarrollo",
+    "Vídeo de divulgación promovido por un programa de Cuatroochenta"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "b-KMSH-P6RM": {
+   "t": "Dominate Content through Scale",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-08T15:00:26+00:00",
+   "s": "Short con Victor Guo (Composio) sobre dominar un formato de contenido a base de volumen mediante una red amplia de creadores.",
+   "p": [
+    "Escalar un formato con muchos creadores en lugar de apostar por uno",
+    "Composio superó 350 millones de vistas orgánicas con este enfoque"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "9cAkSBXcPUk": {
+   "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "ch": "UCbfYPyITQ-7l4upoX8nvctg",
+   "at": "2026-12-08T14:23:44+00:00",
+   "s": "Two Minute Papers presenta Qwen 4 35B (A3B), modelo abierto y gratuito en Hugging Face, y repasa demos de usuarios que lo ejecutan en local para defender que compite con servicios de pago.",
+   "p": [
+    "Qwen 4 35B-A3B: modelo abierto con pocos parámetros activos",
+    "Disponible gratis en Hugging Face y ejecutable en local",
+    "Ejemplos de la comunidad en X como prueba de sus capacidades"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "z2m8RI1upl4": {
+   "t": "GPT-6.2 Is Destroying Your Codebase",
+   "ch": "UCbRP3c757lWg9M-U7TyEkXA",
+   "at": "2026-12-08T09:35:01+00:00",
+   "s": "Theo critica que GPT-6.2 (variantes Sol y Astra) sobrediseña las tareas de programación, añadiendo complejidad innecesaria al código, y explica por qué le parece un problema serio para los proyectos reales.",
+   "p": [
+    "GPT-6.2 Sol y Astra tienden a sobreingeniería en el código",
+    "La complejidad añadida empeora la mantenibilidad del proyecto"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "C-3FZyneo60": {
+   "t": "Six of ten US airlines will lose money this year",
+   "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+   "at": "2026-12-07T19:00:13+00:00",
+   "s": "Short de Cheeky Pint (Stripe) con el dato de que seis de cada diez aerolíneas de EE. UU. perderán dinero este año.",
+   "p": [
+    "Seis de diez aerolíneas estadounidenses en pérdidas este año"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "_EoL9DN3Bx8": {
+   "t": "How to go viral (without getting lucky)",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-07T17:00:03+00:00",
+   "s": "Victor Guo, jefe de crecimiento de Composio, explica cómo logró más de 350 millones de vistas orgánicas y un millón de usuarios con creadores de vídeo corto y flujos con Claude y Composio para detectar formatos, editar y medir.",
+   "p": [
+    "Viralidad como oferta y demanda: formatos con mucha demanda y poca oferta",
+    "Outlier: vídeo con muchas vistas respecto a los seguidores del creador",
+    "Claude como editor de vídeo y panel diario de crecimiento",
+    "Programa de 100+ creadores con CPM cercano a 1 $"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "S402tNrNeg4": {
+   "t": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "at": "2026-12-07T15:40:40+00:00",
+   "s": "AI Explained repasa cómo la NSA empieza a pausar modelos frontera, la propuesta de Anthropic y el nuevo ensayo de Dario Amodei, una jugada de OpenAI y filtraciones de The Information sobre lo impredecible del futuro próximo.",
+   "p": [
+    "La NSA puede pausar modelos frontera y estudia limitar la criptografía con IA",
+    "Debate sobre un tope a la superinteligencia y mecanismos de control",
+    "Resultados internos sugieren que no hay muro en el progreso"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "4YY7JWKwFzc": {
+   "t": "Applying to jobs, save this video",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-06T23:59:09+00:00",
+   "s": "Short de The Startup Ideas Podcast con consejos para buscar empleo; el vídeo no incluye descripción, así que el detalle no está disponible.",
+   "p": [
+    "Consejos para quien está aplicando a trabajos"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "fx0EVeUiGYc": {
+   "t": "I Built 5 AI Employees to Run My Company",
+   "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
+   "at": "2026-12-06T20:10:33+00:00",
+   "s": "Garret Flower (Immensity) presenta cinco 'delegados', empleados de IA orientados a resultados: finanzas, ventas, legal, consultoría y marketing, con las herramientas que usan y el caso de un promotor inmobiliario de Nueva York.",
+   "p": [
+    "Finanzas: facturas y gastos con acceso de lectura a Xero o QuickBooks",
+    "Ventas: prospección por ICP y gestión de HubSpot, Salesforce o Zoho",
+    "Legal: revisión de contratos, DPAs y MSAs",
+    "Enfoque por objetivos en lugar de prompts; vídeo con promoción propia"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "ZlUt8FD-G9I": {
+   "t": "Upgrade your Voice Agents with Decision Models",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-06T15:00:08+00:00",
+   "s": "Short sobre mejorar agentes de voz con modelos de decisión, ligado a la clase del podcast sobre IA de voz con Gemini 3.8 Live de Google.",
+   "p": [
+    "Agentes de voz con Gemini 3.8 Live",
+    "Respuestas en menos de un segundo y llamadas baratas"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "DkNUoPbqdQ4": {
+   "t": "Your prompts should feel delusional",
+   "ch": "UCbRP3c757lWg9M-U7TyEkXA",
+   "at": "2026-12-05T19:50:15+00:00",
+   "s": "Theo defiende que hay que pedir a los agentes de programación tareas que parecen imposibles, porque han mejorado tanto que limitarse a encargos modestos desaprovecha su capacidad.",
+   "p": [
+    "Los agentes de código ya resuelven tareas antes impensables",
+    "Pedir objetivos ambiciosos en lugar de pasos pequeños"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "4fKew5K9Ez0": {
+   "t": "Give our customers seats or we cut you off",
+   "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+   "at": "2026-12-05T19:00:05+00:00",
+   "s": "Short de Cheeky Pint (Stripe) sobre una empresa que exige licencias para sus clientes bajo amenaza de cortar el acceso, a partir del título.",
+   "p": [
+    "Tensiones entre plataformas por licencias de usuario"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "308BzMT3-IM": {
+   "t": "24h Inside a Silicon Valley AI Startup That Raised $35M to Automate Website Testing using AI Agents",
+   "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
+   "at": "2026-12-05T16:36:02+00:00",
+   "s": "Will Phillips pasa un día en Coframe, startup de San Francisco que ha levantado 35 M$ (serie A con Khosla) y usa agentes de IA para generar variantes web, hacer tests A/B y personalizar páginas, con demo de su agente Jarvis.",
+   "p": [
+    "Jarvis analiza competidores y propone diez experimentos sobre la web de Chase",
+    "Su valor: saber qué probar y a quién mostrar cada versión",
+    "Retos de aprobaciones y seguridad al dejar que la IA cambie webs"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
+  },
+  "eDEnojjSnS0": {
+   "t": "How to know if your flight has Starlink",
+   "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+   "at": "2026-12-03T19:00:25+00:00",
+   "s": "Short de Cheeky Pint (Stripe) sobre cómo saber si un vuelo tendrá wifi de Starlink.",
+   "p": [
+    "Cómo comprobar si tu vuelo ofrece conexión Starlink"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-13T18:54:57Z"
   }
  },
  "last_run": {
   "ok": true,
-  "nuevos": 20,
-  "pendientes": 16,
-  "notas": "WebFetch a youtubetotranscript.com bloqueado (permiso no concedido en ejecución desatendida): todos los resúmenes basados en título y descripción."
+  "nuevos": 16,
+  "pendientes": 0,
+  "notas": "WebFetch a youtubetotranscript.com bloqueado (permiso no concedido en ejecución desatendida): resúmenes basados en título y descripción."
  }
 }
