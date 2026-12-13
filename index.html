@@ -239,8 +239,9 @@ function parse(xml,p){const d=new DOMParser().parseFromString(xml,'text/xml');
 async function refresh(){if(busy)return;busy=true;if(tab==0)render(true);
  try{const c=JSON.parse(await get(RAW+'channels.json?t='+Date.now()));if(valid(c)){data=c;save('ch',c)}}catch(e){}
  try{const s=JSON.parse(await get(RAW+'summaries.json?t='+Date.now()));if(isObj(s.items)){SUM=s.items;save('sum',SUM)}}catch(e){}
+ let bk={};try{const j=JSON.parse(await get(RAW+'videos.json?t='+Date.now()));for(const v of j.videos||[]){const o={id:v.id,t:v.t,at:Date.parse(v.at),ch:v.ch,tx:clean(v.tx),vw:+v.vw||0,sh:!!v.sh};if(/^[\w-]{6,20}$/.test(o.id)&&o.at)(bk[v.ch]=bk[v.ch]||[]).push(o)}}catch(e){}
  failed=0;const chs=data.channels.filter(p=>/^UC[\w-]{22}$/.test(p.yt));
- const got=await Promise.all(chs.map(async p=>{try{const v=parse(await get('https://www.youtube.com/feeds/videos.xml?channel_id='+p.yt),p);if(!v.length)throw 0;return v}catch(e){failed++;return vids.filter(v=>v.ch==p.yt)}}));
+ const got=await Promise.all(chs.map(async p=>{try{const v=parse(await get('https://www.youtube.com/feeds/videos.xml?channel_id='+p.yt),p);if(!v.length)throw 0;return v}catch(e){if(bk[p.yt])return bk[p.yt];failed++;return vids.filter(v=>v.ch==p.yt)}}));
  vids=got.flat();save('vids',vids);if(failed<chs.length){last=Date.now();save('last',last)}busy=false;rebuild();render(true)}
 
 /* ---------- Utilidades de interfaz ---------- */
