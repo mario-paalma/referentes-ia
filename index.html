@@ -18,14 +18,20 @@ h3{font-size:16px;line-height:1.35}.h{color:#6f6e89;font-size:13px;overflow-wrap
 .vote button.on{background:#17162b;color:#fff}
 .d{color:#3d3c56;font-size:14px;line-height:1.45;margin:10px 0 12px}
 .ls{display:flex;gap:8px;flex-wrap:wrap}.ls a{font-size:13px;font-weight:600;padding:8px 13px;border-radius:10px;background:#f0effa}
+.why{color:#5b3fe0;font-size:12px;margin-top:6px}
+.sheet{position:fixed;inset:0;background:rgba(23,22,43,.45);display:flex;align-items:flex-end;z-index:5}.sheet[hidden]{display:none}
+.panel{background:#f6f6fb;border-radius:22px 22px 0 0;width:100%;max-width:640px;margin:auto auto 0;max-height:85vh;overflow:auto;padding:18px 16px 24px}
+.row{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #e6e5f1;border-radius:14px;padding:8px;margin-top:8px}.row img{width:104px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#e9e8f4;flex:none}.row h3{font-size:14px}
+.wide{width:100%;border:0;background:#17162b;color:#fff;border-radius:12px;padding:13px;margin-top:14px}
+#topics{margin-bottom:12px}#topics[hidden]{display:none}
 .msg{text-align:center;color:#6f6e89;padding:36px 12px;font-size:14px;line-height:1.5}
 nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e6e5f1;display:flex}
 nav button{flex:1;border:0;background:none;padding:18px;font-size:15px;color:#8a89a3}nav button.on{color:#6a4cf0;font-weight:700}
 </style></head><body>
-<header><div><h1 id="t">Novedades</h1><p class="sub" id="st"></p></div><button id="ref">Actualizar</button></header>
+<header><div><h1 id="t">Para ti</h1><p class="sub" id="st"></p></div><button id="ref">Actualizar</button></header>
 <div id="tools" hidden><input id="q" type="search" placeholder="Buscar nombre, @usuario o tema…"><div class="chips" id="chips"></div></div>
-<main id="m"></main>
-<nav><button id="n0" class="on">Novedades</button><button id="n1">Canales</button></nav>
+<div class="chips" id="topics"></div><main id="m"></main><div class="sheet" id="sh" hidden><div class="panel" id="p"></div></div>
+<nav><button id="n0" class="on">Para ti</button><button id="n1">Vistos</button><button id="n2">Canales</button></nav>
 <script>
 const BUNDLED={"updated": "2026-12-13", "channels": [{"c": "Instagram y TikTok", "n": "Colton Dean", "h": "@colton.ai.dean", "d": "Tutoriales cortos de Claude para trabajar, en inglés.", "l": [["Instagram", "https://www.instagram.com/colton.ai.dean"]]}, {"c": "Instagram y TikTok", "n": "AI with Remy", "h": "@aiwithremy", "d": "IA práctica para emprendedores, montajes de Claude listos para copiar.", "l": [["Instagram", "https://www.instagram.com/aiwithremy"], ["X", "https://x.com/aiwithremy"]]}, {"c": "Instagram y TikTok", "n": "Cat", "h": "@askcatgpt", "d": "Prueba Claude y herramientas nuevas sin rodeos.", "l": [["Instagram", "https://www.instagram.com/askcatgpt"], ["TikTok", "https://www.tiktok.com/@askcatgpt"]]}, {"c": "Instagram y TikTok", "n": "Aarón González", "h": "@aaroon.gonzaleez", "d": "IA y finanzas en español.", "l": [["Instagram", "https://www.instagram.com/aaroon.gonzaleez"]]}, {"c": "YouTube", "n": "Theo - t3.gg", "h": "@theo", "d": "Lo técnico: prueba cada modelo nuevo y dice si merece la pena.", "l": [["YouTube", "https://www.youtube.com/@theo"]], "yt": "UCbRP3c757lWg9M-U7TyEkXA"}, {"c": "YouTube", "n": "Will Phillips", "h": "@willphillipsclips", "d": "Fundadores que montaron empresas con IA, con cifras.", "l": [["YouTube", "https://www.youtube.com/@willphillipsclips"]], "yt": "UCefxh9MfWURhoW4g7zXiTCQ"}, {"c": "YouTube", "n": "Garret Flower", "h": "@Garretflower", "d": "Vendió su empresa apostando por la IA y lo cuenta desde dentro.", "l": [["YouTube", "https://www.youtube.com/@Garretflower"]], "yt": "UCuyIbwg4OA1WFiyPr5BnYvw"}, {"c": "Podcasts", "n": "Cheeky Pint", "h": "@CheekyPint", "d": "John Collison (Stripe) entrevista a quienes dirigen la IA.", "l": [["YouTube", "https://www.youtube.com/@CheekyPint"], ["Spotify", "https://open.spotify.com/show/2IHbGJJMpiFoz5YrvRfTFw"], ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/cheeky-pint/id1821055332"]], "yt": "UCXi7Hg2nSB40ujzM2CMtF-Q"}, {"c": "Podcasts", "n": "The Startup Ideas Podcast", "h": "@GregIsenberg", "d": "Greg Isenberg: ideas de negocio con IA que se pueden montar hoy.", "l": [["YouTube", "https://www.youtube.com/@GregIsenberg"], ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/the-startup-ideas-podcast/id1593424985"]], "yt": "UCPjNBjflYl0-HQtUvOx0Ibw"}, {"c": "X (Twitter)", "n": "Andrej Karpathy", "h": "@karpathy", "d": "Ex Tesla y OpenAI; explica la IA a fondo.", "l": [["YouTube", "https://www.youtube.com/@AndrejKarpathy"], ["X", "https://x.com/karpathy"]], "yt": "UCXUPKJO5MZQN11PqgIvyuvQ"}, {"c": "X (Twitter)", "n": "Boris Cherny", "h": "@bcherny", "d": "Creador de Claude Code.", "l": [["X", "https://x.com/bcherny"]]}, {"c": "X (Twitter)", "n": "Greg Brockman", "h": "@gdb", "d": "Cofundador de OpenAI; novedades de ChatGPT y Codex.", "l": [["X", "https://x.com/gdb"]]}, {"c": "X (Twitter)", "n": "Greg Isenberg", "h": "@gregisenberg", "d": "Ideas de negocio con IA, casi a diario.", "l": [["X", "https://x.com/gregisenberg"]]}, {"c": "X (Twitter)", "n": "Pieter Levels", "h": "@levelsio", "d": "Construye negocios con IA en público, con cifras reales.", "l": [["X", "https://x.com/levelsio"]]}, {"c": "X (Twitter)", "n": "Carlos Santana · DotCSV", "h": "@DotCSV", "d": "Divulgador de IA en español.", "l": [["YouTube", "https://www.youtube.com/@DotCSV"], ["X", "https://x.com/DotCSV"]], "yt": "UCy5znSnfMsDwaLlROnZ7Qbg"}, {"c": "El autor de la guía", "n": "Gonzalo López", "h": "@gonzalo_lopezg", "d": "Filtra el ruido de la IA y se queda con lo que sirve.", "l": [["Instagram", "https://www.instagram.com/gonzalo_lopezg"], ["TikTok", "https://www.tiktok.com/@gonzalo_lopezg"]]}, {"c": "Sugeridos", "n": "Two Minute Papers", "h": "@TwoMinutePapers", "d": "Resúmenes cortos y visuales de investigación reciente en IA y gráficos.", "l": [["YouTube", "https://www.youtube.com/@TwoMinutePapers"]], "yt": "UCbfYPyITQ-7l4upoX8nvctg", "sug": true}, {"c": "Sugeridos", "n": "AI Explained", "h": "@aiexplained-official", "d": "Análisis de los modelos y noticias de IA más recientes.", "l": [["YouTube", "https://www.youtube.com/@aiexplained-official"]], "yt": "UCNJ1Ymd5yFuUPtn21xtRbbw", "sug": true}, {"c": "Sugeridos", "n": "3Blue1Brown", "h": "@3blue1brown", "d": "Matemáticas explicadas visualmente, incluidas redes neuronales.", "l": [["YouTube", "https://www.youtube.com/@3blue1brown"]], "yt": "UCYO_jab_esuFRV4b17AJtAw", "sug": true}]};
 const RAW='https://raw.githubusercontent.com/mario-paalma/referentes-ia/main/';
@@ -33,46 +39,113 @@ const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){re
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const valid=c=>c&&Array.isArray(c.channels)&&c.channels.length>0&&c.channels.every(p=>p&&typeof p.n=='string'&&Array.isArray(p.l));
 let data=load('ch',null);if(!valid(data)||data.updated<BUNDLED.updated)data=BUNDLED;
-let vids=load('vids',[]),votes=load('votes',{}),tab=0,f='Todos',busy=false,failed=0,last=0;
+let vids=load('vids',[]),hist=load('hist',null),topic='Todo',tab=0,f='Todos',busy=false,failed=0,last=0;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const url=u=>/^https:\/\//.test(u)?esc(u):'#';
+/* Recomendador: similitud TF-IDF (título + descripción) + temas + canal + actualidad, con diversidad */
+const TOPICS={'Agentes':/\bagent(s|es|ic)?\b|\bmcp\b|harness|automati|workflow/,
+'Programar con IA':/\bcod(e|ing)\b|claude code|codex|cursor|program|developer|repo\b|github/,
+'Modelos':/\bgpt|\bclaude\b|opus|sonnet|gemini|astra|llama|qwen|deepseek|\bmodels?\b|modelos?\b|benchmark/,
+'IA local':/open.?source|open.?weights|\blocal\b|ollama|\bgpus?\b|hugging|c[oó]digo abierto/,
+'Robótica y visión':/robot|humanoid|\bvision\b|visi[oó]n|self.driving|physics|simulat/,
+'Investigación':/\bpaper|research|investigaci|breakthrough|\bproof\b|scien|deepmind/,
+'Negocio':/startup|business|negocio|founder|revenue|marketing|money|compan|empresa/,
+'Fundamentos':/neural network|transformer|math|matem[aá]t|from scratch|desde cero|explicad|tutorial|course|curso/};
+const STOP=new Set('the and for you your with this that from have just what how why are was will can all new now not but its his her they them their about into than then more most some out one get got make made use using here there when which who does doing over also very much been were has had our these those video videos channel subscribe follow sponsor check link links thanks today watch join free para como con que los las una uno del por este esta esto pero mas sin sobre entre cuando donde desde hasta todo toda nos sus son ser hay muy canal suscribete enlace gracias hoy'.split(' '));
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function clean(d){return String(d||'').split('\n').filter(l=>!/sponsor|patreon|sign up|discount|coupon|promo|subscribe|follow me|newsletter|affiliate|patrocin|suscr|❤/i.test(l)).join(' ').replace(/https?:\/\/\S+/g,' ').replace(/\s+/g,' ').trim().slice(0,400)}
+const toks=s=>norm(s).split(/[^a-z0-9]+/).filter(w=>(w.length>2||w=='ai'||w=='ia')&&!STOP.has(w)&&!/^\d+$/.test(w));
+const topicsOf=v=>{const s=(v.t+' '+(v.tx||'')).toLowerCase(),t=(v.t||'').toLowerCase();const hit=Object.keys(TOPICS).filter(k=>TOPICS[k].test(t));return hit.length?hit:Object.keys(TOPICS).filter(k=>TOPICS[k].test(s)).slice(0,2)};
+function buildModel(docs){const df={},seen=new Set(),all=[];
+ for(const v of docs){if(seen.has(v.id))continue;seen.add(v.id);const tf={};for(const w of toks(v.t))tf[w]=(tf[w]||0)+3;for(const w of toks(v.tx||''))tf[w]=(tf[w]||0)+1;all.push([v,tf]);for(const w in tf)df[w]=(df[w]||0)+1}
+ const vec={},top={},N=all.length;
+ for(const[v,tf]of all){const x={};let n=0;for(const w in tf){const val=(1+Math.log(tf[w]))*Math.log((N+1)/(df[w]+.5));x[w]=val;n+=val*val}n=Math.sqrt(n)||1;for(const w in x)x[w]/=n;vec[v.id]=x;top[v.id]=topicsOf(v)}
+ return{vec,top}}
+function cos(a,b){let s=0;for(const w in a)if(b[w])s+=a[w]*b[w];return s}
+function sim(m,a,b){const ta=m.top[a.id]||[],tb=m.top[b.id]||[],i=ta.filter(x=>tb.includes(x)).length,u=ta.length+tb.length-i;return .65*cos(m.vec[a.id]||{},m.vec[b.id]||{})+.35*(u?i/u:0)}
+const weight=h=>h.r==1?1:h.r==-1?-1:h.seen?.25:0;
+function profile(m,hist){const list=Object.values(hist),now=Date.now(),ch={},tp={},liked=[],bad=[];
+ for(const h of list){const w=weight(h)*Math.pow(.5,(now-(h.ts||now))/(90*864e5));if(!w)continue;
+  const c=ch[h.ch]||(ch[h.ch]=[0,0]);c[0]+=w;c[1]+=Math.abs(w);
+  for(const t of m.top[h.id]||[]){const x=tp[t]||(tp[t]=[0,0]);x[0]+=w;x[1]+=Math.abs(w)}
+  if(h.r==1)liked.push(h);if(h.r==-1)bad.push(h)}
+ const sm=o=>k=>o[k]?o[k][0]/(o[k][1]+2):0;
+ return{ch:sm(ch),tp:sm(tp),liked,bad}}
+function scoreOne(m,P,v){const age=(Date.now()-v.at)/864e5,fresh=Math.pow(.5,age/10);
+ let best=null,bs=0;for(const h of P.liked){const s=sim(m,v,h);if(s>bs){bs=s;best=h}}
+ let neg=0;for(const h of P.bad)neg=Math.max(neg,sim(m,v,h));
+ const tps=m.top[v.id]||[],ta=tps.length?tps.reduce((a,t)=>a+P.tp(t),0)/tps.length:0,ca=P.ch(v.ch);
+ const s=1.0*fresh+1.6*bs-1.2*neg+1.0*ta+1.0*ca;
+ let why='';if(best&&bs>.22)why='Porque te gustó «'+(best.t.length>48?best.t.slice(0,47)+'…':best.t)+'»';else if(ta>.15)why='Te suele interesar: '+tps.reduce((a,b)=>P.tp(b)>P.tp(a)?b:a);else if(ca>.15)why='Canal que valoras';else if(age<3)why='Recién publicado';
+ return{v,s,why}}
+/* orden final: penaliza repetir canal o vídeos casi iguales y reserva 1 de cada 6 huecos para explorar */
+function recommend(m,hist,pool,n){const P=profile(m,hist);let c=pool.filter(v=>!hist[v.id]).map(v=>scoreOne(m,P,v));const out=[];
+ const unknown=x=>!Object.values(hist).some(h=>h.ch==x.v.ch);
+ while(c.length&&out.length<n){const explore=(P.liked.length+P.bad.length)>2&&out.length%6==5&&c.some(unknown);
+  let bi=-1,bv=-1e9;c.forEach((x,i)=>{if(explore&&!unknown(x))return;
+   const same=out.filter(o=>o.v.ch==x.v.ch).length,dup=out.slice(-5).reduce((a,o)=>Math.max(a,sim(m,x.v,o.v)),0);
+   const val=(explore?Math.pow(.5,(Date.now()-x.v.at)/864e5/10):x.s)-.45*same-.5*dup;if(val>bv){bv=val;bi=i}});
+  const x=c.splice(bi,1)[0];if(explore)x.why='Para descubrir algo distinto';out.push(x)}
+ return out}
+function similar(m,hist,pool,ref,n){return pool.filter(v=>v.id!=ref.id&&!hist[v.id]).map(v=>({v,s:sim(m,v,ref)+.05*Math.pow(.5,(Date.now()-v.at)/864e5/30)})).filter(x=>x.s>.08).sort((a,b)=>b.s-a.s).slice(0,n)}
+
+if(!hist){hist={};const old=load('votes',{});for(const id in old){const o=old[id];hist[id]={id,ch:o.ch,t:o.t,r:o.v,seen:o.v==1,ts:Date.now(),at:Date.now()}}save('hist',hist)}
+let MODEL={vec:{},top:{}};const rebuild=()=>{MODEL=buildModel([...vids,...Object.values(hist)])};
 const $=id=>document.getElementById(id);
 const wait={};let seq=0;
 window.onNativo=(id,ok,body)=>{const w=wait[id];if(w){delete wait[id];ok?w[0](body):w[1](Error('red'))}};
 function get(u){return new Promise((res,rej)=>{if(window.Nativo){const id=++seq;wait[id]=[res,rej];Nativo.get(u,id)}else fetch(u).then(r=>r.ok?r.text():Promise.reject()).then(res,rej)})}
 function parse(xml,p){const d=new DOMParser().parseFromString(xml,'text/xml');
-return [...d.getElementsByTagName('entry')].slice(0,10).map(e=>{const g=t=>e.getElementsByTagName(t)[0];
-return{id:g('yt:videoId')?.textContent,t:g('title')?.textContent||'',at:Date.parse(g('published')?.textContent),ch:p.yt}}).filter(v=>/^[\w-]{6,20}$/.test(v.id)&&v.at)}
+return [...d.getElementsByTagName('entry')].slice(0,15).map(e=>{const g=t=>e.getElementsByTagName(t)[0];
+return{id:g('yt:videoId')?.textContent,t:g('title')?.textContent||'',at:Date.parse(g('published')?.textContent),ch:p.yt,tx:clean(g('media:description')?.textContent)}}).filter(v=>/^[\w-]{6,20}$/.test(v.id)&&v.at)}
 async function refresh(){if(busy)return;busy=true;status();
  try{const c=JSON.parse(await get(RAW+'channels.json?t='+Date.now()));if(valid(c)){data=c;save('ch',c)}}catch(e){}
  failed=0;const chs=data.channels.filter(p=>/^UC[\w-]{22}$/.test(p.yt));
  const got=await Promise.all(chs.map(async p=>{try{const v=parse(await get('https://www.youtube.com/feeds/videos.xml?channel_id='+p.yt),p);if(!v.length)throw 0;return v}catch(e){failed++;return vids.filter(v=>v.ch==p.yt)}}));
- vids=got.flat();save('vids',vids);if(failed<chs.length){last=Date.now();save('last',last)}busy=false;draw()}
-const words=t=>[...new Set(norm(t).split(/[^a-z0-9]+/).filter(w=>w.length>3&&!/^(this|that|with|your|just|what|have|from|will|about|como|para|este|esta|pero|they|them|than|does|into)$/.test(w)))];
-function score(v,pc,pw){const age=(Date.now()-v.at)/864e5;
- const c=Math.max(-5,Math.min(5,pc[v.ch]||0));const w=words(v.t).reduce((s,x)=>s+(pw[x]||0),0);
- return -age+2*c+Math.max(-4,Math.min(4,w))}
-function ranked(){const pc={},pw={};for(const x of Object.values(votes)){pc[x.ch]=(pc[x.ch]||0)+x.v;for(const w of words(x.t))pw[w]=(pw[w]||0)+x.v}
- const per={};return vids.filter(v=>votes[v.id]?.v!=-1&&Date.now()-v.at<45*864e5).map(v=>({...v,s:score(v,pc,pw)})).sort((a,b)=>b.s-a.s)
- .map(v=>({...v,s:v.s-3*((per[v.ch]=(per[v.ch]||0)+1)-1)})).sort((a,b)=>b.s-a.s).slice(0,40)}
+ vids=got.flat();save('vids',vids);rebuild();if(failed<chs.length){last=Date.now();save('last',last)}busy=false;draw()}
 const ago=t=>{const d=Math.floor((Date.now()-t)/864e5);return d<1?'hoy':d==1?'ayer':'hace '+d+' días'};
-function status(){$('st').textContent=busy?'Actualizando…':tab?'Lista del '+String(data.updated).split('-').reverse().join('/'):failed?failed+' canales no han respondido':last?'Vídeos actualizados':''}
-function drawNews(){const by={};data.channels.forEach(p=>by[p.yt]=p);const l=ranked().filter(v=>by[v.ch]);
- $('m').innerHTML=l.map(v=>`<article class="card vid"><a href="https://www.youtube.com/watch?v=${v.id}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg"><div class="vb" style="padding-bottom:0"><h3>${esc(v.t)}</h3><p class="h">${esc(by[v.ch].n)} · ${ago(v.at)}${by[v.ch].sug?'<span class="tag">Sugerido</span>':''}</p></div></a><div class="vb vote" style="margin:0"><button data-v="1" data-id="${v.id}" class="${votes[v.id]?.v==1?'on':''}">👍 Me gusta</button><button data-v="-1" data-id="${v.id}">👎 No me interesa</button></div></article>`).join('')
- ||`<p class="msg">${busy?'Buscando vídeos…':'No hay vídeos todavía. Comprueba la conexión y pulsa Actualizar.'}</p>`}
+const chan=()=>{const b={};data.channels.forEach(p=>b[p.yt]=p);return b};
+const pool=days=>{const by=chan();return vids.filter(v=>by[v.ch]&&Date.now()-v.at<days*864e5)};
+function status(){$('st').textContent=busy?'Actualizando…':tab==2?'Lista del '+String(data.updated).split('-').reverse().join('/'):tab==1?Object.values(hist).filter(h=>h.seen).length+' vídeos vistos':failed?failed+' canales no han respondido':last?'Vídeos actualizados':''}
+const href=id=>'https://www.youtube.com/watch?v='+esc(id);
+const thumb=id=>'https://i.ytimg.com/vi/'+esc(id)+'/hqdefault.jpg';
+function drawForYou(){const by=chan();let l=recommend(MODEL,hist,pool(60),60);
+ const names=['Todo',...Object.keys(TOPICS).filter(k=>l.some(x=>(MODEL.top[x.v.id]||[]).includes(k)))];if(!names.includes(topic))topic='Todo';
+ $('topics').innerHTML=names.map(k=>`<button class="chip${k==topic?' on':''}" data-t="${k}">${k}</button>`).join('');
+ if(topic!='Todo')l=l.filter(x=>(MODEL.top[x.v.id]||[]).includes(topic));
+ const rated=Object.values(hist).filter(h=>h.r!=null).length;
+ $('m').innerHTML=(rated<5&&l.length?`<p class="h" style="margin:0 2px 10px">Valora ${5-rated} vídeos más para que las recomendaciones se ajusten a ti.</p>`:'')+(l.slice(0,30).map(({v,why})=>`<article class="card vid"><a data-open="${esc(v.id)}" href="${href(v.id)}"><img loading="lazy" alt="" src="${thumb(v.id)}"><div class="vb" style="padding-bottom:0"><h3>${esc(v.t)}</h3><p class="h">${esc(by[v.ch].n)} · ${ago(v.at)}${by[v.ch].sug?'<span class="tag">Sugerido</span>':''}</p>${why?`<p class="why">${esc(why)}</p>`:''}</div></a><div class="vb vote" style="margin:0"><button data-seen="${esc(v.id)}">✓ Visto</button><button data-no="${esc(v.id)}">No me interesa</button></div></article>`).join('')
+ ||`<p class="msg">${busy?'Buscando vídeos…':'No quedan vídeos aquí. Pulsa Actualizar.'}</p>`)}
+const FACE={'1':'👍 Me gustó','0':'😐 Normal','-1':'👎 No me gustó'};
+const row=(v,extra)=>`<a class="row" data-open="${esc(v.id)}" href="${href(v.id)}"><img loading="lazy" alt="" src="${thumb(v.id)}"><div><h3>${esc(v.t)}</h3><p class="h">${esc(extra)}</p></div></a>`;
+function drawSeen(){const l=Object.values(hist).sort((a,b)=>b.ts-a.ts);
+ $('m').innerHTML=l.map(h=>row(h,h.seen?(h.r==null?'Visto · sin valorar':FACE[h.r]):'Descartado')+`<div class="vote" style="margin:6px 0 4px"><button data-ask="${esc(h.id)}">Cambiar valoración</button><button data-del="${esc(h.id)}">Quitar</button></div>`).join('')||'<p class="msg">Cuando marques un vídeo como visto aparecerá aquí.</p>'}
 function drawCh(){let out='',prev='';const t=norm($('q').value);
  data.channels.forEach(p=>{if(f!='Todos'&&!p.l.some(l=>l[0]==f))return;if(!norm(p.n+' '+p.h+' '+p.d).includes(t))return;
  if(p.c!=prev){out+='<h2>'+esc(p.c)+'</h2>';prev=p.c}
  out+=`<article class="card"><h3>${esc(p.n)}</h3><p class="h">${esc(p.h)}</p><p class="d">${esc(p.d)}</p><div class="ls">${p.l.map(l=>`<a href="${url(l[1])}">${esc(l[0])}</a>`).join('')}</div></article>`});
- const n=Object.keys(votes).length;$('m').innerHTML=(out||'<p class="msg">Sin resultados</p>')+(n?`<p class="msg"><button class="chip" id="rst">Borrar mis ${n} votos</button></p>`:'')}
-function draw(){$('t').textContent=tab?'Canales':'Novedades';$('tools').hidden=!tab;$('n0').className=tab?'':'on';$('n1').className=tab?'on':'';status();tab?drawCh():drawNews()}
+ $('m').innerHTML=out||'<p class="msg">Sin resultados</p>'}
+function draw(){$('t').textContent=['Para ti','Vistos','Canales'][tab];$('tools').hidden=tab!=2;$('topics').hidden=tab!=0;[0,1,2].forEach(i=>$('n'+i).className=tab==i?'on':'');status();[drawForYou,drawSeen,drawCh][tab]()}
+const redraw=()=>{const y=scrollY;draw();scrollTo(0,y)};
 ['Todos','YouTube','X','Instagram','TikTok','Spotify','Apple Podcasts'].forEach(k=>{const b=document.createElement('button');b.className='chip'+(k==f?' on':'');b.textContent=k;b.onclick=()=>{f=k;[...$('chips').children].forEach(c=>c.classList.toggle('on',c==b));drawCh()};$('chips').appendChild(b)});
-$('m').onclick=e=>{if(e.target.id=='rst'){votes={};save('votes',votes);return draw()}
- const b=e.target.closest('button[data-v]');if(!b)return;const id=b.dataset.id,v=+b.dataset.v,x=vids.find(y=>y.id==id);if(!x)return;
- if(votes[id]?.v==v)delete votes[id];else votes[id]={v,ch:x.ch,t:x.t};save('votes',votes);const y=scrollY;draw();scrollTo(0,y)};
-$('n0').onclick=()=>{tab=0;draw();scrollTo(0,0)};$('n1').onclick=()=>{tab=1;draw();scrollTo(0,0)};
+const find=id=>vids.find(v=>v.id==id)||hist[id];
+function mark(id,patch){const v=find(id);if(!v)return;hist[id]={...v,...hist[id],...patch,ts:Date.now()};
+ Object.keys(hist).sort((a,b)=>hist[b].ts-hist[a].ts).slice(500).forEach(x=>delete hist[x]);save('hist',hist);rebuild()}
+const close=()=>{$('sh').hidden=true;redraw()};
+function ask(id,fromOpen){const v=find(id);if(!v)return;$('p').dataset.id=id;$('sh').hidden=false;
+ $('p').innerHTML=`<h3>${fromOpen?'¿Lo has visto?':'¿Qué te ha parecido?'}</h3><p class="h">${esc(v.t)}</p><div class="vote"><button data-r="1">${FACE[1]}</button><button data-r="0">${FACE[0]}</button><button data-r="-1">${FACE[-1]}</button></div><button class="wide" data-x="1">${fromOpen?'Todavía no':'Saltar'}</button>`}
+function after(id,r){const by=chan(),l=r==-1?[]:similar(MODEL,hist,pool(120),find(id),4).filter(x=>by[x.v.ch]);
+ $('p').innerHTML=`<h3>${r==-1?'Entendido, verás menos cosas así':l.length?'Parecidos a este':'Guardado'}</h3>`+(l.map(x=>row(x.v,by[x.v.ch].n+' · '+ago(x.v.at))).join('')||(r==-1?'':'<p class="h">Ahora mismo no hay ningún vídeo parecido en tus canales.</p>'))+'<button class="wide" data-x="1">Seguir</button>'}
+document.body.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){save('pending',{id:o.dataset.open,ts:Date.now()});return}
+ if(e.target.id=='sh')return close();const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.t){topic=d.t;draw()}else if(d.seen){mark(d.seen,{seen:true});ask(d.seen);redraw()}
+ else if(d.no){mark(d.no,{r:-1,seen:false});redraw()}
+ else if(d.ask)ask(d.ask);else if(d.del){delete hist[d.del];save('hist',hist);rebuild();redraw()}
+ else if(d.r!=null){const id=$('p').dataset.id,r=+d.r;mark(id,{r,seen:true});after(id,r)}else if(d.x)close()});
+function checkPending(){const p=load('pending',null);if(!p)return;const age=Date.now()-p.ts;if(age<20000)return;save('pending',null);if(age<864e5&&!hist[p.id]?.seen&&find(p.id))ask(p.id,true)}
+$('n0').onclick=()=>{tab=0;draw();scrollTo(0,0)};$('n1').onclick=()=>{tab=1;draw();scrollTo(0,0)};$('n2').onclick=()=>{tab=2;draw();scrollTo(0,0)};
 $('q').oninput=drawCh;$('ref').onclick=refresh;
-window.onResumeApp=()=>{if(Date.now()-last>18e5)refresh()};
-last=load('last',0);draw();refresh().then(draw);
+window.onResumeApp=()=>{checkPending();if(Date.now()-last>18e5)refresh()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkPending()});
+last=load('last',0);rebuild();draw();checkPending();refresh().then(draw);
 </script></body></html>
