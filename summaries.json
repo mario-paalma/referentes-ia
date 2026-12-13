@@ -1,1 +1,9 @@
-{"updated":null,"items":{}}
+{
+ "updated": "2026-12-13T12:48:43Z",
+ "items": {},
+ "last_run": {
+  "ok": false,
+  "nuevos": 0,
+  "notas": "No se pudo abrir ningún feed: no hay navegador en la nube (mcp__remote-browser) en esta sesión; WebFetch y el shell no tienen acceso a youtube.com."
+ }
+}
