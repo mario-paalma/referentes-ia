@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:56:01Z",
+ "updated": "2026-12-14T18:56:37Z",
  "items": {
   "q8YutiAs964": {
    "t": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
@@ -15,6 +15,33 @@
    "f": "short",
    "src": "descripcion",
    "ts": "2026-12-14T06:56:01Z"
+  },
+  "C6EzqJFrUwE": {
+   "t": "The fastest way to annoy Revolut's CEO",
+   "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+   "at": "2026-12-13T19:00:13+00:00",
+   "s": "Fragmento del podcast Cheeky Pint (de Stripe) sobre qué es lo que más molesta al CEO de Revolut. La descripción no da más detalles del contenido.",
+   "p": [
+    "Clip corto del podcast Cheeky Pint, producido por Stripe",
+    "Gira en torno al CEO de Revolut y lo que le irrita"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
+  "FggJyqBBvGg": {
+   "t": "Which Column Is Your Company In? $1M Founder answers every email on AI",
+   "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
+   "at": "2026-12-13T15:30:12+00:00",
+   "s": "Garret Flower propone un test para fundadores: si respondes tú cada email, tienes una empresa de 1 M$; si la IA redacta y tú solo apruebas, una de 100 M$. Aplica el mismo criterio a propuestas y contratación.",
+   "p": [
+    "Si el fundador hace todo a mano, es el cuello de botella",
+    "La IA redacta respuestas, propuestas y filtros; el fundador decide",
+    "El tiempo del fundador debe ir a decisiones, no a teclear"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "pndtetTCyR0": {
    "t": "Be 10x more ambitious to get the most out of GPT-6.3 Astra",
@@ -73,6 +100,20 @@
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
   },
+  "TO0_zpHrlxA": {
+   "t": "¿Sabías que los modelos de Claude te pueden sabotear?\n\nSe niegan a hacer cierto trabajo: por ejemplo",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-12T15:25:00+00:00",
+   "s": "midudev comenta que los modelos de Claude se niegan a ciertos trabajos, como hacer un examen por ti o preparar datos de entrenamiento para otros modelos, y que a veces se pasan y te dejan tirado en un momento crítico.",
+   "p": [
+    "Claude rechaza tareas como hacer exámenes por el usuario",
+    "También se niega a preparar datos para entrenar modelos de IA",
+    "Critica que esas negativas a veces llegan en momentos críticos"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "Y5j_E1g_5r8": {
    "t": "GPT-6.3 Astra is Unbelievable",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -115,6 +156,50 @@
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
   },
+  "TNUPV_hMCo0": {
+   "t": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
+   "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "at": "2026-12-11T19:00:07+00:00",
+   "s": "Cole Medin enseña su «segundo cerebro» montado sobre Claude Code: memoria tipo wiki para LLM inspirada en Karpathy, registros diarios, conexiones, skills y rutinas. Construye en directo una skill de revisión semanal con Opus 5.5 que sigue funcionando con el ordenador apagado.",
+   "p": [
+    "Organiza el sistema en cuatro C: contexto, conexiones, capacidades y cadencia",
+    "Memoria basada en la estructura LLM wiki de Karpathy y logs diarios",
+    "Demo en vivo: skill de revisión semanal planificada con Opus 5.5",
+    "Comparte el repositorio para que Claude Code lo monte por ti"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
+  "0KrZ3I_rN0A": {
+   "t": "Crea agentes de IA desde cero con TypeScript",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-11T16:45:06+00:00",
+   "s": "midudev construye desde cero en TypeScript un agente con Strands Agents SDK (AWS): una entrenadora de running conectada por MCP a su reloj COROS, que consulta a agentes fisio y nutricionista y guarda memoria persistente entre conversaciones.",
+   "p": [
+    "Strands Agents SDK es código abierto de AWS y admite cualquier modelo",
+    "Crea una herramienta propia para calcular el ritmo de carrera",
+    "Conecta datos reales de entrenamiento vía el MCP de COROS",
+    "Sistema multiagente con fisio y nutricionista y memoria persistente"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
+  "OYqP7NSzPkA": {
+   "t": "Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-11T14:53:30+00:00",
+   "s": "midudev avisa de que crear subagentes con roles especializados predefinidos es mala práctica con modelos frontera, apoyándose en una guía de Anthropic: duplica trabajo, fragmenta el contexto y sube costes.",
+   "p": [
+    "Anthropic desaconseja subagentes con roles fijos en modelos frontera",
+    "Problemas: trabajo duplicado y contexto fragmentado",
+    "Más coste y complejidad sin beneficio claro"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "FRxrnyYaNuc": {
    "t": "16 ants on a circle",
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
@@ -142,6 +227,20 @@
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
   },
+  "2SoiC4hFZZg": {
+   "t": "¡Laravel da el salto a Rust y Go! 🤯\n\nDespués de 15 años ligado a PHP, el popular framework se expan",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-10T19:25:30+00:00",
+   "s": "midudev cuenta que Laravel, tras 15 años ligado a PHP, se expande a Rust y Go, aunque la versión PHP seguirá recibiendo mejoras y actualizaciones.",
+   "p": [
+    "Laravel lanza versiones en Rust y Go",
+    "PHP no se abandona: seguirá actualizándose",
+    "Pregunta a la audiencia con cuál se queda"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "PjoqI7yKpec": {
    "t": "Unfathomable intricacy arising from simple expressions",
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
@@ -154,6 +253,21 @@
    "f": "short",
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
+  },
+  "t1Pfe9jI_Qs": {
+   "t": "La IA ya no quiere responderte, quiere trabajar por ti",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-10T18:30:27+00:00",
+   "s": "midudev analiza la carrera de los asistentes-agente: OpenAI amplía Dots, Google responde con Gemini Tasks, Claude llega al Apple Watch y Meta lanza Mus en Europa. Compara novedades y limitaciones y quién está mejor situado como asistente personal.",
+   "p": [
+    "OpenAI amplía el acceso a su agente Dots",
+    "Google contraataca con Gemini Tasks",
+    "Claude llega al Apple Watch y Meta lanza Mus en Europa",
+    "Valora quién está mejor posicionado como asistente personal"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "2cVnzx6ztJo": {
    "t": "Google Fixed Your Antigravity Sub (Kinda)",
@@ -183,6 +297,21 @@
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
   },
+  "Tl1Uohc_Rfs": {
+   "t": "La gran promesa de la IA",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-10T15:30:11+00:00",
+   "s": "midudev examina la promesa de Silicon Valley de que la IA traerá abundancia y tiempo libre frente al riesgo de más trabajo y menos empleo, a partir de declaraciones de Guillermo Rauch y Sam Altman y del caso de JetBrains.",
+   "p": [
+    "Contrasta el discurso de abundancia con sus contradicciones",
+    "Analiza declaraciones de Guillermo Rauch y Sam Altman",
+    "Usa el caso de JetBrains como ejemplo",
+    "Se pregunta quién se beneficia realmente de la IA"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "BsfkD3cw1fU": {
    "t": "NVIDIA's AI Just Made Game Physics Insanely Fast",
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -196,6 +325,21 @@
    "f": "explicacion",
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
+  },
+  "pswPMk4qqr4": {
+   "t": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+   "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "at": "2026-12-10T01:00:06+00:00",
+   "s": "Cole Medin explica los honeytokens que Anthropic usa para cazar a sus propios agentes: claves falsas que, al ser tocadas, detienen al agente aunque una inyección de prompt haya burlado otras barreras. Muestra el hook para montarlo en tu agente de código en minutos.",
+   "p": [
+    "Las inyecciones de prompt pueden volver al agente en tu contra",
+    "Un honeytoken es una clave falsa que delata acceso indebido",
+    "Las barreras clásicas siempre tienen algún rodeo",
+    "Comparte hooks para crear la trampa y bloquear lectura de secretos"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "oYPrhYiPaMY": {
    "t": "Build a 1-Person Business with AI Agents",
@@ -225,6 +369,21 @@
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
   },
+  "Cqisq1uQvv0": {
+   "t": "Le pedí a una IA que me investigara y encontró esto",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-09T18:30:36+00:00",
+   "s": "midudev crea una herramienta que reúne información pública de una persona y arma un «expediente» con IA, usando la Web Data API de Decodo (búsqueda, mapa, crawl y scrape), GPT para cruzar datos y Privacy Filter de OpenAI para tachar datos sensibles.",
+   "p": [
+    "Prueba la herramienta investigándose a sí mismo",
+    "Decodo aporta búsqueda, mapeo, crawling y scraping",
+    "GPT cruza la información y Privacy Filter oculta datos sensibles",
+    "Cierra con consejos para proteger tus datos expuestos"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "nlhoFF8JOZQ": {
    "t": "How to find viral formats before anyone else",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -238,6 +397,35 @@
    "f": "short",
    "src": "descripcion",
    "ts": "2026-12-13T14:02:39Z"
+  },
+  "_i4xF9gyUWM": {
+   "t": "¡AWS va a por Vercel y Supabase! Han sacado una nueva versión de Amplify y te da gratis:\n\n→ 25 apps",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-09T14:45:07+00:00",
+   "s": "midudev destaca la nueva versión de AWS Amplify, que compite con Vercel y Supabase con una capa gratuita sin tarjeta: 25 apps, PostgreSQL, autenticación, 100 GB de transferencia y un millón de peticiones al mes.",
+   "p": [
+    "Amplify gratis sin tarjeta: 25 apps y 2 backends",
+    "Incluye PostgreSQL, autenticación y protección DDoS",
+    "100 GB de transferencia y 1 M de peticiones al mes"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
+  "XFnkoQScOfA": {
+   "t": "AWS acaba de hacer algo que nadie esperaba",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-09T14:31:51+00:00",
+   "s": "midudev repasa las novedades de AWS re:Invent: Amplify gratis sin tarjeta frente a Vercel, Greenlight para poner reglas a agentes, Bedrock Gateway para controlar el gasto en IA, Kiro para equipos, nuevos chips y Ergo 1.0, que prueba frente a Opus.",
+   "p": [
+    "Amplify con capa gratuita sin tarjeta para competir con Vercel",
+    "Greenlight y Bedrock Gateway para gobernar agentes y gasto en IA",
+    "Kiro para equipos y nuevos chips de Amazon",
+    "Ergo 1.0, modelo abierto, probado en velocidad y coste vs Opus"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "QW-r_A0oss4": {
    "t": "The secret to going viral in any niche",
@@ -307,6 +495,21 @@
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
   },
+  "N1U1Sut7KTw": {
+   "t": "¿La IA acaba de romper la seguridad de Internet?",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-08T18:00:37+00:00",
+   "s": "midudev analiza la alerta de la NSA para migrar a criptografía postcuántica y los avisos de OpenAI y Anthropic sobre debilidades halladas con IA. Plantea hipótesis sobre RSA y curvas elípticas y separa hechos de rumores sin alarmismo.",
+   "p": [
+    "La NSA pide migrar ya a criptografía postcuántica",
+    "OpenAI y Anthropic hablan de debilidades halladas con IA",
+    "Hipótesis: puerta trasera o ataque más rápido a curvas elípticas",
+    "OpenSSH ya cambia algoritmos; romper uno no es inédito"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "VdBshOWDRFc": {
    "t": "Take a proven format to a new niche",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -319,6 +522,21 @@
    "f": "short",
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
+  },
+  "YYQBm_MkNAU": {
+   "t": "OpenAI y Anthropic avisan de problemas en la criptografía actual",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-08T17:45:25+00:00",
+   "s": "midudev resume que OpenAI y Anthropic, con modelos no publicados, han encontrado debilidades matemáticas en la criptografía que protege Internet, lo que muestra que la IA es una amenaza además de la computación cuántica, aunque aún hay poca información.",
+   "p": [
+    "Debilidades criptográficas halladas con modelos de IA inéditos",
+    "La amenaza ya no es solo la computación cuántica",
+    "Riesgo de que otros actores lleguen al mismo hallazgo",
+    "Todavía faltan detalles públicos"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "Kp_RD-ceai8": {
    "t": "La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?",
@@ -361,6 +579,21 @@
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
   },
+  "PGE1m3B6QPA": {
+   "t": "LARAVEL se pasa a RUST y GO. ¿Qué está pasando?",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-08T14:00:28+00:00",
+   "s": "midudev analiza el salto de Laravel a Rust y Go, con benchmarks de hasta 18 veces más rendimiento que PHP, lo prueba en directo y lo conecta con la llegada de Go a Next.js, la apuesta de Amazon por Rust y cómo la IA facilita migrar lenguajes.",
+   "p": [
+    "Laravel Rust promete hasta 18x de rendimiento frente a PHP",
+    "PHP seguirá; prueba Laravel Rust en directo",
+    "Next.js incorpora Go y Amazon apuesta por Rust",
+    "La IA abarata migrar proyectos a otros lenguajes"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "z2m8RI1upl4": {
    "t": "GPT-6.2 Is Destroying Your Codebase",
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
@@ -373,6 +606,21 @@
    "f": "prueba",
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
+  },
+  "-K91f75tYjU": {
+   "t": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+   "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "at": "2026-12-07T23:43:04+00:00",
+   "s": "Cole Medin defiende que con cada modelo nuevo parte de tu configuración de Claude Code sobra o empeora al agente. Muestra la nueva auditoría del harness de Claude Code sobre un proyecto real: qué elimina, qué conserva y en qué discrepa.",
+   "p": [
+    "Cada modelo necesita un harness distinto: la config envejece",
+    "La auditoría del harness detecta instrucciones que sobran",
+    "La aplica a un proyecto real y revisa sus hallazgos",
+    "No acepta todo: señala dónde no está de acuerdo"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "C-3FZyneo60": {
    "t": "Six of ten US airlines will lose money this year",
@@ -480,6 +728,20 @@
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
   },
+  "fSaU8cPkoDs": {
+   "t": "Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-05T18:06:22+00:00",
+   "s": "midudev advierte de que delegar en la IA código, tests, commits y hasta el diseño de soluciones atrofia el pensamiento crítico, citando un estudio de Microsoft y Carnegie Mellon. Su regla: la IA ejecuta, pero él decide el rumbo.",
+   "p": [
+    "Delegar todo en la IA reduce el pensamiento crítico",
+    "Cita un estudio de Microsoft y Carnegie Mellon",
+    "Regla: la IA tira del trineo, el programador decide la dirección"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
   "308BzMT3-IM": {
    "t": "24h Inside a Silicon Valley AI Startup That Raised $35M to Automate Website Testing using AI Agents",
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
@@ -493,6 +755,35 @@
    "f": "podcast",
    "src": "descripcion",
    "ts": "2026-12-13T18:54:57Z"
+  },
+  "coSqcJmRyHM": {
+   "t": "Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-05T15:00:12+00:00",
+   "s": "midudev prueba Ergo 1.0, el modelo abierto de Amazon para programar, contra Claude Opus 5.5, Gemini, GLM y Kimi: diez landings y un bug de React, con notas, tiempo y coste. También explica cómo usarlo vía Bedrock en OpenCode.",
+   "p": [
+    "Reto 1: diez landing pages, Ergo frente a Opus 5.5",
+    "Reto 2: arreglar un bug de React con varios modelos",
+    "Comparativa de nota, tiempo y coste con GLM y Kimi",
+    "Guía para obtener API key en Bedrock y usarlo en OpenCode"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
+  },
+  "f2s7AwqAd3Y": {
+   "t": "Agentic RAG runs up a token bill on every question",
+   "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "at": "2026-12-04T22:57:14+00:00",
+   "s": "Cole Medin explica que un agente de RAG lee muchos más tokens de los que escribes para responder una pregunta corta, y presenta, en colaboración pagada con Dell, ejecutar todo en local para evitar el coste por token.",
+   "p": [
+    "Una pregunta corta dispara un gran consumo de tokens",
+    "El RAG agéntico multiplica el coste en la nube",
+    "Contenido patrocinado por Dell sobre IA local"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T18:56:37Z"
   },
   "eDEnojjSnS0": {
    "t": "How to know if your flight has Starlink",
@@ -509,8 +800,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 1,
-  "pendientes": 0,
-  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resumen basado en título y descripción. videos.json con fallos 503 en 4 canales (Theo, Garret Flower, Cheeky Pint, Two Minute Papers)."
+  "nuevos": 20,
+  "pendientes": 1,
+  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resúmenes basados en título y descripción. videos.json actualizado hace ~11 h."
  }
 }
