@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "channels": [
   {
    "c": "Instagram y TikTok",
@@ -273,6 +273,36 @@
    ],
    "yt": "UCYO_jab_esuFRV4b17AJtAw",
    "sug": true
+  },
+  {
+   "c": "Sugeridos",
+   "n": "Cole Medin",
+   "h": "@ColeMedin",
+   "d": "Agentes de IA y programación con asistentes como Claude Code, en inglés.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@ColeMedin"
+    ]
+   ],
+   "yt": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "sug": true,
+   "added": "2026-12-14"
+  },
+  {
+   "c": "Sugeridos",
+   "n": "midudev",
+   "h": "@midudev",
+   "d": "Programación con IA y agentes, con cursos y tutoriales en español.",
+   "l": [
+    [
+     "YouTube",
+     "https://www.youtube.com/@midudev"
+    ]
+   ],
+   "yt": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "sug": true,
+   "added": "2026-12-14"
   }
  ]
 }
