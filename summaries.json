@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-13T18:54:57Z",
+ "updated": "2026-12-14T06:56:01Z",
  "items": {
+  "q8YutiAs964": {
+   "t": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-14T00:28:11+00:00",
+   "s": "Fragmento de la charla con Alex Finn grabada horas después del lanzamiento de GPT-6.3 Astra: defienden que usar el modelo en sectores reacios a la IA, como cine, música o videojuegos, da una ventaja enorme a quien construye con IA.",
+   "p": [
+    "Alex Finn considera Astra 6.3 el mejor modelo hasta la fecha, con buen gusto propio",
+    "El modo persistente lo mantiene trabajando horas hasta cumplir el objetivo",
+    "Con tanto uso disponible, la ambición y el contexto propio pasan a ser la ventaja",
+    "Cine, música y videojuegos, reacios a la IA, son terreno ideal para aprovecharla"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-14T06:56:01Z"
+  },
   "pndtetTCyR0": {
    "t": "Be 10x more ambitious to get the most out of GPT-6.3 Astra",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -494,8 +509,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 16,
+  "nuevos": 1,
   "pendientes": 0,
-  "notas": "WebFetch a youtubetotranscript.com bloqueado (permiso no concedido en ejecución desatendida): resúmenes basados en título y descripción."
+  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resumen basado en título y descripción. videos.json con fallos 503 en 4 canales (Theo, Garret Flower, Cheeky Pint, Two Minute Papers)."
  }
 }
