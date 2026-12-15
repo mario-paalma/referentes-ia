@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-14T18:56:37Z",
+ "updated": "2026-12-15T06:56:03Z",
  "items": {
+  "DvNdeyHjQAs": {
+   "t": "Codex is so back (and I am too)",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-14T22:10:24+00:00",
+   "s": "Theo vuelve a publicar tras una pausa y presenta Codex, el agente de programación de OpenAI, como una herramienta que ha recuperado protagonismo. La descripción no detalla qué pruebas ni comparativas hace.",
+   "p": [
+    "Theo retoma el canal tras un tiempo sin vídeos",
+    "Opinión sobre el estado actual de Codex de OpenAI",
+    "Resumen basado solo en título: sin detalles en la descripción"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
+  "Q33RM7ptsPY": {
+   "t": "Qué salvajada lo que ha presentado OpenAI. Skydive me ha dejado con la boca abierta.\n\nManejar con la",
+   "ch": "midudev",
+   "at": "2026-12-14T21:15:10+00:00",
+   "s": "midudev reacciona a Skydive, la novedad de OpenAI para controlar el ordenador con la voz en tiempo real. Lo ve como un posible cambio tan grande como el ratón, aunque de momento solo llega a macOS, en planes desde 100 $ y no a Europa.",
+   "p": [
+    "Skydive: control del ordenador por voz en tiempo real",
+    "Solo macOS y planes de 100 $ o más por ahora",
+    "En Europa aún no está disponible"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
+  "4WUMmQxoyWk": {
+   "t": "From an 8-Figure Exit to Building a $1B AI Company",
+   "ch": "Garret Flower",
+   "at": "2026-12-14T19:43:39+00:00",
+   "s": "Vlog del equipo de Immensity en Nueva York: una llamada con una empresa del Fortune 500 interesada en sus 'delegados' de IA, una llamada en vivo con un posible cliente y el esfuerzo por bajar el onboarding de una hora a menos de cinco minutos.",
+   "p": [
+    "Qué es un 'delegado' de IA según Immensity",
+    "Reunión con una empresa Fortune 500 y llamada con un cliente potencial",
+    "Objetivo: onboarding de un delegado en menos de 5 minutos",
+    "Menciona un acuerdo de más de 1 M$"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
+  "-TKvXpmISKE": {
+   "t": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-14T18:30:27+00:00",
+   "s": "Conversación con Nick, de Orgo, sobre cómo montaría hoy una agencia de IA unipersonal: diagnosticar un negocio, resolver su cuello de botella con un proyecto sin pedir permiso, vender una implantación de 30 días y alquilar empleados de IA gestionados.",
+   "p": [
+    "Plan en 4 pasos: diagnóstico, proyecto previo, implantación y empleados de IA",
+    "Servicio como software con márgenes brutos del 70-90 %",
+    "Cuatro 'fábricas': software, diseño, datos y contenido",
+    "Tier list de ofertas: de operador IA fraccional (S) a recepcionista IA (F)"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
+  "X0dchaShHMQ": {
+   "t": "How to Run Coding Agents Across a Whole Team",
+   "ch": "Cole Medin",
+   "at": "2026-12-14T15:42:33+00:00",
+   "s": "Cole Medin presenta Databricks Unity Gateway como forma de que un equipo use agentes de código (Claude Code, Codex, Copilot, Cursor, Gemini) por una única vía gobernada, sin claves de API de los proveedores en cada portátil. Es contenido patrocinado.",
+   "p": [
+    "Un único gateway para varios agentes de código del equipo",
+    "Evita tener claves de API en los equipos de cada desarrollador",
+    "Vídeo patrocinado por Databricks"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
+  "pcAHBLaR3jY": {
+   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-14T08:23:10+00:00",
+   "s": "Two Minute Papers explica AlphaFold Kinome, de DeepMind, que usa predicción de estructuras para mapear la señalización de las quinasas, el 'cableado interno' de la célula, a lo largo de la evolución. Lo presenta como la IA aplicada a ciencia que siempre esperó.",
+   "p": [
+    "DeepMind extiende AlphaFold al estudio de las quinasas",
+    "Predice relaciones de señalización a partir de la estructura",
+    "Comparación a través de distintas especies y la evolución"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-15T06:56:03Z"
+  },
   "q8YutiAs964": {
    "t": "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -800,8 +886,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 20,
-  "pendientes": 1,
-  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resúmenes basados en título y descripción. videos.json actualizado hace ~11 h."
+  "nuevos": 6,
+  "pendientes": 0,
+  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resúmenes basados en título y descripción. videos.json actualizado hace ~6 h."
  }
 }
