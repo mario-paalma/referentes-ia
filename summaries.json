@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:56:03Z",
+ "updated": "2026-12-15T18:50:50Z",
  "items": {
   "DvNdeyHjQAs": {
    "t": "Codex is so back (and I am too)",
@@ -886,8 +886,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 6,
+  "nuevos": 0,
   "pendientes": 0,
-  "notas": "WebFetch a youtubetotranscript.com sin permiso en ejecución desatendida: resúmenes basados en título y descripción. videos.json actualizado hace ~6 h."
+  "notas": "Sin vídeos nuevos que resumir. videos.json actualizado hace ~17 h (sin fallos de feeds)."
  }
 }
