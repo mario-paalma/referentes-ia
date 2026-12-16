@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-16T06:56:23Z",
+ "updated": "2026-12-16T18:55:53Z",
  "items": {
+  "WsdgTvE8N4A": {
+   "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-16T10:26:22+00:00",
+   "s": "Two Minute Papers repasa DeepSeek V4.1 Flash (versión 1214), el nuevo modelo rápido de DeepSeek, a partir de pruebas y demos compartidas por usuarios en X que muestran hasta dónde llega en tareas reales.",
+   "p": [
+    "Presenta DeepSeek V4.1 Flash 1214, publicado en la documentación de la API",
+    "Recopila demos y pruebas de usuarios en X",
+    "Valora el salto de capacidad de un modelo ligero y barato"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-16T18:55:53Z"
+  },
+  "7H-_TUMqiQA": {
+   "t": "ChatGPT's Skydive Just Changed How I'll Use My Computer",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-16T01:00:13+00:00",
+   "s": "Dan Shipper (Every) prueba en directo Skydive de OpenAI, un agente que maneja el ordenador mientras le hablas por voz: busca un tuit y redacta un Google Doc. Comparan con el computer use anterior, coste y qué implica para quien construye apps.",
+   "p": [
+    "Voz en tiempo real: puedes corregir al agente a mitad de tarea",
+    "Más rápido que una persona con ratón; unas 5 h/semana en el plan Pro",
+    "Apps pensadas para agentes y humanos a la vez",
+    "Webs que bloquean agentes abren hueco a competidores nativos de IA"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-16T18:55:53Z"
+  },
   "doT2Ngir3KA": {
    "t": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
    "ch": "Cole Medin",
@@ -1027,8 +1056,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 10,
+  "nuevos": 2,
   "pendientes": 0,
-  "notas": "Transcripciones no disponibles (WebFetch a youtubetotranscript.com bloqueado por falta de permiso); los 10 resúmenes se hicieron con título y descripción."
+  "notas": "WebFetch a youtubetotranscript.com sin permiso (no respondido); resúmenes hechos con título y descripción."
  }
 }
