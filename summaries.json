@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-15T18:50:50Z",
+ "updated": "2026-12-16T06:56:23Z",
  "items": {
+  "doT2Ngir3KA": {
+   "t": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+   "ch": "Cole Medin",
+   "at": "2026-12-15T22:23:26+00:00",
+   "s": "Entrevista con Tony Holdstock-Brown, fundador de Inngest, sobre por qué fallan los agentes de IA en producción. Trata la ejecución duradera, la orquestación frente a la memoria del agente y defiende que las evals son tests unitarios: la señal real es el resultado semanas después.",
+   "p": [
+    "Cuándo hace falta ejecución duradera y cuándo aún no",
+    "Orquestación vs. memoria del agente y pérdida de contexto en subagentes",
+    "Las evals son tests unitarios; lo que cuenta es el resultado real",
+    "Puntuar agentes por resultados: PR fusionado, ticket resuelto"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "NomYh1VHu3I": {
+   "t": "Why Revolut made a Euro stable coin",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-15T19:00:14+00:00",
+   "s": "Fragmento corto del podcast Cheeky Pint (de Stripe) sobre por qué Revolut ha lanzado una stablecoin vinculada al euro.",
+   "p": [
+    "Revolut crea su propia stablecoin en euros",
+    "Clip del podcast Cheeky Pint, producido por Stripe"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "Qah8f0vn2sY": {
+   "t": "¡Este modelo de IA lee tu mente!",
+   "ch": "midudev",
+   "at": "2026-12-15T18:43:23+00:00",
+   "s": "midudev explica Universal Brain Model, el modelo de Meta que interpreta la actividad cerebral para identificar las imágenes que ve una persona y descifrar lo que escribe. Repasa cómo funciona, sus posibles usos y sus límites.",
+   "p": [
+    "Meta presenta Universal Brain Model para decodificar actividad cerebral",
+    "Identifica imágenes vistas y reconstruye texto que se escribe",
+    "Cómo funciona, aplicaciones posibles y hasta dónde puede llegar"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "Rp8s_dHzjdA": {
+   "t": "🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANA",
+   "ch": "midudev",
+   "at": "2026-12-15T18:30:26+00:00",
+   "s": "Short sobre el ataque a Redsys durante el Black Friday, que pudo exponer número, caducidad y CVV de medio millón de tarjetas en España. Critica que se detectara el 30 de noviembre y no se publicara hasta el 14 de diciembre, y da pasos para protegerse.",
+   "p": [
+    "Redsys sufrió un ataque; ~500.000 tarjetas potencialmente expuestas",
+    "Dos semanas entre la detección y el aviso público",
+    "Hipótesis no confirmada: vulnerabilidad XXE",
+    "Revisar movimientos, activar avisos y desconfiar de llamadas y SMS"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "9p0xdMjB6t0": {
+   "t": "I sold my last company for 8 figures, I thought I'd feel different...",
+   "ch": "Garret Flower",
+   "at": "2026-12-15T17:45:30+00:00",
+   "s": "Short de Garret Flower: tras vender su empresa por ocho cifras no se sintió distinto, y seis meses después empezó Immensity. Defiende que la venta no es la meta sino el inicio del siguiente proyecto.",
+   "p": [
+    "Vender la empresa no cambió cómo se sentía",
+    "Fundó Immensity seis meses después",
+    "La salida es el comienzo de algo nuevo, no el final"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "hPB0bepJ-pg": {
+   "t": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
+   "ch": "Cole Medin",
+   "at": "2026-12-15T14:59:33+00:00",
+   "s": "Short patrocinado por ASUS en el que Cole Medin compara el coste de su equipo de agentes locales con una API en la nube: resolver 176 issues de GitHub en un día costaría unos 6,60 $ en la nube frente a unos 0,24 $ de electricidad en local.",
+   "p": [
+    "Agentes locales en un ASUS ProArt P16 con GPU NVIDIA",
+    "176 issues de GitHub en un día",
+    "Nube ~6,60 $ frente a ~0,24 $ de electricidad en local"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "7txxEiQRqFw": {
+   "t": "¡ChatGPT SkyDive es SALVAJE!",
+   "ch": "midudev",
+   "at": "2026-12-15T14:04:09+00:00",
+   "s": "midudev analiza GPT-6.3 Astra de OpenAI: su modo persistente de hasta 24 horas, programación, generación 3D y remasterizado de vídeo a 4K. Prueba SkyDive para controlar el ordenador por voz, su valor para la accesibilidad, precios y límites, y lo compara con la competencia.",
+   "p": [
+    "Modo persistente de hasta 24 horas y remasterizado de vídeo a 4K",
+    "SkyDive: control del ordenador por voz, útil para accesibilidad",
+    "Precios, límites y disponibilidad",
+    "Juegos creados con IA y comparación con la competencia"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "F-gYdGez1_M": {
+   "t": "Talking To Models Shouldn't Suck",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-15T13:00:38+00:00",
+   "s": "Short de Theo (t3.gg) sobre lo frustrante que sigue siendo hablar con modelos de IA y por qué esa interacción debería mejorar.",
+   "p": [
+    "Crítica a la experiencia actual de conversar con modelos",
+    "Theo reclama interfaces de voz y chat mejores"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "UJMrCTgJi0I": {
+   "t": "This Might Change Computers Forever",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-15T13:00:20+00:00",
+   "s": "Theo prueba en directo SkyDive, la herramienta de OpenAI para controlar el ordenador con la voz sin ratón ni teclado, manejando su Mac y valorando si puede cambiar cómo usamos los ordenadores.",
+   "p": [
+    "SkyDive de OpenAI: controlar el ordenador por voz",
+    "Prueba en directo manejando un Mac",
+    "Reflexión sobre si sustituirá a ratón y teclado"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
+  "OvlxQGTuwow": {
+   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-15T12:39:27+00:00",
+   "s": "Two Minute Papers repasa la system card de GPT-6.3 Astra de OpenAI y ejemplos compartidos por usuarios, centrándose en que el modelo es más capaz pero también más difícil de controlar.",
+   "p": [
+    "Basado en la system card de seguridad de GPT-6.3 Astra",
+    "Ejemplos de capacidades publicados por usuarios",
+    "Más capacidad trae más dificultad para controlar el modelo"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-16T06:56:23Z"
+  },
   "DvNdeyHjQAs": {
    "t": "Codex is so back (and I am too)",
    "ch": "Theo - t3.gg",
@@ -886,8 +1027,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 0,
+  "nuevos": 10,
   "pendientes": 0,
-  "notas": "Sin vídeos nuevos que resumir. videos.json actualizado hace ~17 h (sin fallos de feeds)."
+  "notas": "Transcripciones no disponibles (WebFetch a youtubetotranscript.com bloqueado por falta de permiso); los 10 resúmenes se hicieron con título y descripción."
  }
 }
