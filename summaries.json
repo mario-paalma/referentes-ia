@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-17T06:56:15Z",
+ "updated": "2026-12-17T18:56:07Z",
  "items": {
+  "sQtye43eyTs": {
+   "t": "Here's how Grok Bot runs my business",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-17T17:25:56+00:00",
+   "s": "Alex Finn enseña agentusecases.ai, un directorio de casos de uso de agentes que su agente GrokBot construye, promociona y mejora solo. Dice que generó 1.800 $ en un mes y unos 6.000 suscriptores con apenas 25 minutos de su tiempo.",
+   "p": [
+    "Pide al agente qué micronegocio encaja con tus intereses, audiencia y habilidades",
+    "Rutinas automáticas: revisiones de salud, newsletter, mejoras diarias y emails de recuperación",
+    "'Reverse prompting': más de la mitad de sus prompts son preguntas al agente",
+    "Apilar 3-4 micronegocios pequeños; un competidor es validación de la idea"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T18:56:07Z"
+  },
+  "AHDoM6KTTio": {
+   "t": "¿Funado por programar con IA?\n\nAlva Majo ha contado que utilizó Claude Code para desarrollar su últi",
+   "ch": "midudev",
+   "at": "2026-12-17T15:18:02+00:00",
+   "s": "midudev comenta la polémica tras contar Alva Majo que usó Claude Code para programar su último videojuego. Aporta un dato: el 71 % de las publicaciones que opinaron estaban a favor de la IA, pero las críticas lograron un 63 % más de visualizaciones.",
+   "p": [
+    "Alva Majo desarrolló su último juego con ayuda de Claude Code",
+    "71 % de posturas a favor de la IA frente a un 26 % en contra",
+    "Las críticas obtuvieron un 63 % más de visualizaciones",
+    "Pregunta abierta: ¿dejarías de comprar un juego hecho con IA?"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T18:56:07Z"
+  },
+  "Zdf4kFHT_PA": {
+   "t": "Han vuelto a filtrar mis datos",
+   "ch": "midudev",
+   "at": "2026-12-17T14:30:04+00:00",
+   "s": "midudev repasa la filtración de Redsys, con medio millón de tarjetas expuestas y aviso tardío, y la sitúa en una ola de brechas: 7.090 notificadas a la AEPD de enero a octubre de 2026. Presenta brechas.es, un registro público y de código abierto, y ocho peticiones para cambiar la situación.",
+   "p": [
+    "Redsys: ~500.000 tarjetas expuestas (número, caducidad y CVV), aviso dos semanas después",
+    "AEPD: 7.090 avisos de brechas en 2026, unos 23 al día",
+    "También repasa casos de LaLiga, Sanitas, Renfe y Endesa",
+    "Lanza brechas.es (open source) con un manifiesto de ocho medidas"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-17T18:56:07Z"
+  },
+  "oOSVfJ3PUIs": {
+   "t": "My New Favorite Skill Is Effortless",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-17T13:00:34+00:00",
+   "s": "Theo presenta su nueva 'skill' favorita para agentes de programación: en lugar de solo trabajar de forma autónoma, le ayuda a volver a meterse en el bucle y terminar problemas que había dejado aparcados. El resumen se basa solo en la descripción del vídeo.",
+   "p": [
+    "Skill para agentes de código centrada en retomar tareas pendientes",
+    "Busca devolver al desarrollador al bucle, no solo automatizar",
+    "Continúa su serie sobre skills favoritas para programar con IA"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-17T18:56:07Z"
+  },
+  "jSa7wTzZ1Pg": {
+   "t": "Neon's Performance Fixes Are Insane",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-17T03:00:28+00:00",
+   "s": "Short de Theo sobre las mejoras de rendimiento de Neon, la base de datos Postgres serverless. Defiende que sigue siendo una buena opción y que la usa constantemente en sus proyectos.",
+   "p": [
+    "Neon (Postgres serverless) ha mejorado notablemente su rendimiento",
+    "Theo sigue usándola a diario y la recomienda"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T18:56:07Z"
+  },
   "4FM6xzpNBhs": {
    "t": "Short stream! Talking about astra, ssh, swarms and more",
    "ch": "Theo - t3.gg",
@@ -1200,7 +1272,7 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 10,
+  "nuevos": 5,
   "pendientes": 0,
   "notas": "WebFetch a youtubetotranscript.com sin permiso (no respondido); resúmenes hechos con título y descripción."
  }
