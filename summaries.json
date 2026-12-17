@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-16T18:55:53Z",
+ "updated": "2026-12-17T06:56:15Z",
  "items": {
+  "4FM6xzpNBhs": {
+   "t": "Short stream! Talking about astra, ssh, swarms and more",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-17T01:26:21+00:00",
+   "s": "Directo corto de Theo en el que charla de forma informal sobre Astra, SSH y los enjambres (swarms) de agentes, entre otros temas del momento. La descripción no detalla conclusiones concretas.",
+   "p": [
+    "Directo breve y sin guion, en formato charla",
+    "Temas: el modelo Astra, SSH y swarms de agentes",
+    "La descripción no aporta más detalle del contenido"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "PZLC3WKuvK8": {
+   "t": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+   "ch": "Cole Medin",
+   "at": "2026-12-17T01:00:10+00:00",
+   "s": "Cole Medin analiza por qué, si los agentes de código permiten programar mucho más rápido, las apps siguen sin terminarse. Habla de la 'máquina de slop' de añadir funciones sin fin y propone centrarse en un único problema y fijar en el PRD cómo medir el éxito en producción.",
+   "p": [
+    "La 'slop machine': añadir funciones aleja del lanzamiento",
+    "Elegir un solo problema que resolver primero, aunque seas el único usuario",
+    "Abrir el PRD con la métrica de éxito en producción",
+    "Comparte una skill de PRD de un solo problema"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "j2OwxOGwadU": {
+   "t": "This solution defies* expectations",
+   "ch": "3Blue1Brown",
+   "at": "2026-12-16T22:51:55+00:00",
+   "s": "3Blue1Brown plantea un puzzle de probabilidad y lo resuelve con la linealidad de la esperanza, mostrando cómo esta propiedad simplifica problemas que parecen complicados. Termina proponiendo más retos al espectador.",
+   "p": [
+    "Presenta un puzzle de probabilidad con solución sorprendente",
+    "Explica la linealidad de la esperanza",
+    "Aplica la idea al puzzle para resolverlo de forma elegante",
+    "Cierra con desafíos adicionales"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "14dHmsTnBpk": {
+   "t": "Self-Running AI Businesses Are Here with Grok Bot",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-16T22:00:11+00:00",
+   "s": "Alex Finn enseña agentusecases.ai, un directorio de casos de uso de agentes que su agente GrokBot construye, promociona y mejora casi solo: 1.800 $ el último mes y unos 6.000 suscriptores con ~25 min de su tiempo. Explican rutinas diarias, 'reverse prompting' y apilar micronegocios.",
+   "p": [
+    "GrokBot gestiona un negocio con apenas 25 min de dedicación humana",
+    "Ingresos de 1.800 $/mes y newsletter de ~6.000 suscriptores",
+    "Rutinas diarias del agente y reverse prompting para ideas",
+    "Apilar 3-4 micronegocios; la competencia valida la idea"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "QlDx8JtlNWM": {
+   "t": "Este vídeo mete miedo al miedo.\n\nUn programador pidió a Skydive de OpenAI que clonase Apple Notes us",
+   "ch": "midudev",
+   "at": "2026-12-16T19:34:27+00:00",
+   "s": "midudev comenta el caso de un programador que pidió a Skydive de OpenAI clonar Apple Notes con Claude Code y lo dejó trabajando solo: en unos 50 minutos obtuvo una réplica casi idéntica y con mejor rendimiento.",
+   "p": [
+    "Skydive (OpenAI) orquestó Claude Code sin intervención humana",
+    "Clon casi idéntico de Apple Notes en ~50 minutos",
+    "Según el autor, con mejor rendimiento que el original"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "jCQtBcP9uC4": {
+   "t": "How does a small company get to $100M?",
+   "ch": "Garret Flower",
+   "at": "2026-12-16T19:30:17+00:00",
+   "s": "Garret Flower defiende que una empresa pequeña llega a 100 M$ no contratando más gente según crece el trabajo, sino con sistemas que automatizan las tareas repetitivas para que el equipo se centre en decisiones y relaciones, como intentan en Immensity.",
+   "p": [
+    "No escalar contratando por cada aumento de trabajo",
+    "Automatizar el trabajo repetitivo con sistemas de IA",
+    "Las personas, centradas en decisiones y relaciones"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "5GQjVK2wR_I": {
+   "t": "El futuro de la IA está en buenas manos",
+   "ch": "midudev",
+   "at": "2026-12-16T18:45:24+00:00",
+   "s": "midudev analiza la entrevista de Dario Amodei, CEO de Anthropic, con TIME: sus predicciones sobre la IA para 2027, el impacto en el empleo y los riesgos para la humanidad, además de la anécdota de que consulta decisiones con un caballo.",
+   "p": [
+    "Repaso de la entrevista de Dario Amodei en TIME",
+    "Predicciones de Anthropic sobre la IA para 2027",
+    "Debate sobre empleo y riesgos existenciales de la IA",
+    "Anécdota viral: consulta sus decisiones con un caballo"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "iUk8zzzqHkU": {
+   "t": "You NEED to Stop Using One LLM for All Your AI Coding",
+   "ch": "Cole Medin",
+   "at": "2026-12-16T14:56:28+00:00",
+   "s": "Cole Medin sostiene que no hay que usar un solo LLM para programar: un modelo frontera que planifica y revisa con un modelo abierto como GLM escribiendo código salió unas 4 veces más barato con resultados similares. Lo muestra con Tirion, agente gratuito de Sonar.",
+   "p": [
+    "Planificar y revisar con modelo frontera, codificar con GLM",
+    "~4 veces más barato con resultados casi iguales",
+    "Tirion (Sonar) permite mezclar modelos de 31 proveedores"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "G08EfRjMtC4": {
+   "t": "El terrible delito de Alva Majo",
+   "ch": "midudev",
+   "at": "2026-12-16T14:30:12+00:00",
+   "s": "midudev analiza la polémica por que Alva Majo usara Claude Code para desarrollar su último videojuego, las críticas recibidas y el rechazo que sigue generando la IA entre programadores, y se pregunta si usar IA te hace peor desarrollador.",
+   "p": [
+    "Alva Majo desarrolló su último juego con Claude Code",
+    "Críticas y rechazo de parte de la comunidad",
+    "Debate: ¿usar IA te hace peor desarrollador?"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
+  "B8VvqTBBnYE": {
+   "t": "The Last Model Tier List of 2026 (I hope)",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-16T13:00:17+00:00",
+   "s": "Theo actualiza su tier list de modelos de IA de diciembre de 2026 para decidir cuál usar hoy, sobre todo para programar. La llegada de Astra 6.3 cambia bastante la clasificación respecto a su lista anterior.",
+   "p": [
+    "Tier list de modelos de IA de final de 2026",
+    "Enfoque práctico: qué modelo usar hoy para programar",
+    "Astra 6.3 reordena buena parte del ranking"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-17T06:56:15Z"
+  },
   "WsdgTvE8N4A": {
    "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
    "ch": "Two Minute Papers",
@@ -1056,7 +1200,7 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 2,
+  "nuevos": 10,
   "pendientes": 0,
   "notas": "WebFetch a youtubetotranscript.com sin permiso (no respondido); resúmenes hechos con título y descripción."
  }
