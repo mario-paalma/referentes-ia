@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:56:19Z",
+ "updated": "2026-12-18T18:50:44Z",
  "items": {
   "v4Ze_BUV9xw": {
    "t": "ChatGPT's Skydive vs Computer Use",
@@ -1369,8 +1369,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 7,
+  "nuevos": 0,
   "pendientes": 0,
-  "notas": "WebFetch a youtubetotranscript.com sin permiso (no respondido); resúmenes hechos con título y descripción."
+  "notas": "Sin vídeos nuevos por resumir; videos.json actualizado hace menos de 24 h."
  }
 }
