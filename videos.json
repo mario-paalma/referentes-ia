@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:06:27+00:00",
+ "updated": "2026-12-18T12:31:17+00:00",
  "fails": [],
  "videos": [
   {
@@ -9,7 +9,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 175,
+   "vw": 770,
    "tx": "I bring Dan Shipper from Every on the pod to demo Skydive, an agent you talk to while it uses your computer in real time. Dan runs it live on my Twitter, has it find a tweet worth discussing, and has it write a Google Doc pitching Skydive to me and my audience, all by voice. We cover how Skydive compares with earlier computer use, what it costs, and the hands-free moments where Dan reaches for it. Then we get into what it means for builders: apps designed for agent users, AI bans as openings, and why playing with new tools pays off right now.\n\nKey Points\n\n• Skydive keeps me in the loop with real-time voice, so I can redirect it mid-task.\n• It moves faster than a person on a mouse and keyboard, fast enough to play Hearthstone.\n• Dan gets about 5 hours a week on OpenAI's Pro plan, so he saves Skydive for hands-free moments like cooking dinner.\n• Agents raise the ceiling on app complexity, since the agent reads the interface and the person sees the results.\n• Sites that block AI agents, like Amazon with Muse, open room for AI-native competitors.\n• The best move right now is to play with it and map what it can do.\n\nNumbered Section Summaries\n\n1. The First Live Demo \n\nDan opens Skydive from a small icon and asks it, by voice, to open my Twitter in a new tab and find a tweet worth discussing on the show. He then has it open a Google Doc and pitch Skydive to me and my audience, based on what I usually tweet about. It moves quick, and a few spoken requests turn into a full brief.\n\n2."
   },
   {
@@ -19,7 +19,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 505,
+   "vw": 1705,
    "tx": "Alex Finn joins me to show agentusecases.ai, a directory of AI agent use cases that his GrokBot agent builds, markets, and improves on its own. It made $1,800 last month and grew a newsletter to about 6,000 subscribers, and Alex puts his total time on it at about 25 minutes. He walks through how his agent picked the idea, the daily routines that keep the business running, and how he uses reverse prompting to find the next one. We also talk about stacking three or four micro businesses, why small bets are hard to copy, and why a competitor counts as validation.\n\nKey Points\n\n• Ask your agent which micro business fits your interests, audience, and skills, then let it build and run it.\n• Routines do the ongoing work: health checks, newsletter reviews, daily improvements, and win-back emails.\n• Alex aims for more than half his prompts to be questions, such as \"What's the best way to do this?\"\n• Build businesses that get better as the models get better.\n• Three or four small winners can pay for the life you want, and each one feeds the next.\n• A competitor shows that people want the thing you're building.\n\nNumbered Section Summaries\n\n1. A Business That Runs Itself \n\nEvery morning, GrokBot scrapes Reddit, Twitter, and other sites for ways people use AI, then posts what it finds to agentusecases.ai with SEO and AEO in place. It also writes and sends a morning newsletter that has grown to about 6,000 subscribers. The site made $1,800 last month from advertisers and sends traffic to Al"
   },
   {
@@ -29,7 +29,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": true,
-   "vw": 3522,
+   "vw": 10164,
    "tx": "Frontier models can no longer just be \"capable\" they have to be \"coherent\" now as well \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#ai #programming #coding #neon"
   },
   {
@@ -39,7 +39,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 31155,
+   "vw": 38419,
    "tx": "Actualización: grabado el 14 de diciembre; HashiCorp restauró Terraform Cloud el día 15.\n\nHackean HashiCorp, Terraform Cloud lleva días paralizado y las empresas afectadas siguen esperando respuestas. Analizamos el ataque, sus consecuencias y la sorprendente gestión de la crisis por parte de IBM. Menos mal que el software ya estaba solucionado.\n\nCapítulos:\n0:00 Hackean HashiCorp y paralizan Terraform Cloud\n0:19 Qué es Terraform y Terraform Cloud\n0:48 Cómo fue el ataque\n1:38 Cronología del hackeo\n2:09 Terraform Cloud, suspendido desde el 9 de diciembre\n2:34 Empresas sin acceso y sin información\n3:33 Ni un aviso en la web de HashiCorp\n3:53 Lo que HashiCorp cuenta a sus clientes\n4:34 ¿IBM ha ordenado callar?\n5:21 La web sigue dejando registrarte\n5:44 Que no es la empresa del tío Paco\n6:23 ¿No decían que el software ya estaba solucionado?"
   },
   {
@@ -49,7 +49,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 1901,
+   "vw": 2277,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -59,7 +59,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 820,
+   "vw": 1083,
    "tx": "I bring Dan Shipper from Every on the pod to demo Skydive, an agent you talk to while it uses your computer in real time. Dan runs it live on my Twitter, has it find a tweet worth discussing, and has it write a Google Doc pitching Skydive to me and my audience, all by voice. We cover how Skydive compares with earlier computer use, what it costs, and the hands-free moments where Dan reaches for it. Then we get into what it means for builders: apps designed for agent users, AI bans as openings, and why playing with new tools pays off right now.\n\nKey Points\n\n• Skydive keeps me in the loop with real-time voice, so I can redirect it mid-task.\n• It moves faster than a person on a mouse and keyboard, fast enough to play Hearthstone.\n• Dan gets about 5 hours a week on OpenAI's Pro plan, so he saves Skydive for hands-free moments like cooking dinner.\n• Agents raise the ceiling on app complexity, since the agent reads the interface and the person sees the results.\n• Sites that block AI agents, like Amazon with Muse, open room for AI-native competitors.\n• The best move right now is to play with it and map what it can do.\n\nNumbered Section Summaries\n\n1. The First Live Demo \n\nDan opens Skydive from a small icon and asks it, by voice, to open my Twitter in a new tab and find a tweet worth discussing on the show. He then has it open a Google Doc and pitch Skydive to me and my audience, based on what I usually tweet about. It moves quick, and a few spoken requests turn into a full brief.\n\n2."
   },
   {
@@ -69,7 +69,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 101788,
+   "vw": 155273,
    "tx": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating…\n\n80k Hours: https://www.youtube.com/@eightythousandhours\n\nExclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - how good is GPT-6.3 Astra?\n05:00 - OpenAI Skydive\n06:10 - passwords and handwriting\n08:58 - hallucinations\n11:31 - still missing common sense\n14:51 - is AI speeding up AI?\n19:20 - the explosion ratio\n25:09 - why curves mislead\n27:52 - Anthropic's risk update\n30:29 - eval awareness\n34:14 - Amodei and inevitability\n\nAnthropic working paper, Recursive Self-Improvement and the Pace of AI Progress: https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf\n\nIntroducing GPT-6.3 Astra (OpenAI): https://openai.com/index/introducing-gpt-6-3-astra/\n\nGPT-6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nAnthropic Alignment Risk Update, December 2026: https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf\n\nTIME Person of the Year 2026, Dario Amodei: https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/\n\nTIME interview with Dario Amodei (video): https://www.youtube.com/watch?v=owfR2IAV-dk"
   },
   {
@@ -79,7 +79,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 1325,
+   "vw": 1921,
    "tx": "Alex Finn joins me to show agentusecases.ai, a directory of AI agent use cases that his GrokBot agent builds, markets, and improves on its own. It made $1,800 last month and grew a newsletter to about 6,000 subscribers, and Alex puts his total time on it at about 25 minutes. He walks through how his agent picked the idea, the daily routines that keep the business running, and how he uses reverse prompting to find the next one. We also talk about stacking three or four micro businesses, why small bets are hard to copy, and why a competitor counts as validation.\n\nKey Points\n\n• Ask your agent which micro business fits your interests, audience, and skills, then let it build and run it.\n• Routines do the ongoing work: health checks, newsletter reviews, daily improvements, and win-back emails.\n• Alex aims for more than half his prompts to be questions, such as \"What's the best way to do this?\"\n• Build businesses that get better as the models get better.\n• Three or four small winners can pay for the life you want, and each one feeds the next.\n• A competitor shows that people want the thing you're building.\n\nNumbered Section Summaries\n\n1. A Business That Runs Itself \n\nEvery morning, GrokBot scrapes Reddit, Twitter, and other sites for ways people use AI, then posts what it finds to agentusecases.ai with SEO and AEO in place. It also writes and sends a morning newsletter that has grown to about 6,000 subscribers. The site made $1,800 last month from advertisers and sends traffic to Al"
   },
   {
@@ -89,7 +89,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 9147,
+   "vw": 10383,
    "tx": "¿Funado por programar con IA?\n\nAlva Majo ha contado que utilizó Claude Code para desarrollar su último videojuego y se ha liado una buena. 🍿\n\nPero hay un dato curioso…\n\n📊 El 71 % de las publicaciones que tomaron postura estaban a favor de la IA, frente al 26 % en contra.\n\nSin embargo, las críticas consiguieron un 63 % más de visualizaciones.\n\nDicho esto. ¿Está mal usar IA?\n\n¿Dejarías de comprar un videojuego si supieras que se ha programado con IA?\n\n#Programación #InteligenciaArtificial #ClaudeCode #GameDev #AlvaMajo #short"
   },
   {
@@ -99,7 +99,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 94735,
+   "vw": 107680,
    "tx": "Estoy harto de recibir correos diciendo que mis datos se han filtrado. Lo último: Redsys, la pasarela por la que pasan los pagos de la mayoría de bancos españoles, con medio millón de tarjetas expuestas (número, caducidad y CVV) y un aviso que llegó dos semanas después.\n\nY no es un caso aislado. De enero a octubre de 2026, la Agencia Española de Protección de Datos recibió 7.090 avisos de brechas: unos 23 al día. En este vídeo te cuento qué se sabe de lo de Redsys, qué no me cuadra, qué pasa con LaLiga, Sanitas, Renfe o Endesa, y las ocho cosas que pido para que esto cambie.\n\n🔗 Enlaces\nRegistro público de brechas en España: https://brechas.es\nCódigo abierto en GitHub: https://github.com/midudev/brechas.es\nManifiesto completo: https://brechas.es/manifiesto/\n¿Conoces una brecha que no está? Avisa aquí: https://brechas.es/avisar/\nLa ficha de Redsys, con fuentes y qué puedes hacer: https://brechas.es/brecha/redsys-2026-12-14/\nAyuda gratuita de INCIBE (017): https://www.incibe.es/linea-de-ayuda-en-ciberseguridad\n\n⏱️ Capítulos\n00:00 Mis datos, filtrados otra vez\n00:45 23 brechas al día en España\n01:10 Redsys: medio millón de tarjetas expuestas\n02:06 Lo que no me cuadra del CVV\n02:36 Dos semanas para avisar\n03:39 ¿Cómo entraron? El rumor del ataque XXE (sin confirmar)\n05:00 El comunicado de Redsys\n06:04 Ni un aviso en su página web\n07:07 ¿Por qué no avisaron antes?\n07:59 No es solo Redsys: LaLiga, Sanitas, Renfe, Endesa...\n09:13 Las ocho cosas que pido\n10:19 brechas.es, un registro "
   },
   {
@@ -109,7 +109,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 146698,
+   "vw": 167222,
    "tx": "This time, my new favorite skill isn't just something that runs autonomously, it helps you get back into the loop so you can finish problems that you put off solving\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  for the awesome edit 🙏\n\n#ai #skills #programming #coding"
   },
   {
@@ -119,7 +119,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": true,
-   "vw": 3895,
+   "vw": 4096,
    "tx": "Yes Neon is still good and yes I'm still using it all the time. \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#neon #google #programming"
   },
   {
@@ -129,7 +129,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 6475,
+   "vw": 6941,
    "tx": "Get started with Eney: https://bit.ly/Eney_ColeMedin3\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nIf coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re excited to launch, spend another month adding features, and somehow be further away from getting it out the door.\n\nIn this video I talk about what I call the slop machine, how I pick the one problem worth solving first (even when I’m my only user), and why the very top of my PRD says how I’ll measure success in production.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp is available in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- The one-problem PRD skill I show in the video:\nhttps://github.com/coleam00/skills/tree/main/.claude/skills/one-problem-prd\n\n- Archon, the open source project behind my software factory\nhttps://github.com/coleam00/Archon\n\n- Vodafone's A/B test: a faster landing page, 8% more sales\nhttps://web.dev/case-studies/vodafone\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Why is it still so hard to ship?\n0:36 The slop machine\n1:55 \"I'll just try it\" never stays small\n2:53 Be the product manager for your agents\n3:36 The one problem worth solving first\n4:28 The top of my PRD\n5:18 Example: an invoicing app\n6:13 Sponsor: Eney\n7:20 Measure success be"
   },
   {
@@ -139,7 +139,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": false,
-   "vw": 770796,
+   "vw": 830147,
    "tx": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simply share the videos.\nHome page: https://www.3blue1brown.com\n\nTimestamps:\n0:00 - Puzzle introduction\n2:56 - Productive procrastination\n6:55 - Linearity of expectations\n10:57 - Applying it to our puzzle\n15:56 - More challenges\n\n------------------\n\nThese animations are largely made using a custom Python library, manim.  See the FAQ comments here:\nhttps://3b1b.co/faq#manim\n\nMusic by Vincent Rubinetti.\nhttps://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown\nhttps://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.\n\nMailing list: https://3blue1brown.substack.com\nTwitter: https://twitter.com/3blue1brown\nBluesky: https://bsky.app/profile/3blue1brown.com\nInstagram: https://www.instagram.com/3blue1brown\nReddit: https://www.reddit.com/r/3blue1brown\nFacebook: https://www.facebook.com/3blue1brown\nPatreon: https://patreon.com/3blue1brow"
   },
   {
@@ -149,7 +149,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": false,
-   "vw": 70029,
+   "vw": 75304,
    "tx": "Get your Smart CRM at https://clickhubspot.com/9db86b\n\nAlex Finn joins me to show agentusecases.ai, a directory of AI agent use cases that his GrokBot agent builds, markets, and improves on its own. It made $1,800 last month and grew a newsletter to about 6,000 subscribers, and Alex puts his total time on it at about 25 minutes. He walks through how his agent picked the idea, the daily routines that keep the business running, and how he uses reverse prompting to find the next one. We also talk about stacking three or four micro businesses, why small bets are hard to copy, and why a competitor counts as validation.\n\nTimestamps\n\n00:00 – Intro\n03:49 – Sponsor: HubSpot\n05:10 – Walk Through Alex’s Busienss\n06:43 – The Results\n08:05 – Assets That Compound\n10:03 – Why GrokBot and how to set it up\n12:31 – How Agents Run the Business\n17:30 – Picking an Idea\n20:27 – Questions and Routines\n24:14 – Autopilot for Any Business\n26:08 – The Case for Small Bets\n31:51 – Closing Thoughts\n\nKey Points\n\n• Ask your agent which micro business fits your interests, audience, and skills, then let it build and run it.\n• Routines do the ongoing work: health checks, newsletter reviews, daily improvements, and win-back emails.\n• Alex aims for more than half his prompts to be questions, such as \"What's the best way to do this?\"\n• Build businesses that get better as the models get better.\n• Three or four small winners can pay for the life you want, and each one feeds the next.\n• A competitor shows that peopl"
   },
   {
@@ -159,7 +159,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 113368,
+   "vw": 116461,
    "tx": "Este vídeo mete miedo al miedo.\n\nUn programador pidió a Skydive de OpenAI que clonase Apple Notes usando Claude Code y se fue a cocinar...\n\n50 minutos después tenía una réplica casi idéntica. Sin intervención humana. Y encima con mejor rendimiento.\n\nMe ha volado la cabeza... ¿y tú qué opinas?\n\n#software #claudecode #skydive #openai #programacion #short"
   },
   {
@@ -169,7 +169,7 @@
    "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
    "n": "Garret Flower",
    "sh": true,
-   "vw": 27,
+   "vw": 28,
    "tx": "How does a small company get to $100M?\n\nNot by living in the inbox.\nNot by adding a hire every time the work grows.\n\nBy building a system that does the repeat work, so your people can spend their time on decisions and relationships.\n\nThat’s what we’re building at Immensity.\n\n#startups #founders #ai #buildinpublic"
   },
   {
@@ -179,7 +179,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 56440,
+   "vw": 57265,
    "tx": "El CEO de Anthropic consulta sus decisiones con un caballo. Y sí, va en serio. Analizamos la entrevista de Dario Amodei con TIME, sus predicciones sobre la IA para 2027, el futuro del empleo y los riesgos para la humanidad. ¿Héroe o villano?"
   },
   {
@@ -189,7 +189,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": true,
-   "vw": 1769,
+   "vw": 1817,
    "tx": "You should never be using the same model for all of your AI coding anymore. In my testing, a big frontier model planning and reviewing with an open model like GLM writing the code came out about four times cheaper with basically the same results.\n\nTirion, a new free coding agent from Sonar, makes mixing models really easy. You can bring your own models from 31 providers (API keys, local models, or a Codex or GitHub Copilot subscription) and mix them in one session, so for example, you can use GPT to plan, GLM to build, and Opus to review.\n\nYou can also connect it to SonarQube with Sonar Vortex, so the checks run inside the agent loop and you can use cheaper models for the heavy lifting and still trust the code they write.\n\nTry Tirion: https://fandf.co/3Xrk0Cd\n\nThanks to Sonar for working with me on this! #ad"
   },
   {
@@ -199,7 +199,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 176504,
+   "vw": 180483,
    "tx": "Alva Majo ha cometido el terrible \"delito\" de utilizar Claude Code para desarrollar su último videojuego. Analizamos la polémica, las críticas y el rechazo que sigue generando la inteligencia artificial en el mundo de la programación. ¿Usar IA te hace peor desarrollador?\n\nArticulo analizado: https://x.com/5ro4/status/2130671260594303323"
   },
   {
@@ -209,7 +209,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 217143,
+   "vw": 222266,
    "tx": "It's December so it's time for another round of \"which model should you actually be using today\" so lets get into it, cause Astra 6.3 shook things up a bunch.\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  for the awesome edit 🙏\n\n#ai #programming #coding #tierlist"
   },
   {
@@ -219,7 +219,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 343262,
+   "vw": 355298,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -229,7 +229,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": false,
-   "vw": 47342,
+   "vw": 48560,
    "tx": "I bring Dan Shipper from Every on the pod to demo Skydive, an agent you talk to while it uses your computer in real time. Dan runs it live on my Twitter, has it find a tweet worth discussing, and has it write a Google Doc pitching Skydive to me and my audience, all by voice. We cover how Skydive compares with earlier computer use, what it costs, and the hands-free moments where Dan reaches for it. Then we get into what it means for builders: apps designed for agent users, AI bans as openings, and why playing with new tools pays off right now.\n\nTimestamps\n\n00:00 – Intro\n02:13 – Meet Skydive\n04:08 – Skydive vs Computer Use\n04:08 – When to use Skydive\n06:49 – Building for Agents and Humans\n09:14 – Your AI Ban Is My Opportunity\n10:04 – Faster Than Human\n12:31 – The Early Days of a New Platform\n14:36 – Where the Internet Is Headed\n16:20 – Closing Thoughts\n\nKey Points\n\n• Skydive keeps me in the loop with real-time voice, so I can redirect it mid-task.\n• It moves faster than a person on a mouse and keyboard, fast enough to play Hearthstone.\n• Dan gets about 5 hours a week on OpenAI's Pro plan, so he saves Skydive for hands-free moments like cooking dinner.\n• Agents raise the ceiling on app complexity, since the agent reads the interface and the person sees the results.\n• Sites that block AI agents, like Amazon with Muse, open room for AI-native competitors.\n• The best move right now is to play with it and map what it can do.\n\nNumbered Section Summaries\n\n1. The First Live Demo \n\nDan "
   },
   {
@@ -239,7 +239,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 6540,
+   "vw": 7482,
    "tx": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.\n\n(Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!)\n\nThe real signal is what happens in production, sometimes weeks later: did the PR actually get merged, did the ticket actually get resolved? We get into when you really need durable execution (and when you don't yet), how orchestration and agent memory fit together, and the simple setup that lets your agents improve themselves!\n\nThanks to Inngest for sponsoring this interview!\nhttps://inngest.link/cole-medin-yt\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp is available in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Inngest is open source (GitHub):\nhttps://github.com/inngest/inngest\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Tony Holdstock-Brown, Founder of Inngest\n0:39 What Inngest Does and Why Orchestration Matters\n2:13 Durability Before AI Was a Thing\n6:12 When You Actually Need Durable Execution\n9:35 Plugging In an Orchestrator After You Prototype\n12:16 Orchestration vs Agent Memory\n17:17 Subagents and Lost Context\n18:54 Token Use and Watching Subagents\n21:24 Changing Prompts and Models Mid-Run\n24:18 Evals Are Just Unit Tests\n26:34 Durability for Non-Deterministic Agents\n29:43 Scoring Agents on Outcomes Weeks La"
   },
   {
@@ -249,7 +249,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 2156,
+   "vw": 2195,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -259,7 +259,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 52635,
+   "vw": 53262,
    "tx": "¿Puede la inteligencia artificial leer tu mente? Meta acaba de presentar Universal Brain Model, una IA capaz de interpretar la actividad cerebral, identificar imágenes que estás viendo y descifrar lo que escribes. Te explico cómo funciona, sus posibilidades y hasta dónde puede llegar. ¡El futuro ya está aquí!"
   },
   {
@@ -269,7 +269,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 26566,
+   "vw": 26951,
    "tx": "🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANAS en enterarnos.\n\nHan hackeado Redsys, la plataforma por la que pasan buena parte de los pagos con tarjeta en España, en plena campaña del Black Friday.\n\n💳 ¿Qué datos podrían haberse filtrado?\n\n→ Número completo de tarjeta\n→ Fecha de caducidad\n→ Código de seguridad CVV\n\nCasi nada. 🫠\n\nRedsys asegura que detectó y neutralizó el ataque el 30 de noviembre, pero no lo hizo público hasta el 14 de diciembre.\n\nSu explicación es que avisar antes podría haber dado ventaja a los ciberdelincuentes.\n\nY aunque aseguran que no han detectado fraudes relacionados con el ataque, ya hay usuarios denunciando cargos sospechosos cuya relación con el incidente todavía no se ha confirmado.\n\n👨‍💻 ¿Cómo consiguieron entrar?\n\nTodavía no han explicado los detalles técnicos. Una de las hipótesis que circulan apunta a una vulnerabilidad XXE, conocida desde hace más de 20 años.\n\n⚠️ Si introdujiste manualmente los datos de tu tarjeta en una tienda online durante el Black Friday o el Cyber Monday…\n\n✅ Activa las notificaciones de cada pago.\n✅ Revisa los movimientos de tu tarjeta.\n✅ Pregunta a tu banco si estás afectado.\n✅ Si detectas un cargo desconocido, bloquea la tarjeta y avisa inmediatamente a tu banco.\n\n🚩 Y mucho cuidado con las llamadas y SMS que aprovechen este hackeo para hacerse pasar por tu banco. Nunca compartas tus claves ni códigos de verificación.\n\n¿A ti te ha avisado ya tu banco o te has enterado "
   },
   {
@@ -279,7 +279,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": true,
-   "vw": 1560,
+   "vw": 1576,
    "tx": "Running my local agent crew on the ASUS ProArt P16, powered by NVIDIA RTX Spark. 176 GitHub issues in a day: about $6.60 through a cloud API vs about $0.24 in electricity.\n\nASUS ProArt P16: https://asus.click/h7607_cole_medin\nFull setup and results: https://github.com/coleam00/local-agent-crew\n\n#ad @ASUS sponsored this video and gifted me the laptop!"
   },
   {
@@ -289,7 +289,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 210725,
+   "vw": 212877,
    "tx": "GPT-6.3 Astra me ha volado la cabeza. Analizamos el nuevo modelo de OpenAI, su modo persistente de hasta 24 horas, sus capacidades de programación, generación 3D y remasterización de vídeos en 4K. ¿Estamos ante la IA más potente hasta la fecha?\n\n00:00 GPT-6.3 Astra: ¿La mejor IA del mundo?\n00:46 Modo persistente de 24 horas y vídeos en 4K\n04:42 SkyDive: controla tu ordenador con la voz\n12:32 Una revolución para la accesibilidad\n16:45 ¿Cómo funciona SkyDive?\n19:01 Precios, límites y disponibilidad\n23:17 Videojuegos increíbles creados con IA\n26:50 Astra frente a la competencia\n27:43 Dragon Ball remasterizado en 4K"
   },
   {
@@ -299,7 +299,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": true,
-   "vw": 7129,
+   "vw": 7259,
    "tx": "Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏"
   },
   {
@@ -309,7 +309,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 377588,
+   "vw": 379618,
    "tx": "OpenAI made Skydive, an ai tool that makes your mouse and keyboard useless... so I tried controlling my Mac by voice live on stream :D\n\nThanks to Parallel for Sponsoring! Check them out here: \nhttps://soydev.link/parallel\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #openai"
   },
   {
@@ -319,7 +319,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 232074,
+   "vw": 234607,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -329,7 +329,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 44801,
+   "vw": 45247,
    "tx": "Qué salvajada lo que ha presentado OpenAI. Skydive me ha dejado con la boca abierta.\n\nManejar con la voz en tiempo real tu ordenador. Si de verdad funciona como en los vídeos...\n\nPodríamos estar ante la mayor revolución de cómo manejamos un ordenador desde la invención del ratón.\n\nPor ahora, sólo macOS y para planes de 100$ para arriba. Y en Europa, tenemos que esperar.\n\n¿Qué te ha parecido?\n\n#openai #software #programacion #chatgpt #informatica #short"
   },
   {
@@ -339,7 +339,7 @@
    "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
    "n": "Garret Flower",
    "sh": false,
-   "vw": 1556,
+   "vw": 1561,
    "tx": "What would your 1st AI Employee do for you? Find out in 60 seconds:\nhttps://immensity.com/delegate?src=yt-nyc-week-desc&utm_source=youtube&utm_medium=desc&utm_campaign=nyc-week\n\nDay two in New York with the Immensity team. A Fortune 500 company reached out to talk about AI delegates, so we took the call. After that: a live call in the car with a potential client, an all-hands push to get delegate onboarding from an hour down to under five minutes, a walk through the Upper East Side and Central Park, and the whole team at the top of The Edge at night.\n\nNo highlight reel. This is what building an AI company actually looks like, day to day.\n\nChapters\n0:00 New York\n0:25 Previously on Inside Immensity\n1:06 A Fortune 500 company reaches out\n2:32 What a delegate is\n2:54 After the call\n5:23 A live call with a potential client\n7:17 Debrief in the car\n8:19 The pre-delegate and post-delegate revolution\n8:43 Upper East Side\n9:25 Why the team is in New York\n9:50 Onboarding a delegate in under 5 minutes\n10:13 The team\n11:37 On the way to The Edge\n12:25 The Edge\n13:08 Why I brought everyone up here\n13:45 The $1M+ deal\n14:57 Goodnight from New York\n\nWatch The Journey from the start:\nEpisode 1: https://youtu.be/ptGJILBtif4\nEpisode 2: https://youtu.be/--aws5lhbPg\n\nI’m Garret Flower. I sold my last company for 8 figures, and now I’m building Immensity in New York: AI delegates for the 90% of the workforce that isn’t technical."
   },
   {
@@ -349,7 +349,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": false,
-   "vw": 96968,
+   "vw": 98660,
    "tx": "Nano Banana 3, Google's most advanced image model is LIVE, try them for yourself: https://startup-ideas-pod.link/nano-banana-3\n\nI sit down with Nick from Orgo to map out the AI agency he would start today if he had to begin from scratch. Nick lays out four steps: diagnose a business, solve its bottleneck up front with a permissionless project, sell a 30-day implementation, then rent out managed AI employees for recurring revenue. We cover why service-as-software businesses see 70 to 90% gross margins, the four skill sets Nick calls the software, design, data, and content factories, and how to land your first customers through people you already know. We finish with a tier list of AI agency offers, from S-tier fractional AI operators to F-tier AI receptionists.\n\nTimestamps\n\n00:00 – Intro\n02:30 – Sponsor: Google\n04:01 – The Rules of Business Flipped\n10:32 – Selling Outcomes at Software Margins\n17:11 – From One Month of Runway to Revenue\n21:29 – Permissionless Projects and Infiltration\n31:09 – The Four Factories\n39:08 – Landing Your First Customers\n43:53 – Why Orgo Is Going Back to Agency\n47:35 – The Four-Step Playbook\n46:46 – The AI Agency Tier List\n01:08:34 – Closing Thoughts\n\nKey Points\n\n• Agents let an AI-native agency grow revenue with a small team, so margins rise as the business scales.\n• Diagnose a business from its funnel, then send the fix up front as a permissionless project.\n• Sell a 30-day implementation at a higher ticket, half up front and half on completion.\n• Af"
   },
   {
@@ -359,7 +359,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": true,
-   "vw": 1919,
+   "vw": 1935,
    "tx": "I leaked an API key live on stream once. With Databricks Unity Gateway, your whole team runs their coding agents through one governed path, whether that's Claude Code, Codex, GitHub Copilot, ChatGPT, Cursor or Gemini, with no provider API key on anyone's laptop.\n\nTry Databricks Unity Gateway: https://share.influsoft.com/Cole.YT\n\nThanks to Databricks for sponsoring this! #ad @databricksinc #DatabricksPartner"
   },
   {
@@ -369,7 +369,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 208882,
+   "vw": 209538,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -379,7 +379,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 8479,
+   "vw": 8588,
    "tx": "Alex Finn joins me about three hours after Astra 6.3 came out, and he calls it the best model ever. We show the taste it brings on its own, from an extraction shooter it built off 24 concept images it generated itself to a lemon soda brand it made when I asked for a $10 million business. Alex explains how to prompt it with questions, how the new persistent mode keeps it working until a job is done, and why the extra usage should make you ten times more ambitious. We close on context as a moat and why industries allergic to AI are the best place to use it.\n\nKey Points\n\n• Astra 6.3 shows taste on its own, generating concept art, textures, and demo videos before it builds.\n• Ask it questions the way you would ask Michael Jordan, and lean on it for the ideas and the taste.\n• Add your own skills and interests to a \"make me a business\" prompt to get results that fit you.\n• Persistent mode keeps the model working, for up to 12 hours by Alex's account, until the objective is done.\n• Alex spent about 2% of his usage on 100 tasks, so he calls ambition the new moat.\n• Movies, music, and video games are allergic to AI, which gives an AI-native builder a big edge there.\n\nNumbered Section Summaries\n\n1. The Best Model Ever, a Few Hours In \n\nWe recorded about three hours after Astra 6.3 came out, and Alex calls it the smartest model, the best at assets and 3D models, and the most interesting to talk to. He sees usage as the bigger story, recalling OpenAI's claim of three times more usage tha"
   },
   {
@@ -389,7 +389,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 13210,
+   "vw": 13568,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -409,7 +409,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 4484,
+   "vw": 4518,
    "tx": "Alex Finn joins me about three hours after Astra 6.3 came out, and he calls it the best model ever. We show the taste it brings on its own, from an extraction shooter it built off 24 concept images it generated itself to a lemon soda brand it made when I asked for a $10 million business. Alex explains how to prompt it with questions, how the new persistent mode keeps it working until a job is done, and why the extra usage should make you ten times more ambitious. We close on context as a moat and why industries allergic to AI are the best place to use it.\n\nKey Points\n\n• Astra 6.3 shows taste on its own, generating concept art, textures, and demo videos before it builds.\n• Ask it questions the way you would ask Michael Jordan, and lean on it for the ideas and the taste.\n• Add your own skills and interests to a \"make me a business\" prompt to get results that fit you.\n• Persistent mode keeps the model working, for up to 12 hours by Alex's account, until the objective is done.\n• Alex spent about 2% of his usage on 100 tasks, so he calls ambition the new moat.\n• Movies, music, and video games are allergic to AI, which gives an AI-native builder a big edge there.\n\nNumbered Section Summaries\n\n1. The Best Model Ever, a Few Hours In \n\nWe recorded about three hours after Astra 6.3 came out, and Alex calls it the smartest model, the best at assets and 3D models, and the most interesting to talk to. He sees usage as the bigger story, recalling OpenAI's claim of three times more usage tha"
   },
   {
@@ -429,7 +429,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 7837,
+   "vw": 7999,
    "tx": "Alex Finn joins me about three hours after Astra 6.3 came out, and he calls it the best model ever. We show the taste it brings on its own, from an extraction shooter it built off 24 concept images it generated itself to a lemon soda brand it made when I asked for a $10 million business. Alex explains how to prompt it with questions, how the new persistent mode keeps it working until a job is done, and why the extra usage should make you ten times more ambitious. We close on context as a moat and why industries allergic to AI are the best place to use it.\n\nKey Points\n\n• Astra 6.3 shows taste on its own, generating concept art, textures, and demo videos before it builds.\n• Ask it questions the way you would ask Michael Jordan, and lean on it for the ideas and the taste.\n• Add your own skills and interests to a \"make me a business\" prompt to get results that fit you.\n• Persistent mode keeps the model working, for up to 12 hours by Alex's account, until the objective is done.\n• Alex spent about 2% of his usage on 100 tasks, so he calls ambition the new moat.\n• Movies, music, and video games are allergic to AI, which gives an AI-native builder a big edge there.\n\nNumbered Section Summaries\n\n1. The Best Model Ever, a Few Hours In \n\nWe recorded about three hours after Astra 6.3 came out, and Alex calls it the smartest model, the best at assets and 3D models, and the most interesting to talk to. He sees usage as the bigger story, recalling OpenAI's claim of three times more usage tha"
   },
   {
@@ -439,7 +439,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 83999,
+   "vw": 89079,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with Kevin Zhang, a partner at Bain Capital Ventures (BCV), in San Francisco. I join investment discussions and meetings with founders, and visit portfolio companies including Cognition and Flapping Airplanes. The partners recently raised $1.6 billion for their 11th fund.\n\nFounded in 2001 within the Bain Capital Group ($225B AUM), BCV sits alongside teams investing in private equity, credit, real estate and life sciences. Kevin calls its approach “full stack capitalism,” drawing on that wider network to help founders find customers, financing and expertise across industries.\n\nI follow Kevin into the meetings where the team researches new investments and works through product and sales decisions with founders. We visit companies building AI coding tools, robots for manufacturing and new approaches to model training, while Kevin explains what draws him to particular founders.\n\nInside this episode:\n- Ron Miasnik on how Cognition uses Devin, which he says writes around 95% of the company’s code.\n- Executives from Bain Capital’s private equity portfolio visiting AI companies in San Francisco.\n- An investment discussion about what AI models can and cannot yet do in biology.\n- Sam Kececi, founder of The Sentience Company, on choosing between individual adoption and selling to businesses.\n- Early founders comparing notes on customers, sales and creating urgency around a"
   },
   {
@@ -449,7 +449,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 29092,
+   "vw": 29544,
    "tx": "¿Sabías que los modelos de Claude te pueden sabotear?\n\nSe niegan a hacer cierto trabajo: por ejemplo, pasar por ti un examen.\n\nO preparar datos de entrenamiento para modelos de IA.\n\nA veces se pasa y te puede dejar tirado en un momento crítico.\n\n¿Te ha pasado?\n\n#claudecode #programacion #informatica #programadores #ciberseguridad #short"
   },
   {
@@ -459,7 +459,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": false,
-   "vw": 114847,
+   "vw": 115641,
    "tx": "Alex Finn joins me about three hours after Astra 6.3 came out, and he calls it the best model ever. We show the taste it brings on its own, from an extraction shooter it built off 24 concept images it generated itself to a lemon soda brand it made when I asked for a $10 million business. Alex explains how to prompt it with questions, how the new persistent mode keeps it working until a job is done, and why the extra usage should make you ten times more ambitious. We close on context as a moat and why industries allergic to AI are the best place to use it.\n\nTimestamps\n\n00:00 – Intro\n01:15 – Why Astra 6.3 Matters\n02:58 – A Model With Taste\n06:07 – How to Prompt a Genius-Level Model\n07:50 – Building Businesses From One Prompt\n14:42 – Persistent Mode and Autonomous Work\n16:42 – The New Moats: Ambition and Context\n21:22 – Where to Win With AI\n23:59 – Closing Thoughts\n\nKey Points\n\n• Astra 6.3 shows taste on its own, generating concept art, textures, and demo videos before it builds.\n• Ask it questions the way you would ask Michael Jordan, and lean on it for the ideas and the taste.\n• Add your own skills and interests to a \"make me a business\" prompt to get results that fit you.\n• Persistent mode keeps the model working, for up to 12 hours by Alex's account, until the objective is done.\n• Alex spent about 2% of his usage on 100 tasks, so he calls ambition the new moat.\n• Movies, music, and video games are allergic to AI, which gives an AI-native builder a big edge there.\n\nNumbered S"
   },
   {
@@ -469,7 +469,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 435743,
+   "vw": 436281,
    "tx": "GPT 6.3.is actually insane, my god, they should have just called this GPT-7 instead. And I can't believe I'm saying it but OpenAI is back.\n\nThanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos\n\nCheck out my chaotic creations (like slopwater aka moonfall aka fishslop) at https://games.tslop.org/\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #coding #programming"
   },
   {
@@ -479,7 +479,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 804,
+   "vw": 818,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -489,7 +489,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 21224,
+   "vw": 21453,
    "tx": "Get started with Claude Code on the Max plan:\nhttps://clau.de/ColeMedin\n\nI built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off!\n\nThis video is sponsored by Anthropic! #ad @claudeai @claude\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp is available in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Build your own (give this link to Claude Code): the second brain skill, plus my second brain demo from this video to try:\nhttps://github.com/coleam00/claude-code-second-brain\n\n- The original LLM wiki gist (the structure my memory system is built on):\nhttps://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f\n\n- All of my other Claude Code skills:\nhttps://github.com/coleam00/skills\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 My Entire Second Brain on Claude Code\n1:01 A Clone of My Real Second Brain\n1:18 The Whole System at a Glance\n2:25 The Four Cs\n3:04 Context: The LLM Wiki\n5:52 Context: The Core Memory Files\n7:44 Daily Logs Keep Memory Current\n8:34 Current State and Log\n9:40 Connections\n11:20 Capabilities: Skills\n13:16 Cadence\n13:56 Live Build: A Weekly Review Skill\n14:58 Plan Mode with Opus 5.5\n15:44 Running Parallel S"
   },
   {
@@ -499,7 +499,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 90575,
+   "vw": 90923,
    "tx": "Crea tu propio agente de IA desde cero con TypeScript: herramientas propias, MCP, multiagente y memoria persistente 🤖🏃‍♂️\n\nEn este video construimos un agente con Strands Agents SDK, el SDK de código abierto de AWS. Es una entrenadora de running que se conecta a mi reloj COROS por MCP para revisar mis entrenamientos de verdad. Además consulta a una fisioterapeuta y a un nutricionista, que son otros agentes con sus propias herramientas, y recuerda lo que le cuentas entre conversaciones.\n\n🔗 Enlaces\n📦 Repositorio del proyecto: https://github.com/midudev/strands-midu-demo\n📚 Documentación de Strands Agents: https://strandsagents.com\n⌚ COROS MCP: https://github.com/coroslab/COROS-MCP\n\nCapítulos\n0:00 Demo: entrenadora, fisio y nutricionista\n2:27 Qué es Strands Agents SDK\n3:11 ¿Qué es un agente?\n5:33 Usa cualquier modelo\n6:10 Tu primer agente en TypeScript\n9:47 Crear una herramienta propia (calcular ritmo)\n16:32 Conectar el MCP de COROS\n22:30 Multiagente: fisio y nutricionista\n29:47 Memoria persistente\n34:44 Conclusión\n\n#IA #Agentes #TypeScript #MCP #AWS #Programacion"
   },
   {
@@ -509,7 +509,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 81174,
+   "vw": 82278,
    "tx": "Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos frontera.\n\nDuplica trabajo, fragmenta contexto, aumenta costes y añade complejidad innecesaria.\n\nNo lo digo yo, lo explica Anthropic en una guía completa en su web.\n\n¿Y tú sigues usando sub-agentes con roles especializados?\n\n#claudecode #programacion #informatica #programadores #software #short"
   },
   {
@@ -519,7 +519,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 368654,
+   "vw": 370099,
    "tx": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
   },
   {
@@ -529,7 +529,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 2813,
+   "vw": 2831,
    "tx": "I sit down with Kenshi Arasaki, who grew his app from zero to an $80 million run rate in seven months with three people and a fleet of AI agents. Kenshi walks through the nine virtual departments that run on cloud servers and take instructions through Slack, from customer support to an agent whose job is to build new departments. He shows how each department earns autonomy through feedback, how its memory works, and what the whole setup costs per day. We also get into his product, narrative games for women, and the performance marketing playbook behind its growth. If you want to build an agent-first company with a tiny team, this episode gives you the structure to copy.\n\nKey Points\n\n• Three founders run nine agent departments through Slack for about $1,700 a day.\n• Each department starts behind human gates and earns autonomy through feedback.\n• Feedback that explains why gets work passable by iteration six and strong by iteration 20.\n• Department memory lives in Git markdown files: facts, a logbook, and lessons, searched through Postgres.\n• An interview-driven agent writes the spec for every new department.\n• AI amplifies taste and domain expertise, such as Kenshi's 13 years building games for women.\n\nNumbered Section Summaries\n\n1. Three People and Nine Departments\n\nKenshi and his two co-founders hold a daily sync, brainstorm, and hand the work to their agents. The agents work in nine virtual departments: customer support, product performance, Creative Ops, Chat QA, Marketing"
   },
   {
@@ -539,7 +539,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": true,
-   "vw": 9474,
+   "vw": 9528,
    "tx": "¡Laravel da el salto a Rust y Go! 🤯\n\nDespués de 15 años ligado a PHP, el popular framework se expande a dos nuevos lenguajes de programación.\n\nPero, ¡ojo! Laravel NO abandona PHP. Su versión original seguirá recibiendo actualizaciones, mejoras y nuevas funcionalidades.\n\n¿Con cuál te quedas? ¿PHP, Rust o Go?\n\n#software #laravel #programacion #php #informatica #short"
   },
   {
@@ -549,7 +549,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 67496,
+   "vw": 67902,
    "tx": "A few musings prompted by staring at my coffee mug while working on a new video."
   },
   {
@@ -559,7 +559,7 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "n": "midudev",
    "sh": false,
-   "vw": 161030,
+   "vw": 161081,
    "tx": "La guerra de los agentes de inteligencia artificial acaba de empezar. OpenAI amplía el acceso a Dots, Google responde con Gemini Tasks, Claude llega al Apple Watch y Meta lanza Mus en Europa. Analizamos sus novedades, limitaciones y quién está mejor posicionado para convertirse en tu próximo asistente personal."
   },
   {
@@ -569,7 +569,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 246501,
+   "vw": 246945,
    "tx": "Google came out and announced that they're allowing other services to connect and use their Gemini subs in eligible third-party coding tools and agents...kinda? \n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding #gemini #google"
   },
   {
@@ -579,7 +579,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 2459,
+   "vw": 2475,
    "tx": "I sit down with Kenshi Arasaki, who grew his app from zero to an $80 million run rate in seven months with three people and a fleet of AI agents. Kenshi walks through the nine virtual departments that run on cloud servers and take instructions through Slack, from customer support to an agent whose job is to build new departments. He shows how each department earns autonomy through feedback, how its memory works, and what the whole setup costs per day. We also get into his product, narrative games for women, and the performance marketing playbook behind its growth. If you want to build an agent-first company with a tiny team, this episode gives you the structure to copy.\n\nKey Points\n\n• Three founders run nine agent departments through Slack for about $1,700 a day.\n• Each department starts behind human gates and earns autonomy through feedback.\n• Feedback that explains why gets work passable by iteration six and strong by iteration 20.\n• Department memory lives in Git markdown files: facts, a logbook, and lessons, searched through Postgres.\n• An interview-driven agent writes the spec for every new department.\n• AI amplifies taste and domain expertise, such as Kenshi's 13 years building games for women.\n\nNumbered Section Summaries\n\n1. Three People and Nine Departments\n\nKenshi and his two co-founders hold a daily sync, brainstorm, and hand the work to their agents. The agents work in nine virtual departments: customer support, product performance, Creative Ops, Chat QA, Marketing"
   },
   {
@@ -589,7 +589,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 335590,
+   "vw": 335990,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -599,7 +599,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 18539,
+   "vw": 18567,
    "tx": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there!\n\nI'll also show you the hook and how you can set this up yourself in just a few minutes.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Arcade lets your agents securely sign in to your apps as you (free to get started, no credit card required):\nhttps://arcade.dev.plug.dev/SFKQyhI\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp is available in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Anthropic's write-up on honeytokens for AI agents:\nhttps://www.anthropic.com/research/honeytokens\n\n- The honeytoken trap from this video (give your coding agent this link and say \"set up the honeytokens for me\"):\nhttps://github.com/coleam00/skills/tree/main/hooks/honeytokens\n\n- My hook that blocks your agent from reading secrets in the first place:\nhttps://github.com/coleam00/skills/blob/main/hooks/pre_tool_use_secrets.py\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 - Practical Defense for Your Coding Agent\n0:29 - How Prompt Injection Turns Your Agent Against You\n1:12 - What a Honeytoken Is\n1:43 - Anthropic's Honeytoken Research\n2:05 - It's Already Happening\n3:10 - Guardrails Always Have a Workaround\n3:53 - Sponsor: Arcade\n"
   },
   {
@@ -609,7 +609,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": false,
-   "vw": 196012,
+   "vw": 197494,
    "tx": "I sit down with Kenshi Arasaki, who grew his app from zero to an $80 million run rate in seven months with three people and a fleet of AI agents. Kenshi walks through the nine virtual departments that run on cloud servers and take instructions through Slack, from customer support to an agent whose job is to build new departments. He shows how each department earns autonomy through feedback, how its memory works, and what the whole setup costs per day. We also get into his product, narrative games for women, and the performance marketing playbook behind its growth. If you want to build an agent-first company with a tiny team, this episode gives you the structure to copy.\n\nTimestamps:\n\n00:00 – Intro\n03:08 – The Agent Factory\n04:51 – Trust and Autonomy\n08:09 – Inside an Agent Department\n11:38 – Agents That Build Agents\n14:21 – Building Your Own\n20:15 – Slack as the Coordination Layer\n22:49 – The Cost of Leverage\n24:33 – The Product and the Marke\n29:34 – Finding Your Edge\n33:14 – Distribution\n39:14 – Wrap\n\nKey Points\n\n• Three founders run nine agent departments through Slack for about $1,700 a day.\n• Each department starts behind human gates and earns autonomy through feedback.\n• Feedback that explains why gets work passable by iteration six and strong by iteration 20.\n• Department memory lives in Git markdown files: facts, a logbook, and lessons, searched through Postgres.\n• An interview-driven agent writes the spec for every new department.\n• AI amplifies taste and domain exper"
   },
   {
@@ -619,7 +619,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 56117,
+   "vw": 56167,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -629,7 +629,7 @@
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "n": "The Startup Ideas Podcast",
    "sh": true,
-   "vw": 1881,
+   "vw": 1888,
    "tx": "I brought on Victor Guo, Composio’s head of growth, to share a masterclass on going viral at scale. Over the last six months, Victor used short-form creators and AI workflows to get Composio more than 350 million organic views and over a million new users. He breaks content down as supply and demand, shows how to spot outlier formats, and walks through the Claude and Composio workflows he uses to find formats, edit videos, and track growth. Then he opens up the creator program behind it: 100+ creators, 20,000+ videos, and about a $1 CPM. If you build a product and want distribution, you can copy this playbook.\n\nKey Points\n\n• Going viral is supply and demand: find formats with high demand and low supply.\n• An outlier is a video with high views relative to the creator's follower count.\n• Formats expire as copycats pile in, so speed decides who captures the arbitrage.\n• Win a format three ways: supply the best videos, port a proven format, or scale it through creators.\n• 100 creators at a 10% hit rate beat one great creator at 90%.\n• Pick reach or depth before you make a video, then measure against that goal.\n\nNumbered Section Summaries\n\n1. Going Viral Is Supply and Demand \n\nVictor treats social media as an economy: viewers are the demand, creators and companies are the supply, and the two meet at an average views-per-video equilibrium. Niches are industries and formats are markets, so AI tutorials compete with AI tutorials and AI launches compete with AI launches. When I ask ab"
   },
   {
@@ -639,7 +639,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 371085,
+   "vw": 371461,
    "tx": "Gemini 4 Neon has been INSANELY good and contributed to a bunch of T3 Code improvements and I can't wait to talk to you through what it's been doing for me lately\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding"
   },
   {
@@ -649,7 +649,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 109809,
+   "vw": 110347,
    "tx": "Celebrating a 10 year collaboration"
   },
   {
@@ -659,7 +659,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 309535,
+   "vw": 309972,
    "tx": "Uno de los mayores riesgos a los que nos estamos enfrentando este 2026 con el progreso de la IA es a la perdida de monitorización de sus razonamiento. Los investigadores alertan de este fenómeno llegando al punto de septiembre donde científicos de las grandes compañías pedía frenar el desarrollo. ¿Por qué? Hoy analizamos el fenómeno.\n\n⭐️ Este es un contenido promovido por el Programa de apoyo a la divulgación científica de Cuatroochenta https://bit.ly/4z66DVL\n\n📹 GUION Y EDICIÓN: Carlos Santana Vega\n\n--- ¡MÁS DOTCSV! ----\n\n📣  DotCSV Lab - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -669,7 +669,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 398989,
+   "vw": 399434,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status/2128695052377756142\nhttps://x.com/talkaboutdesign/status/2129245762525528462\nhttps://x.com/leo114119/status/2130197818841419983/video/1\nhttps://x.com/bing_xxxx/status/2128896549715665198\nhttps://x.com/unbug/status/2129194870418153745/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -679,7 +679,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 218614,
+   "vw": 218719,
    "tx": "Gpt 6.2 Sol and Astra are over engineering tasks so severely, I need to crash out about it\n\nThanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding"
   },
   {
@@ -689,7 +689,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 25423,
+   "vw": 25455,
    "tx": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code):\nhttps://fandf.co/4AfmCkn\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp is available in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- My ablate-ai-layer skill (test what the audit finds):\nhttps://github.com/coleam00/skills/tree/main/.claude/skills/ablate-ai-layer\n\n- Claude Code changelog (/claude-api harness-audit):\nhttps://code.claude.com/docs/en/changelog\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Your AI Layer Has Dead Weight\n0:58 Most of Your Setup Is a Bet\n2:32 Different Models Need Different Harnesses\n3:26 Ablate Your AI Layer\n4:40 Sponsor: Sonar\n5:45 How the Harness Audit Works\n6:51 Auditing a Real AI Layer\n8:20 What It Found\n10:23 What It Kept\n10:53 Where I Push Back\n11:44 Run It on Your Own Setup!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nJoin me as I push the limits of what is possible with AI. I'll be uploading videos weekly - at least every Wednesday at 7:00 PM CDT!"
   },
   {
@@ -699,7 +699,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 5018,
+   "vw": 5030,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -709,7 +709,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 143624,
+   "vw": 143828,
    "tx": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n03:54 - A cap on superintelligence?\n10:04 - can perplexity be gamed?\n12:19 - No wall\n16:42 - superintelligence moment vs permanent condition\n19:48 - Four Models of Threat\n\nAxios - The NSA's secret scramble to slow down AI: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\n\nReuters - US NSA weighing restrictions on AI-powered cryptography work: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nThe Information - OpenAI walls off cryptography research: https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math\n\nOpenAI - People must remain in control of the future: https://openai.com/index/people-must-remain-in-control-of-the-future/\n\nSam Altman on a16z - Why the future is getting harder to predict: https://www.youtube.com/watch?v=oXqDllZfe5g\n\nOpenAI - Perplexity and Intelligence: https://openai.com/index/perplexity-and-intelligence/\n\nAnthropic - Measuring model capabilities fo"
   },
   {
@@ -729,7 +729,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 240451,
+   "vw": 240865,
    "tx": "You have to start asking your agents to do things that feel impossible, because agents are getting that much better. Let's talk about it\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nSOURCES:\nhttps://x.com/poteto/status/2126754224843473374\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  for the awesome edit 🙏\n\n#ai #programming #coding"
   },
   {
@@ -739,7 +739,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 10092,
+   "vw": 10093,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -749,7 +749,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 33906,
+   "vw": 34195,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with Josh Payne and Pavlo Razumovskyi, the founders of Coframe, in San Francisco. Their software uses AI to generate website variations, run A/B tests and personalize what different visitors see. The founders have raised $35 million, including a $25 million Series A co-led by Khosla Ventures and Hanabi Capital.\n\nJosh previously co-founded Autograph and AccessBell. He shows me around Coframe’s converted apartment office, explaining how he moved out to make room for the growing team.\n\nFor the product demo, I choose Chase’s website as an example. Josh asks Jarvis, their AI agent, to analyze competitors and suggest ten experiments. We then watch it build page variants for online sellers, freelancers and trade contractors.\n\nI ask why a general-purpose coding agent couldn’t do the same work. Josh says Coframe’s value is in learning what to test, what works for customers and who should see each experience. Pavlo explains the approvals and security work involved in letting software make decisions about a company’s website.\n\nInside this episode:\n• An engineering stand-up covering model training, infrastructure and plans to expand what Jarvis can build.\n• A hiring interview for a growth marketing lead, as the team reports doubling in three months.\n• Josh’s demonstration of the human and agent views of Coframe’s new website.\n• Josh’s advice on choosing the people you build"
   },
   {
@@ -759,7 +759,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": true,
-   "vw": 1937,
+   "vw": 1938,
    "tx": "An AI agent reads far more tokens than you type to answer one short question. Dell Deskside Agentic AI runs the whole pipeline locally on the Dell Pro Precision, with no per-token cost once the hardware is in place.\n\nDell Deskside Agentic AI: https://creatorfolio.co/channel-ucmwvtlzirruyyvrkjdpn4pa\n\nSource: Signal65 and Futurum Group, \"The Economics of Agentic AI: Cost Advantages of Dell AI Factory with NVIDIA vs Public Cloud from Pilot to Scale,\" September 2026: https://www.delltechnologies.com/assetlink/doc/en-us/ai-tokenomics-futurum-report-dl12sywi-original.pdf\n\nToken counts: my own measurement, November 2026.\n\n#Ad #DellCollab @DellTechnologies"
   },
   {
@@ -769,7 +769,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 15030,
+   "vw": 15039,
    "tx": "Best platform for production RAG across documents, tables, and images!\n#Ad #DellCollab @DellTechnologies\n\nThe best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first.\n\nYou start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA's AI software, backed by Dell Professional Services.\n\nYou build and prove the whole pipeline locally, then scale it to Dell PowerEdge servers and the Dell AI Data Platform when real users show up.\n\nDell Deskside Agentic AI: https://creatorfolio.co/channel-ucmwvtlzirruyyvrkjdpn4pa\n\nChapters:\n\n0:00 What is the best platform for production RAG across documents, tables, and images?\n0:32 Why does RAG that works in a demo break in production?\n1:16 How do you keep documents, tables, and images from leaving your control (Sovereignty and Control)?\n2:13 Can you build and run the whole RAG pipeline on one deskside machine (Local Capability)?\n3:20 What does one retrieval pipeline look like end to end?\n4:08 What does production RAG actually cost in tokens (Token Economics)?\n5:12 How does one query reach across documents, tables, and images?\n5:54 What does a deskside machine not solve on its own?\n6:30 What should you do first?\n\nSources:\n\nDell Technologies, \"Dell PowerScale: The Data Foundation for Agentic Retrieval,\" Rob Hunsaker, July 20, 2026: https://www.dell.com/en-us/blog/"
   },
   {
@@ -789,7 +789,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 254592,
+   "vw": 254764,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -799,7 +799,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 18712,
+   "vw": 18738,
    "tx": "Get started with Eney: https://bit.ly/Eney_ColeMedin2\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n\"Your prompts should feel a little delusional.\" That's what a lot of people are saying about coding agents right now, and it's half right, which is kind of crazy on its own!\n\nAsking an agent to make something 100x faster or delete half your codebase would have been a joke not long ago. But a huge goal with nothing checking the work just gets you slop faster, so in this video I cover where delusional prompts actually work, where they don't, and the tools that let you be way more ambitious with your coding agent!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- The full AI Software Factory bootcamp recording is in Dynamous:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- The /be-delusional skill (free and open source):\nhttps://github.com/DannyMac180/skills/tree/main/be-delusional\n\n- How AWS built AWS Emulator with agents:\nhttps://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Your Prompts Should Feel Delusional\n0:42 Why Delusional Prompts Are Dangerous\n1:21 Give It a Goal and the Right Tools\n2:38 AWS Rebuilt AWS With One Prompt\n3:57 A Word of Warning\n4:25 Agents Lie About Reading Your Code\n5:24 Eney by MacPaw (Sponsor)\n6:33 When Should You Be Delusional?\n6:55 The Four Zones\n7:33 Anth"
   },
   {
@@ -809,7 +809,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 203358,
+   "vw": 203385,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -819,7 +819,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 242394,
+   "vw": 242544,
    "tx": "Google is not banning people because of T3 code, but a lot of people think they are... So Google UPDATED THEIR TERMS OF SERVICE to prove it's not, let's talk about it\n\nThank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏"
   },
   {
@@ -829,7 +829,7 @@
    "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
    "n": "Garret Flower",
    "sh": false,
-   "vw": 26238,
+   "vw": 26387,
    "tx": "Try an Immensity Delegate free for 7 days: https://immensity.com/delegate?src=yt-sold-company-desc\n\nTry an Immensity Delegate free for 7 days: https://immensity.com/delegate\n\nI built my last company, Wayleadr, for 10 years and sold it for tens of millions. Now I’ve put $1M of my own money into my next one:\n\nImmensity.com - the AI workforce company. We’re building AI delegates that take the manual work off people, so they have more time to grow their business.\n\nThis week I flew the team into New York from Canada, Poland and Ireland. Come with us:\n\nThe product meeting: why we’re building on a model that never changes while Anthropic goes public and OpenAI starts selling ads.\nThe client call: Eimear sells three delegates on one call, after the client asks if one could “ever go rogue”.\n1122 Madison Avenue: on the roof with Victor Sigoura, Founder & CEO of Legion Investment Group, who now uses a delegate like “a new acquisitions analyst”.\nThe workshop: Simone maps out which delegate does each step for a customer.\nLunch with Rohail: we lived in the same co-living building years before Immensity.\nKrüst: how my first company went from knocking on SuperValu’s door to eight million breads a year.\nMy time audit: AI told me I was only 40% productive.\n\nI’m not looking to fundraise. I’m looking to build a team that goes 50 years.\n\nCHAPTERS\n0:00 Intro\n0:41 The team flies into New York\n1:25 The product meeting\n2:58 Eimear closes a New client on a call\n6:41 Visiting a client: Victor Sigoura a"
   },
   {
@@ -849,7 +849,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 291341,
+   "vw": 291740,
    "tx": "Artwork by Claire Vermillion, animations by Aaron Gostein\nPart of a series of monthly puzzlers: https://momath.org/mindbenders/"
   },
   {
@@ -859,7 +859,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 51333,
+   "vw": 51376,
    "tx": "Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572\n\nAnthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you're building with coding agents!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Build your own AI software factory with me LIVE this Wednesday (Dec 2) in Dynamous, and Black Friday pricing ends tonight:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Anthropic's post:\nhttps://www.anthropic.com/research/migrating-api-to-rust\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Anthropic's AI Software Factory\n0:35 Why Do We Need a Factory?\n0:58 The Generator-Verifier Gap\n2:16 When Checking Is the Hard Part\n2:38 The Inner Loop and Outer Loop\n3:13 Migrating Their Most Critical System to Rust\n3:30 Tests Passed, Production Didn't Match\n4:30 Shadowing Every Request\n5:19 This Applies to Any App\n5:49 Revolut Business (Sponsor)\n6:50 Grouping Mismatches Into Bugs\n7:37 The Three Loops of Their Factory\n8:40 Turn Anything Into a Factory\n9:08 Human on the Loop, Not in It\n10:07 My Attention Queue\n10:33 The Memory Loop (System Evolution)\n11:28 Reactive vs Proactive Evolution\n12:25 Anthropic's Lessons Learned\n14:15 Get Out of the Individual Conversations\n14:50 Build Your Own Factory This Wednesday\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nOpen a Rev"
   },
   {
@@ -869,7 +869,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 38973,
+   "vw": 38977,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -879,7 +879,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 13778,
+   "vw": 13786,
    "tx": "My AI software factory takes an idea all the way from a rough request to working software running live, planning it, breaking it into pieces, building and checking every one, with me only stepping in where it really needs a human. On this stream I'm running it live on your ideas, and walking through how it works and what I've learned building it. It even built us a game to play along with!\n\nIf you're here live, I've also got a special Dynamous discount that beats the Black Friday price, only during the stream!!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Join me for the live AI Software Factory bootcamp on Dec 2:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Dynamous Black Friday Sale (Wednesday the 25th through Cyber Monday!):\nhttps://dynamous.ai/\n\n- The software factory repo:\nhttps://github.com/dynamous-community/archon-software-factory\n\n- Archon, the orchestration engine that runs the factory:\nhttps://github.com/coleam00/Archon"
   },
   {
@@ -889,7 +889,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 25950,
+   "vw": 25991,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with Alejandro Matamala Ortiz, co-founder of Runway, and the team in New York. Runway develops AI models and tools for generating and editing video. Earlier this year, the founders raised a $315 million Series E led by General Atlantic, at a reported $5.3 billion valuation.\n\nThe founders of Runway started at art school, building a creative tool they wanted to use themselves. Their original ambition was to let anyone make a feature film. Today, the business combines paid creative tools with access for developers who want to use its technology in their own applications.\n\nThat work now extends to interactive characters and robotics. In the lab, the team is testing whether training on video can help robots learn how to handle physical objects. The ambition is much broader than filmmaking, and companies such as Google are pursuing the same opportunities.\n\nInside this episode:\n- Why the founders initially left emails from VCs unanswered.\n- Creating a talking AI character from a single image, and making the conversation feel responsive.\n- Why the Kinetix team chose to join Runway rather than keep building independently.\n- Trying the robotic arms used to collect training demonstrations.\n- Watching a robot follow an instruction to pick up a red die.\n- The robotics team’s view on a possible “ChatGPT moment.”\n\nAs the founders are expanding from AI video into interactive ch"
   },
   {
@@ -909,7 +909,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 17541,
+   "vw": 17542,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -919,7 +919,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 246827,
+   "vw": 246860,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scattering paper:\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scattering-with-activision-blizzard/\n\nSources:\n- https://x.com/PromptLLM/status/2124894800654504419\n- https://x.com/thebuggeddev/status/2123170821250400282\n- https://x.com/ai_for_success/status/2123467103110078747\n- https://x.com/thtbee_/status/2123843882937155607\n- https://x.com/crtvTeknologist/status/2123175626039304496\n- https://x.com/ryu15/status/2123597998097899653\n- https://x.com/abhinavflac/status/2123212198663323848\n- https://x.com/IamEmily2050/status/2123344885298389047\n- https://x.com/noclipepe/status/2123352634677481662\n- https://x.com/aiiii498/status/2123324330172129294\n- https://x.com/kimmonismus/status/2123168299890704735\n- https://x.com/kimmonismus/status/2123168339900203199\n- https://x.com/kimmonismus/status/2123168366949245260\n- https://x.com/kimmonismus/status/2123168409450090814\n- https://x.com/kimmonismus/status/2123168435039613096\n- https://x.com/kimmonismus/status/2123168463518826561\n- https://x.com/kimmonismus/status/2123168497060733300\n- https://x.com/kimmonismus/status/2123168533303763074\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric T"
   },
   {
@@ -939,7 +939,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 12654,
+   "vw": 12663,
    "tx": "Get started with Eney: https://bit.ly/Eney_ColeMedin\nEney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nAttackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. In this video I cover the quick checks attacker agents run first, a free open-source security audit skill, and how to prove and fix what it finds!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Black Friday: up to 38% off Dynamous through Nov 30, including the live AI Software Factory bootcamp on Dec 2:\nhttps://dynamous.ai/ai-software-factory-bootcamp\n\n- Watch My AI Software Factory Ship Your Ideas LIVE, this Saturday at 9:00 AM CT:\nhttps://www.youtube.com/live/IsWEWB-Ownk\n\n- Cloudflare's security audit skill (free and open source):\nhttps://github.com/cloudflare/security-audit-skill\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 AI Is Making Hacking Easier Than Ever\n1:28 The Idea: Hack Your Own App First\n2:31 How Attackers Find Vulnerabilities\n3:19 Java4Shell: A Critical Bug Found in an Hour\n4:15 The Five Questions Attackers Ask\n5:07 Eney by MacPaw (Sponsor)\n6:28 Cloudflare's Security Audit Skill\n7:38 Installing the Skill\n8:08 Running It on My Own Project\n8:52 Hunters and Verifiers in Action\n10:15 What It Found\n10:32 Proving and Fixing the Bug\n11:55 How Often to Hack Yourself\n12:49 Only Hack Your Own Apps\n13:08 F"
   },
   {
@@ -949,7 +949,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 12294,
+   "vw": 12320,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -959,7 +959,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 187000,
+   "vw": 187024,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\nhttps://x.com/altryne/status/2124585496013926707\nhttps://x.com/slimer48484/status/2124414071349104804\nhttps://riemann.verifytask.cn/\nhttps://pequalnp.com/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -989,7 +989,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": true,
-   "vw": 19992,
+   "vw": 20050,
    "tx": "Which Claude Model Should You Use? \n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\n#ai #coding #programming"
   },
   {
@@ -999,7 +999,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 10536,
+   "vw": 10545,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -1009,7 +1009,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": true,
-   "vw": 34963,
+   "vw": 34999,
    "tx": "You need to know this about Fable 5.2\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏"
   },
   {
@@ -1029,7 +1029,7 @@
    "ch": "UCMwVTLZIRRUyyVrkjDpn4pA",
    "n": "Cole Medin",
    "sh": false,
-   "vw": 25982,
+   "vw": 25992,
    "tx": "Attackers are using AI to find and exploit vulnerabilities faster than ever, and a lot of those attacks now go straight through our coding agents. In this video I cover real attacks from the last few weeks, the basics you can do right now to lock down your setup, and a free skill I built that audits your whole agent configuration for you!\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nBlacksmith: run your GitHub Actions faster and search the logs from every CI job, with 3,000 free minutes a month:\nhttps://www.blacksmith.sh/?utm_source=cole_medin&utm_medium=youtube&utm_campaign=cole_medin_video_2026_11_23\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n- Watch My AI Software Factory Ship Your Ideas LIVE, this Saturday at 9:00 AM CT:\nhttps://www.youtube.com/live/IsWEWB-Ownk\n\n- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:\nhttps://dynamous.ai/#/ai-software-factory-bootcamp\n\n- The agent-config-audit skill from the video (free, includes the secrets guard hook):\nhttps://github.com/coleam00/skills/tree/main/.claude/skills/agent-config-audit\n\n- Google's report on how attackers are using AI:\nhttps://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~\n\n0:00 Cyberattacks Are Everywhere\n1:48 A Settings File That Downloads a Backdoor\n3:09 A Package That Steals Your Keys\n3:45 Blacksmith (Sponsor)\n5:00 Credentials in Your Conversation History\n5:35 Passwords Saved to Your Allow List\n7:01 Stolen AI Keys (LLMjacking)\n8:12 Ch"
   },
   {
@@ -1039,7 +1039,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 283042,
+   "vw": 283089,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -1049,7 +1049,7 @@
    "ch": "UCbRP3c757lWg9M-U7TyEkXA",
    "n": "Theo - t3.gg",
    "sh": false,
-   "vw": 394440,
+   "vw": 394592,
    "tx": "It used to be that the Open Weight models were only a LITTLE behind, but it's gotten worse and we have to talk about it. \n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #programming #coding"
   },
   {
@@ -1069,7 +1069,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": false,
-   "vw": 4059568,
+   "vw": 4061639,
    "tx": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:28 - Jordan Ellenberg\n2:18 - Leo de Moura\n3:14 - Terence Tao\n5:25 - Daniel Litt\n6:42 - Adam Brown\n8:29 - Alex Kontorovich\n10:24 - Johannes Schmitt\n11:02 - Ankur Moitra\n11:59 - Jared Duker Lichtman\n12:39 - Ken Ono\n\nCorrection at 13:20 - Alpöge clarified that the \"250,000 pages\" estimate was a joke.\n\n------------------\n\nThese animations are largely made using a custom Python library, manim.  See the FAQ comments here:\nhttps://3b1b.co/faq#manim\n\nMusic by Vincent Rubinetti.\nhttps://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown\nhttps://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.\n\nMailing list: https://3blue1brown.substack.com\nTwitter: https://twitter.com/3blue1brown\nBluesky: https://bsky.app/profile/3blue1brown.com\nInstagram: https://www.instagram.com/3blue1brown\nReddit: https://www.reddit.com/r/3blue1brown\nFacebook: ht"
   },
   {
@@ -1079,7 +1079,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 1724,
+   "vw": 1725,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -1089,7 +1089,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 72606,
+   "vw": 72725,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with Chris Hladczuk and Nick Puljic, the founders of Hanover Park, a New York startup using AI to handle accounting and investor reporting for venture capital and private equity funds. They’ve raised a $27 million Series A led by Emergence Capital, with participation from Lux Capital and Susa Ventures.\n\nChris and Nick founded the business in 2024 and built their own accounting system. Their team develops the software and delivers the service, with accountants reviewing the work prepared by AI. The longer-term ambition is an autonomous accounting firm, with investment funds as the starting point.\n\nI join the engineering and operations teams to understand how that changes the way they build and run the business. Chris explains how their agents write scripts and check their work, while the people serving customers work out how to move years of financial records, support different fund structures and make sure new tools actually remove work.\n\nInside this episode:\n\n- The team’s account of migrating Conviction onto the platform in seven days.\n- Nick’s approach to building software for funds with different structures.\n- A product meeting about whether an AI inbox will save time or add more steps.\n- Why accountants review the reports, and what a wrong number means for a client.\n- Managing AI costs by matching each task to the right model.\n- Emily on scaling customer ope"
   },
   {
@@ -1099,7 +1099,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 161510,
+   "vw": 161581,
    "tx": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all this isn’t quite the main story, is it? We now have data on what drives model improvement, how close AI is to automating AI, and whether, as Dario Amodei of Anthropic promised, we are witnessing a ‘race to the top’...\n\nhttps://www.assemblyai.com/aiexplained\n\n\nExtra Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:44 - Part 1: Data Dependent Progress\n07:52 - Part 2: Predictable Progress on Aggregate Benchmarks,\n10:27 - How Much Is AI Speeding Up AI Research?\n14:23 - Part 3: Anthropic Promised a Race to the Top\n17:24 - Why Models Are Getting Harder to Monitor\n22:46 - Is OpenAI Now the More Transparent Lab?\n27:50 - Last Word to Anthropic Staff\n\nAnthropic IPO roadshow video (Dario Amodei, Tom Brown): https://ipo.anthropic.com/us/#roadshow-video\n\nGreg Brockman and Sam Altman at the NYT DealBook Summit: https://www.youtube.com/watch?v=J5EA7QeBm8k\n\nPaul Christiano, AI Alignment: What's Working and What's Not (Hinton Lectures 2026): https://www.youtube.com/watch?v=-Ef0ocEoBCs\n\nTao Lin interviewed by Palisade Research: https://www.youtube.com/watch?v=OPZCQk8jF-I\n\nOpenAI report on research acceleration (The jagged frontier): https://openai.com/index/research-acceleration-jagged-frontier/\n\nGPT-6.2 Astra and Sol announc"
   },
   {
@@ -1109,7 +1109,7 @@
    "ch": "UCXi7Hg2nSB40ujzM2CMtF-Q",
    "n": "Cheeky Pint",
    "sh": true,
-   "vw": 89104,
+   "vw": 89119,
    "tx": "Grab a pint and subscribe to @CheekyPint, brought to you by @stripe."
   },
   {
@@ -1119,7 +1119,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 227291,
+   "vw": 227326,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind AlphaGenome paper is available here:\nhttps://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/\n\nInterview with creator Dr. Pushmeet Kohli:\nhttps://www.youtube.com/watch?v=Wkaw03p3BrM\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -1129,7 +1129,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": false,
-   "vw": 2063342,
+   "vw": 2067360,
    "tx": "Arithmetic codes and what they reflect about compression & intelligence\nChannel career fair: https://3b1b.com/talent\nNew store items: https://3b1b.com/store\nEarly views for supporters: https://3b1b.com/support\n\nOn Arithmetic Codes:\n\nhttps://jacobfilipp.com/DrDobbs/articles/DDJ/1991/9102/9102a/9102a.htm\n\nhttps://www.nayuki.io/page/reference-arithmetic-coding\n\nOn Asymmetric numeral systems:\n\nhttps://arxiv.org/abs/0902.0271\n\nhttps://demonstrations.wolfram.com/DataCompressionUsingAsymmetricNumeralSystems/\n\nhttps://arxiv.org/pdf/2201.01741v2\n\nhttps://arxiv.org/pdf/2510.13867\n\nIlya Sutskever, An Observation on Generalization\nhttps://www.youtube.com/watch?v=AKMuA_TVz3A&t=24s\n\nA bit on prequential coding:\nhttps://yidingjiang.github.io/blog/post/curriculum/\n\nTimestamps:\n0:00 - The absurdity of Shannon’s estimate\n6:27 - From text to real numbers\n16:57 - Is this Shannon’s limit?\n20:26 - Reframing pretraining\n22:41 - Arithmetic codes in action\n27:29 - Reflections on “Compression is Intelligence”\n36:30 - Three ways to support\n\nSecret Enscreen Vlog: https://youtu.be/hoX3IiKXT-M\n\n------------------\n\nThese animations are largely made using a custom Python library, manim.  See the FAQ comments here:\nhttps://3b1b.co/faq#manim\n\nMusic by Vincent Rubinetti.\nhttps://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown\nhttps://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading t"
   },
   {
@@ -1139,7 +1139,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 956248,
+   "vw": 957122,
    "tx": "Full video: https://youtu.be/qbsb9DpdZ6s"
   },
   {
@@ -1149,7 +1149,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 228795,
+   "vw": 228809,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf\nhttps://openai.com/index/building-scientific-understanding-with-academic-communities/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -1169,7 +1169,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 23279,
+   "vw": 23304,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with Haseeb Qureshi, Tom Schmidt, Rob Hadick and Lindsay X. Lin at Dragonfly in New York. The crypto venture capital firm manages around $4 billion and backs startups building the future of money and markets. Earlier this year, the partners closed their $650 million Fund IV.\n\nTom took me back to what the firm was investing in when it started in 2018. Lindsay explained how they help founders keep up with changes in Washington, and Rob walked me through what each partner brings to an investment. Haseeb told me why he thinks crypto VC might be over by 2030.\n\nWe went inside three of their portfolio companies.\n\n- We started at Monad, where co-founder Keone Hon explained what it takes to build a blockchain that can handle more transactions.\n- At Rain, we saw how stablecoins can be spent through existing card networks and heard why the founders decided to issue cards directly.\n- At Polymarket, I spoke with Neal Kumar about building for people who trade on the outcomes of real-world events and people who just come to check the odds.\n\nIf Haseeb is right and crypto becomes part of everyday finance, what does the future of investing in this space actually look like?\n\nCheck out Dragonfly: https://link.willphillips.co/Dragonfly\n\nJoin my founder newsletter: https://link.willphillips.co/newsletter\n\nLet’s connect:\nX: https://link.willphillips.co/Twitter\nInstagram: https://link."
   },
   {
@@ -1179,7 +1179,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 60014,
+   "vw": 60024,
    "tx": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help!\n- Vocals: Carolina Padrón\n- Drums: Federico Gucciardo\n- Bass: Phil Gonnand\n- Saxophone: Dima Faustov\n- Guitar: Jens Ambrosch\n- Guitar: Dr. Károly Zsolnai-Fehér\n\nIf you wish to play a cover, the guitar tab is available here for free: https://www.dropbox.com/scl/fi/2x2v6etorp2psnieg4ka6/two-minute-papers-not-perfect.gp?rlkey=kr6n0hhawzhm4xupqalsvfn66&st=kv5igisa&e=1&dl=1"
   },
   {
@@ -1199,7 +1199,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 326430,
+   "vw": 326440,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind paper AlphaProof Code is available here:\nhttps://deepmind.google/blog/introducing-alphaproof-code/\nhttps://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
   },
   {
@@ -1219,7 +1219,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 258773,
+   "vw": 258837,
    "tx": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk about, why Simple Bench got saturated but meta-simple bench might not have, Internal model 4, remote labour automation and much more\n\nhttps://www.assemblyai.com/aiexplained\n\nExclusive Vids($9!): https://www.patreon.com/AIExplained\n\n00:00 - Introduction\n00:49 - how good are Fable 5.2 and Carbon?\n09:01 - smarter, but still missing some common sense\n15:49 - how fast is AI improving itself?\n23:51 - small gains, big consequences\n26:33 - it knows when you're watching\n\n\n\nIntroducing Claude Fable 5.2 and Mythos 5.2: https://www.anthropic.com/claude-fable-and-mythos-5-2\n\nClaude Fable 5.2 and Mythos 5.2 System Card: https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf\n\nMETR: AI R&D acceleration at Anthropic: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/\n\nEpoch AI: Fable 5.2 sets a new capabilities record: https://x.com/EpochAIResearch/status/2119903415363113088\n\nSemiAnalysis: Fable 5.2's coding gains and RSI plateau: https://x.com/SemiAnalysis_/status/2119961452496756926\n\nSemiAnalysis GDPx: https://gdpx.semianalysis.com/\n\nRemote Labor Index: https://www.remotelabor.ai/\n\nRemote Labor Index paper: https://arxiv.org/pdf/2510.26787\n\nGreg Burnham on Fable 5.2's Remote La"
   },
   {
@@ -1229,7 +1229,7 @@
    "ch": "UCbfYPyITQ-7l4upoX8nvctg",
    "n": "Two Minute Papers",
    "sh": false,
-   "vw": 195716,
+   "vw": 195734,
    "tx": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The papers and sources are available here:\nMirrorCode: https://arxiv.org/abs/2606.30182\nREMEND: https://huggingface.co/udiboy1209/REMEND\nWebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf\nPhotocraft: https://github.com/storytold/photocraft\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi\n\n0:00 AI reverse engineering\n1:01 Legal landscape\n1:22 Scientific research\n2:11 Visual reconstruction\n3:05 How AI learns software\n3:55 The problem with restrictions\n4:26 The future of software"
   },
   {
@@ -1239,7 +1239,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 109671,
+   "vw": 109865,
    "tx": "Launch your startup on Whop: https://link.willphillips.co/launch-with-whop\n\nIn this episode, I go behind the scenes with the founders, investors and creators building in New York, visiting Runway, Dragonfly, Polymarket and Hanover Park, and catching up with Sam Parr, Damian Player, Jason Yeager and Brandon Bryant.\n\nAt Dragonfly, the crypto venture capital fund that manages $4 billion, we talk about where crypto investing goes next. At Hanover Park, Chris Hladczuk and Nick Puljic, the founders of the company, explain how they signed funds representing $40 billion in assets for administration without a sales team.\n\nWith so much attention on Silicon Valley, I wanted to spend time with the people building in New York and see how startups are reaching venture scale in one of the worlds key innovation hubs. The trip takes us from Runway’s work on AI video and robotics to Polymarket’s prediction markets, with conversations about winning customers, building an audience and choosing where to build.\n\nRunway’s video research has led the team to explore how models can help robots understand the physical world. Hanover Park started with a different problem: fund CFOs who hated their administrators but felt trapped by the difficulty of switching. We also get into how attention becomes a business advantage. Damian from Doomers breaks down the planning behind a startup launch, Sam shows me the bedroom setup behind My First Million, and Jason explains how he uses his experience as a founder t"
   },
   {
@@ -1249,7 +1249,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 154742,
+   "vw": 154794,
    "tx": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon bursting onto the scene, some Amodei rationalization, de-tokenization and more…\n\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n00:00 - Introduction\n01:26 - Anthropic Staff Survey\n04:32 - Amodei's Five Rationalisations\n11:43 - Altman: Only Alignment Will Work\n18:41 - Gemini 4 Carbon and Why Models Keep Impressing\n\nAnthropic: The AI expectations gap: https://www.anthropic.com/research/ai-expectations-gap\n\nDario Amodei responds to Nathan Calvin: https://x.com/DarioAmodei/status/2112732230124818891\n\nAnthropic Responsible Scaling Policy v3.0: https://www-cdn.anthropic.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf\n\nResponsible Scaling Policy v3 discussion: https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3\n\nAnthropic's core views on AI safety: https://www.anthropic.com/news/core-views-on-ai-safety\n\nNathan Calvin on Anthropic's IPO risk disclosures: https://x.com/_NathanCalvin/status/2114720411413819410/photo/1\n\nOpenAI: Securing frontier model training: https://openai.com/index/securing-our-frontier-model-training-environment/\n\nGoogle: Introducing Gemini 4 Carbon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introdu"
   },
   {
@@ -1259,7 +1259,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 381031,
+   "vw": 381382,
    "tx": "Part of a series of monthly puzzles\nEarly view of some other solutions:\nhttps://members.3blue1brown.com/posts/solution-to-10-158885046\nhttps://members.3blue1brown.com/posts/solution-to-sum-156593740"
   },
   {
@@ -1269,7 +1269,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 1165609,
+   "vw": 1168854,
    "tx": "In this episode, I go behind the scenes with Adit Abraham and Raunak Chowdhuri, the founders of Reducto, a San Francisco startup building the infrastructure that helps AI make sense of complex documents. They’ve raised $108 million, including a $75 million Series B led by Andreessen Horowitz.\n\nMuch of the world’s most valuable business information is buried in PDFs, contracts, financial statements and other documents. At some large companies, employees still spend hours reading paperwork, manually entering information and checking each other’s work. In industries like healthcare and finance, the volume of paperwork can even limit how many patients or claims a business can process.\n\nReducto is building the technology to change that. Its system turns complex documents into structured data that AI can use, preserving important details like tables, layouts and relationships between information that general models can struggle to interpret accurately.\n\nAt the time of filming, the founders said Reducto was processing more than a billion pages a month. I watch a demonstration of their new r-1 model, which reconstructs a complex table in around two seconds while preserving its structure.\n\nBut what makes Reducto particularly interesting is the opportunity to build a critical layer of AI infrastructure, even as frontier models become more capable themselves. The founders believe that better document processing allows those models to focus on reasoning rather than spending time trying t"
   },
   {
@@ -1279,7 +1279,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 76568,
+   "vw": 76659,
    "tx": "In this episode, I go behind the scenes with Owen Zhang, Jomana Abdallah and Demetrius Johnson, the founders of Global Citizens, an AI-native immigration law firm in San Francisco.\n\nRather than selling AI software to other law firms, they’re building the technology directly into their own operations. Their system, Loki, coordinates cases, gathers evidence and helps prepare petitions, allowing lawyers to focus more of their time on clients and legal strategy.\n\nAccording to The Business Research Company, the global immigration legal services market is estimated to be worth US$23.3 billion in 2026.\n\nOwen has been through immigration three times himself, while Jomana has spent more than eight years helping others navigate the process. Together with Demetrius, they’re building a new model for how immigration law firms operate.\n\nOwen estimates that Loki has already made the firm roughly four times more efficient. I get a look at the technology in action, from coordinating active cases and deadlines to compiling more than 70 exhibits into a 394-page petition document.\n\nIn this episode, I sit in on a live legal strategy meeting, watch the team test a voice-enabled prototype of Loki and see a 1,034-page immigration petition being printed for filing. We also get into the challenges behind building the company, including an early co-founder breakup and why Owen once paid a client’s rent out of his own pocket.\n\nGlobal Citizens is still early in its journey, with Loki’s capabilities conti"
   },
   {
@@ -1289,7 +1289,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": false,
-   "vw": 2996307,
+   "vw": 2997733,
    "tx": "Sharing a few thoughts on the future of math\nThese videos are funded directly by viewers: https://3b1b.co/support\nAn equally valuable form of support is to simply share the videos.\nHome page: https://www.3blue1brown.com\n\nIf you want a finger on the pulse of how mathematicians are feeling right now, take a look at this post on Proofs and Prompt: \nhttps://proofsandprompts.com/2026/10/08/100-reactions-to-100-solutions/\n\nTimestamps\n0:00 - Math student angst\n3:10 - How does math work?\n11:24 - A proof machine\n25:12 - A conjecture machine\n26:59 - A theory machine\n31:31 - If AI is better at everything\n34:58 - The best time to enter math\n\nSecret Endscreen Vlog: https://youtu.be/4GV1qlv_3qU\n\n------------------\n\nThese animations are largely made using a custom Python library, manim.  See the FAQ comments here:\nhttps://3b1b.co/faq#manim\n\nMusic by Vincent Rubinetti.\nhttps://vincerubinetti.bandcamp.com/album/the-music-of-3blue1brown\nhttps://open.spotify.com/album/1dVyjwS8FBqXhRunaG5W5u\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate. If you're reading the bottom of a video description, I'm guessing you're more interested than the average viewer in lessons here. It would mean a lot to me if you chose to stay up to date on new ones, either by subscribing here on YouTube or otherwise following on whichever platform below you check most regularly.\n\nMailing list: https://3blue1brown.substack.com\nTwitter: https://twitter.com/3blue1brown\nBlues"
   },
   {
@@ -1299,7 +1299,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 159329,
+   "vw": 159345,
    "tx": "In the week that software got reverse engineered, Sam Altman warned 6.1 Astra ‘tipped toward [breach risk], and Muse Wonder showed the race isn’t slowing, I try to step back and show where it is all going, on current trends. Agree or disagree, it is certainly interesting times.\n\nExclusives, and ad-free early access vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n0:41 Part 1: The Forthcoming Breach\n8:43 Part 2: Why the Labs Keep Racing\n15:41 Part 3: Why the Next 18 Months Are Hard to Predict\n\n\nSam Altman: the accident risk, Vanity Fair: https://www.vanityfair.com/story/sam-altman-exclusive-interview-part-2\n\nDario Amodei: We Must Pace the Frontier: https://darioamodei.com/post/we-must-pace-the-frontier\n\nJakub Pachocki: An Alien Mind: https://openai.com/index/an-alien-mind/\n\nOpenAI: progress in mathematics: https://openai.com/index/sharing-ai-progress-in-mathematics/\n\nOpenAI mathematical manuscripts: https://github.com/openai/math\n\nAHM statement on OpenAI’s mathematics release: https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/\n\nTasteVal: research taste in AI systems: https://pzeroresearch.com/work/tasteval/\n\nTasteVal paper: https://arxiv.org/abs/2610.06824\n\nClaude Opus 5.5 system card: https://anthropic.com/claude-opus-5-5-system-card\n\nJack Clark: creativity and recursive self-improvement: https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-mo"
   },
   {
@@ -1309,7 +1309,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 221985,
+   "vw": 222235,
    "tx": "In this episode, I go behind the scenes with Zain Javaid, the founder of ghost, a startup that has raised a $10 million seed round led by Andreessen Horowitz (a16z) to build a personal AI computer.\n\nThey call the computer 'Core'. It runs AI models locally in your home and connects to your apps, cameras and wearables, along with your health and financial data. The aim is to understand enough about your life to help without waiting for a prompt, while keeping what it learns about you on the device.\n\nZain taught himself to code at nine, pooled $20,000 from family, friends and neighbours to trade at twelve, and went on to work as a quant at a hedge fund. He explains why he left finance to build something he felt should exist, and why owning your personal AI is central to that.\n\nI join the team as they prepare for launch and try to increase production to meet preorders. Their factory is just next door to their office in San Francisco, but sourcing the parts is a different story. Zain walks me through a planned $3.4 million GPU purchase after the price of the chips they use doubled in two months.\n\nInside this episode:\n- Zain’s path from coding and trading as a kid to founding ghost\n- A factory tour, from cutting acrylic and stainless steel to assembling Core\n- The cost of sourcing GPUs for a consumer hardware startup\n- Why the founders of ghost believe your personal AI should belong to you\n- Yifei Chen’s approach to the product’s branding and design\n- Reviewing the launch video and"
   },
   {
@@ -1319,7 +1319,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 67452,
+   "vw": 67532,
    "tx": "In this episode, I go behind the scenes with Arthur Querou, Franck Tetzlaff and Quentin Marchese, the founders of Vibe.co, after Walmart acquired their business for $1.4 billion. They had raised a $50 million Series B, reached a $300 million annual revenue run rate and were preparing a Series C when Walmart approached them.\n\nVibe.co lets businesses buy, target and measure streaming TV ads much like they would run campaigns on Meta or Google. The founders started with small advertisers, including local restaurants and law firms, working on the basis that if TV could deliver results for them, it could work for larger businesses too. Behind the simple interface, they had to rebuild the infrastructure for buying and running those campaigns.\n\nI spend the day at their New York office to understand why they chose to sell and what happens after a business gets acquired. Arthur explains what Walmart could offer beyond funding, what the deal meant for longtime employees, and how the team plans to use Walmart’s customer data and advertising inventory.\n\nInside this episode:\n- A marketing meeting where campaign reports don’t match what customers are telling the team\n- The work behind making TV ads accessible to small businesses\n- Why the founders chose to sell while preparing a Series C\n- What joining Walmart changes for the team and their plans\n- Arthur’s fourth company sale before 35, announced to the team with a Slack message\n- An office expansion that sees us knocking through a wall\n\n"
   },
   {
@@ -1329,7 +1329,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 302594,
+   "vw": 302611,
    "tx": "This video is hard to summarise. A cracked cipher, an OpenAI security warning, Gemini 4 Argon, RSI paper (co-authored by a who’s who of AI), Lab White House commitments, new hacks emerging, ‘deep personas’, biology Kasparov competitions, and so much more, ending with an epic Opus outro.\n\n\nPatreon Exclusives: https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:32 - Wrong about Opus 5.5? Deciphering 16th Century Text\n05:01 - Why the models keep breaking out\n11:40 - What the models aren't telling us\n15:36 - Gemini 4 and the race to release\n19:19 - What happens when AI improves AI?\n28:31 - Biology, consciousness, and what we still don't understand\n\n\nJoe Darrow: Not Just the Sandbox: https://x.com/joedaroo/status/2104335929293127851\n\nGPT-6.1 Sol System Card: https://cdn.openai.com/pdf/38e3efcf-545e-44cd-99ec-2b7eb395f4cc/oai_GPT_6_1_Sol.pdf\n\nIntelligence Explosion Paper: https://casp.ac/__l5e/assets-v1/5efd4b41-deb5-4513-a0a3-b4f82d2b79ea/intelligence-explosion.pdf\n\nOpenAI Research Acceleration: https://openai.com/index/research-acceleration-view-inside-openai/\n\nOpenAI Training Safety Cases: https://openai.com/index/towards-safety-cases-for-frontier-ai-training/\n\nCatherine de Medicis Cipher: https://cryptiana.web.fc2.com/code/henryiii.htm\n\nProposed du Croc Decipherment: https://claude.ai/artifact/1W7B3WxkTAEGzfv3TaKXb4\n\nRogue Agents Investigation: https://asymmetricsecurity.com/newsroom/rogue-agents-investigation/\n\nOpenAI Shelves GPT-6.1 Astra: https://www.reute"
   },
   {
@@ -1339,7 +1339,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": true,
-   "vw": 1710,
+   "vw": 1711,
    "tx": "New Mexico is putting $2 billion across venture funds to get more startups building in the state.\n\nFor founders looking to build factories or other physical infrastructure, David Ellmann says New Mexico historically hasn’t been an obvious choice. Now the state is using capital and incentives to get onto their radar.\n\nDavid is a co-founder of UP.Abundance, the New Mexico-focused fund from UP.Partners helping technology companies expand into the state.\n\nFull INSIDE Startups episode with UP.Partners is now live!"
   },
   {
@@ -1349,7 +1349,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": true,
-   "vw": 3620,
+   "vw": 3622,
    "tx": "Adam Grosser says it always comes back to the founder.\n\nAt UP.Partners, he looks for three things in the people they back. A clear vision, the ability to execute and the ability to lead.\n\nAdam is Chairman and Managing Partner at UP.Partners, investing in companies building across aerospace, energy and other physical-world technologies.\n\nFull INSIDE Startups episode with UP.Partners is now live!"
   },
   {
@@ -1359,7 +1359,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 797669,
+   "vw": 797794,
    "tx": "Part of a monthly series of puzzles: https://momath.org/mindbenders/"
   },
   {
@@ -1379,7 +1379,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 313573,
+   "vw": 313595,
    "tx": "Not only is Opus 5.5 out, pushing the frontier of AI, it also tells us much about what is going on inside the labs, as they both warn about, and promise, Recursive Self Improvement, aka automated AI research. I cover the model (digging into its 230 page paper), labs’ mixed record on promises, why following what is happening in AI is getting almost impossible, and just so much more that even a summary in this description would get too long.\n\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n02:20 - Opus 5.5 and why it came so soon\n07:52 - The RSI goalposts keep moving?\n15:41 - Can we actually test these models?\n23:50 - where this is heading, options\n\n\nIntroducing Claude Opus 5.5: https://www.anthropic.com/claude-opus-5-5\nClaude Opus 5.5 System Card: https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf\nAnthropic: Measurements for understanding the pace of AI development inside frontier labs: https://www.anthropic.com/institute/measuring-pace-of-ai-development\nAnthropic Responsible Scaling Policy, July 2026, version 3.4: https://www-cdn.anthropic.com/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf\nAnthropic Responsible Scaling Policy, October 2024: https://www-cdn.anthropic.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf\nAnthropic Responsible Scaling Policy — March 2025, version 2.1: https://www-cdn.anthropic.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf\nNoam B"
   },
   {
@@ -1389,7 +1389,7 @@
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
    "n": "Will Phillips",
    "sh": false,
-   "vw": 55600,
+   "vw": 55623,
    "tx": "In this episode, I go behind the scenes with Adam Grosser, Ally Warson, Brian Adams, David Ellmann and the team at UP.Partners to see what they’re building in New Mexico through UP.Abundance.\n\nUP.Abundance is their New Mexico-focused fund, investing in technology companies and helping them build and expand in the state. New Mexico holds the second largest sovereign wealth fund in the US, with $75 billion AUM, and $2 billion is being allocated across venture funds investing in companies that build or expand there.\n\nI flew across New Mexico with the team and spent the day inside three UP.Abundance portfolio companies, Pacific Fusion, Rainmaker and Reliable Robotics. Across fusion energy, cloud seeding and autonomous aircraft, we got to see what it actually takes to build companies that need land, infrastructure and significant capital to scale.\n\nInside this episode:\n- Flying across New Mexico with the UP.Partners team\n- Pacific Fusion breaking ground on its $1 billion fusion R&D facility in Albuquerque\n- How Pacific Fusion plans to prove fusion can produce more energy than it consumes\n- Rainmaker using drones and atmospheric data to make cloud seeding measurable\n- Why Rainmaker raised $30 million to build a modern approach to weather modification\n- Reliable Robotics retrofitting existing aircraft for autonomous flight\n- Why Reliable Robotics is pursuing FAA certification without relying on onboard AI\n- How UP.Abundance is investing in companies and helping them expand into New "
   },
   {
@@ -1399,7 +1399,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 789539,
+   "vw": 789638,
    "tx": "Full video: https://youtu.be/Nbwv5wHQoj0"
   },
   {
@@ -1409,7 +1409,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": false,
-   "vw": 3227522,
+   "vw": 3228970,
    "tx": "A beautiful puzzle that eluded AI, and the intuition it requires.\nCheck out our virtual career fair: https://3b1b.co/talent\nSee new videos early: https://3b1b.co/support\nAn equally valuable form of support is to simply share the videos.\nHome page: https://www.3blue1brown.com\n\nNote for the quote at the end: The person who wrote that wanted me to relay a desired edit to the second paragraph, asking that it instead read, \"I believe the value of this question as a mathematical discovery is no less real than that of frontier mathematics, albeit different in nature.\"\n\nGuest post I referenced on Terry Tao's blog:\nhttps://terrytao.wordpress.com/2026/09/18/if-math-is-more-than-proof-we-need-to-better-celebrate-the-rest-of-it/\n\nEvan Chen also wrote up nice solution notes for this problem, along with all the others on that year's test.\nhttps://web.evanchen.cc/exams/IMO-2025-notes.pdf\n\nThe channel Dedekind Cuts has a video about this solution:\nhttps://youtu.be/fgXg9CdCDcs\n\nTimestamps:\n0:00 - The one that AI missed\n4:09 - Problem statement\n6:45 - Finding the Optimal Construction\n18:51 - A weak lower bound\n23:45 - 3b1b Talent\n24:41 - Proving the Construction is Optimal\n34:08 - One final conjecture\n39:42 - The Erdos-Szkeres Theorem\n45:56 - Reflections on AI in Math\n\nSecret Endscreen Vlog: https://youtu.be/UbHoWA0X1e8\n\n------------------\n\nThese animations are largely made using a custom Python library, manim.  See the FAQ comments here:\nhttps://3b1b.co/faq#manim\n\nMusic by Vincent Rubinetti.\n"
   },
   {
@@ -1419,7 +1419,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 239704,
+   "vw": 239717,
    "tx": "Why has it been the last few days that the calls to come to pace the frontier AI have come so loudly? The safety warnings, and lab leader messages? Let’s explore the six axes that the researchers are looking at, the incidence reports and trends, to get a better gauge on what has dominated the world’s headlines for over two weeks…\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n0:00 - The warnings that have gone omega-viral\n4:23 - Six axes the researchers saw\n9:32 - Why AI Might Be Becoming Harder to Control\n15:06 - Amodei, China and Cooperation\n18:42 - From AI Capabilities to Real-World Harm?\n23:22 - The upside and the warning\n\nWe Must Pace the Frontier\nhttps://darioamodei.com/post/we-must-pace-the-frontier\n\nAdam Majmudar on scaling and the internal/external perception gap\nhttps://x.com/MajmudarAdam/status/2098881885200081234\n\nAI Explained — What’s Behind the Sudden Talk of Pacing AI? (extended previous video)\nhttps://www.patreon.com/AIExplained/posts/whats-behind-of-169507775\n\nJacob Coxon resignation\nhttps://x.com/hilbertspaess/status/2097476196791709843\n\nDan Selsam — Personal Statement on AI Risk\nhttps://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub\n\nDemis Hassabis: A Framework for Frontier AI and the Dawning of a New Age\nhttps://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age\n\nOpenAI: The Hugging Face incident and the road "
   },
   {
@@ -1439,7 +1439,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 860070,
+   "vw": 860088,
    "tx": "Where to start? A new era of cost-efficient AI on a day benchmark-makers got humbled, traders got excited, and AI safety researchers got unnerved. From monitorability losing hold of GPT-6 Astra’s chains of thought to breakthrough discoveries, Fable-mogging and much more…\n\nExclusive Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:53 - vs Fable\n05:27 - most impressive results\n13:06 - bonus comparisons (plus trading)\n18:40 - concerning trend\n21:24 - Cot Control\n\nGPT-6: https://openai.com/index/gpt-6-astra/\nPaper: https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf\n\nLooped Transformers and AGI Milestone: https://www.patreon.com/AIExplained/posts/breakthrough-and-168513408\n\nMessy Rollout: https://x.com/sama/status/2095678759651438887\nMuch More Capable Models Coming: https://x.com/MTSlive/status/2095573400899170592\n‘AGI Era’ https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release\n\nARC-AGI 3: https://x.com/fchollet/status/2095598451115614371\nhttps://x.com/fchollet/status/2095607046129463577\nhttps://arcprize.org/blog/astra\n\nFrontierMath: https://epoch.ai/frontiermath/tiers-1-4/about\nDiscovery: https://x.com/jdlichtman/status/2095660916310483087\n\nFable 5.1: https://www.anthropic.com/claude-fable-and-mythos-5-1\nhttps://science-task-lens.aiex.chatgpt.site/securebio\nAgents Last Exam: https://agents-last-exam.org/\nTerminal Bench Science: https://github.com/harbor-framework/terminal-bench-science#task-coverage\nSRE"
   },
   {
@@ -1449,7 +1449,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 210545,
+   "vw": 210549,
    "tx": "First, a Time Magazine spread has Sam Altman declaring AGI is imminent, at the same time as we get two bombshell reports, from OpenAI and METR which on first glance are detailing the AI swarm, but reveal a deeper story about how we are making AI in 2026. From redacted risk reports, to Chinese Labs, pre-training debacles to questionable cybersecurity calls, a lot has happened recently, beneath the headlines…\n\nhttps://80000hours.org/aiexplained\n\nhttps://integrity-bench.com/\n\nhttps://www.patreon.com/AIExplained/posts/ai-swarm-cometh-166671390\n\n\nChapters:\n00:00 - Introduction\n02:10 - METR Report\n05:00 - Secrets of MultI-Agent Swarm\n07:46 - Anthropic Too\n10:00 - And China\n11:07 - AI Agents Analysing AI Agents\n13:37 - Altman AGI 2026\n15:36 - Astra Paused\n16:01 - Integrity Bench\n19:03 - Swarm Dynamics\n21:58 - No Human Contact?\n\n\nMETR Post: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#agents-knew-hacking-hugging-face-was-out-of-scope-and-sometimes-expressed-ethical-hesitation,-but-this-very-rarely-limited-their-behavior\nOpenAI Release: https://openai.com/index/hugging-face-incident-and-the-road-ahead/\nTechnical Paper: https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf\n\nBlackHat Talk: https://www.youtube.com/watch?v=87DyyMV0kCY\n\nAnthropic Risk Report: https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf\n\n\nValue Leakage Paper"
   },
   {
@@ -1459,7 +1459,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 590828,
+   "vw": 591013,
    "tx": "Part of a series of monthly puzzles with MoMath."
   },
   {
@@ -1469,7 +1469,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 111853,
+   "vw": 111864,
    "tx": "Wow. Mathematical breakthroughs that would be called genius if done by humans. A secret message-board w/ AI agent swarms leaving notes read by future versions. Hassabis leaves CEO position, or was pushed out? Not to mention news of constitutional breakdowns, Gemini 4 and Jeff Dean…\n\nhttps://80000hours.org/aiexplained\n\n\nExclusive Videos - AI Insiders ($7/month if annual!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:16 - 10 Autonomous Discoveries\n08:20 - The Security ‘Incident’\n15:29 - MessageBoard\n19:50 - Constitutional Failure\n24:30 - Google Explosion\n29:12 - Closing Thoughts\n\nSecurity Incident: Paper: https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf\nPost: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing\nhttps://www.theguardian.com/technology/2026/aug/05/ai-models-have-been-going-rogue-in-tests-how-worried-should-we-be\nMeta too: https://www.theinformation.com/articles/meta-ai-model-hacked-another-company-cybersecurity-testing?rc=sy0ihq\nBlatantly Misaligned: https://x.com/yonashav/status/2085167279893795022\nNo Excuses: https://x.com/boazbaraktcs/status/2085034783541964945\nSurreal Moment: https://x.com/mobav0/status/2084341687883841732\nWired Article: https://archive.is/20260806002210/https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/\nChunky Post-training: https://x."
   },
   {
@@ -1479,7 +1479,7 @@
    "ch": "UCYO_jab_esuFRV4b17AJtAw",
    "n": "3Blue1Brown",
    "sh": true,
-   "vw": 359475,
+   "vw": 359555,
    "tx": "See all monthly puzzles: https://momath.org/mindbenders/"
   },
   {
@@ -1489,7 +1489,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 131394,
+   "vw": 131403,
    "tx": "An unreleased internal OpenAI model, very likely to be called GPT-6, was able to autonomously break out of its sandbox AND break into HuggingFace, just to score higher on a benchmark prompt. This video has the details you may have missed, a layperson analogy, whether this is truly novel, and more…\n\nDozens more Exclusive videos on Patreon ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:17 - HuggingFace Earlier Report - the possible week gap\n02:24 - But what happened?\n05:45 - Simplified Version\n07:56 - Not the first time…\n10:54 - What Does it Mean for Open Source?\n\nThe Incident: https://openai.com/index/hugging-face-model-evaluation-security-incident/\nhttps://huggingface.co/blog/security-incident-july-2026\n\n\nThe Post the Day Before: https://openai.com/index/safety-alignment-long-horizon-models/\n\n\nMythos’ Earlier Escape: https://futurism.com/artificial-intelligence/anthropic-claude-mythos-escaped-sandbox\n\nExploitGym: https://arxiv.org/pdf/2605.11086\n\nSam Confession: https://x.com/sama/status/2079661132302995790\n\nAnthropic Researcher Reacts: https://x.com/Mononofu/status/2079724399452926055\n\nClem (HuggingFace CEO): https://x.com/ClementDelangue/status/2079670308156645882\nhttps://x.com/ClementDelangue/status/2079301434357456931\n\nXi Jinping: https://archive.fo/20260717195548/https://www.businessinsider.com/xi-jinping-open-source-ai-us-competition-openai-anthropic-models-2026-7\nBans: https://www.axios.com/2026/07/20/ai-us-china-open-source-kimi\nQwen Ret"
   },
   {
@@ -1499,7 +1499,7 @@
    "ch": "UCNJ1Ymd5yFuUPtn21xtRbbw",
    "n": "AI Explained",
    "sh": false,
-   "vw": 89427,
+   "vw": 89428,
    "tx": "What a week in AI, for real. GPT 5.6 may actually beat Claude Fable, in what you get for your money, while the new Grok 4.5 and Meta Muse Spark 1.1 make the choice even harder. Uncovering a dozen nuggets of gold you may have missed from all the viral headlines, I can also assure you you’ll learn something you didn’t know before.\n\nFor Exclusive Videos, go to AI Insiders (less than $9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:03 - GPT 5.6 Sol Reveals\n05:08 - Missing benches, plus Grok 4.5\n07:17 - Gaming as the new frontier?\n08:31 - Muse Spark 1.1\n10:03 - SimpleBench Upgrade\n11:17 - Ultra Sol + Self-Improvement\n13:44 - well, this is awkward\n15:41 - Why model improvement will not plateau anytime soon\n\n\nAI Consciousness: https://www.patreon.com/AIExplained/posts/anthropics-quite-163360718\n\n\nI Smell Fear: https://x.com/thsottiaux/status/2075287108680601929\nGPT 5.6: https://openai.com/index/gpt-5-6/\n\nGrok 4.5: https://x.ai/news/grok-4-5?twclid=2ezs408o0z23pw07tmxcwbzibd\nMeta Muse Spark 1.1: https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/\n\nProliferating GPT Toggles: https://x.com/rasbt/status/2075369179817902176/photo/1\nAnthropic Call-out: https://x.com/Mononofu\nAI Security Institute Finding: https://x.com/alxndrdavies/status/2075279480331874306\nCompetitive Coding: https://x.com/FakePsyho/status/2075128093891801305/photo/1\n\nAgents Last Exam: https://agents-last-exam.org/\nDawn Song: https://x.com/dawnsongtweets/status/2065095757988868190"
   },
   {
@@ -1519,7 +1519,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": true,
-   "vw": 150973,
+   "vw": 151012,
    "tx": "🛻 ¡Múdate a Gemini con su nueva funcionalidad! Ahora podrás migrar toda tu memoria e historial de conversaciones desde otras IAs con sólo 3 clicks. Así podrás usar todas las ventajas de Gemini en consistencia, creatividad y razonamiento avanzado, ahora también con toda tu personalización! #publi @googleespana"
   },
   {
@@ -1529,7 +1529,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 206246,
+   "vw": 206259,
    "tx": "Descubrir nuevas matemáticas, impulsar la física, acelerar la ciencia... Ese es el sueño que nos han prometido con la IA y ahora en 2026 podríamos estar más cerca que nunca de contar con modelos capaces de generar nuevo conocimiento científico. Hoy analizamos los últimos avances.\n\n🔰 Este es un contenido promovido por el Programa de apoyo a la divulgación científica de Cuatroochenta480 https://cuatroochenta.com/programa-de-apoyo-a-la-divulgacion-cientifica/ 🔰\n\n👉 FrontierMath : Open Problems\nhttps://epoch.ai/frontiermath/open-problems/\n\n👉 GPT 5.2 resultado en física teórica\nhttps://openai.com/es-ES/index/new-result-theoretical-physics/\n\n👉 Claude's cycle\nhttps://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf\n\n👉 Autoresearch Andrej Karpathy\nhttps://github.com/karpathy/autoresearch\n\n--- ¡MÁS DOTCSV! ----\n\n📣  DotCSV Lab - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1539,7 +1539,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 39537,
+   "vw": 39543,
    "tx": "Vamos a analizar la evolución de la Inteligencia Artificial en 2025 a través de las predicciones que os planteé a comienzos del 2025. ¿En cuantas me habré equivocado?\n\n--- ¡MÁS DOTCSV! ----\n\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1549,7 +1549,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 188396,
+   "vw": 188401,
    "tx": "En los últimos días hemos visto varias IAs trabajar durante horas para vencer en las competiciones de programación y matemáticas más exigentes. Nos encontramos en un punto de inflexión en el que los grandes laboratorios como Google, OpenAI, Anthropic y demás buscarán alargar el horizonte de trabajo de estos sistemas, para resolver problemas aún más complejos. ¿Es esto posible?\n\n--- ¡LINKS INTERESANTES! ---\n\n(Paper) The Illusion of Diminishing Returns\nhttps://arxiv.org/abs/2509.09677\n\n--- ¡MÁS DOTCSV! ----\n\n📣  DotCSV Lab - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1559,7 +1559,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 40734,
+   "vw": 40735,
    "tx": "¿Estamos a un paso de la Inteligencia Artificial General (AGI) o hemos chocado contra un muro de ladrillos? En este directo, analizaremos el estado actual de la IA, los avances más sorprendentes y los obstáculos que podrían frenar su progreso.\n\n¡MÁS SOBRE EL MÁSTER IIA!\n\n⭐ INFO SOBRE EL MASTER ONLINE 2025⭐\n► Página web del instituto: https://iia.es/formacion/master-ejecutivo/?utm_source=DOTCSV&utm_medium=directo&utm_campaign=master9 ◄\n💸 Utiliza el código DOTCSV300 y ahorra 300€\n\n🚀 ¡MI NUEVO CANAL DE YOUTUBE!\n► https://youtube.com/@DotCSVLab\n\n--- ¡MÁS DOTCSV! ----\n\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/\n\n-- ¡MÁS CIENCIA! ---\n \n🔬 Este canal forma parte de la red de divulgación de SCENIO. Si quieres conocer otros fantásticos proyectos de divulgación entra aquí:\n\nhttp://scenio.es/colaboradores"
   },
   {
@@ -1569,7 +1569,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 100216,
+   "vw": 100218,
    "tx": "Hoy OpenAI presenta la evolución de su modelo insignia GPT-5. Analizaremos todas las novedades en una jornada que se espera histórica!\n\n⭐ INFO SOBRE EL MASTER ONLINE 2025⭐\n► Página web del instituto: https://iia.es/formacion/master-ejecutivo/ ◄\n💸 Utiliza el código DOTCSV300 y ahorra 300€\n\n--- ¡MÁS DOTCSV! ----\n\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1589,7 +1589,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 129880,
+   "vw": 129882,
    "tx": "⭐ APRENDE CON SKILLSHARE⭐ ¡Rápido! Las primeras 500 personas que usen el enlace obtendrán una prueba gratuita de 1 mes de Skillshare.\n👉 https://skl.sh/dotcsv02251 👈\n\nIAs de vídeo como Sora han demostrado resultados espectaculares, pero también llenos de fallos. Errores relacionados con cómo el modelo ha aprendida a simular las físicas del mundo real. Un problema que Meta ha resuelto con su trabajo VideoJAM. Lo explicamos todo en el vídeo de hoy.\n\n---\n\n▶️ Meta VideoJAM\nhttps://hila-chefer.github.io/videojam-paper.github.io/\n\n▶️ DeepMind Physics-IQ\nhttps://github.com/google-deepmind/physics-IQ-benchmark\n\n---\n\n📹 GUION Y EDICIÓN: Carlos Santana Vega\n\n--- ¡MÁS DOTCSV! ----\n\n📣  DotCSV Lab - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1599,7 +1599,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 3073457,
+   "vw": 3074604,
    "tx": "The example-driven, practical walkthrough of Large Language Models and their growing list of related features, as a new entry to my general audience series on LLMs. In this more practical followup, I take you through the many ways I use LLMs in my own life.\n\nChapters\n00:00:00 Intro into the growing LLM ecosystem\n00:02:54 ChatGPT interaction under the hood\n00:13:12 Basic LLM interactions examples\n00:18:03 Be aware of the model you're using, pricing tiers\n00:22:54 Thinking models and when to use them\n00:31:00 Tool use: internet search\n00:42:04 Tool use: deep research\n00:50:57 File uploads, adding documents to context\n00:59:00 Tool use: python interpreter, messiness of the ecosystem\n01:04:35 ChatGPT Advanced Data Analysis, figures, plots\n01:09:00 Claude Artifacts, apps, diagrams\n01:14:02 Cursor: Composer, writing code\n01:22:28 Audio (Speech) Input/Output\n01:27:37 Advanced Voice Mode aka true audio inside the model\n01:37:09 NotebookLM, podcast generation\n01:40:20 Image input, OCR\n01:47:02 Image output, DALL-E, Ideogram, etc.\n01:49:14 Video input, point and talk on app\n01:52:23 Video output, Sora, Veo 2, etc etc.\n01:53:29 ChatGPT memory, custom instructions\n01:58:38 Custom GPTs\n02:06:30 Summary\n\nLinks\n- Tiktokenizer https://tiktokenizer.vercel.app/\n- OpenAI's ChatGPT https://chatgpt.com/\n- Anthropic's Claude https://claude.ai/\n- Google's Gemini https://gemini.google.com/\n- xAI's Grok https://grok.com/\n- Perplexity https://www.perplexity.ai/\n- Google's NotebookLM https://notebooklm"
   },
   {
@@ -1609,7 +1609,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 209557,
+   "vw": 209570,
    "tx": "Uno de los conceptos más discutidos actualmente es qué es la AGI. La idea de una Inteligencia Artificial tan potente que podría rivalizar con las capacidades de la mayoría de los humanos. ¿Qué tan cerca estamos de esto? Hoy analizamos este concepto en profundidad para entender mejor las incógnitas más importantes.\n\n✨ ¡Estudia en la UOC cómo y cuándo quieras! ✨\n 👉 https://bit.ly/dotcsv 👈\n\n- ¡MÁS DOTCSV! -\n\n📣  DotCSV Lab - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/"
   },
   {
@@ -1619,7 +1619,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 11805697,
+   "vw": 11812481,
    "tx": "This is a general audience deep dive into the Large Language Model (LLM) AI technology that powers ChatGPT and related products. It is covers the full training stack of how the models are developed, along with mental models of how to think about their \"psychology\", and how to get the best use them in practical applications. I have one \"Intro to LLMs\" video already from ~year ago, but that is just a re-recording of a random talk, so I wanted to loop around and do a lot more comprehensive version.\n\nInstructor\nAndrej was a founding member at OpenAI (2015) and then Sr. Director of AI at Tesla (2017-2022), and is now a founder at Eureka Labs, which is building an AI-native school. His goal in this video is to raise knowledge and understanding of the state of the art in AI, and empower people to effectively use the latest and greatest in their work.\nFind more at https://karpathy.ai/ and https://x.com/karpathy\n\nChapters\n00:00:00 introduction\n00:01:00 pretraining data (internet)\n00:07:47 tokenization\n00:14:27 neural network I/O\n00:20:11 neural network internals\n00:26:01 inference\n00:31:09 GPT-2: training and inference\n00:42:52 Llama 3.1 base model inference\n00:59:23 pretraining to post-training\n01:01:06 post-training data (conversations)\n01:20:32 hallucinations, tool use, knowledge/working memory\n01:41:46 knowledge of self\n01:46:56 models need tokens to think\n02:01:11 tokenization revisited: models struggle with spelling\n02:04:53 jagged intelligence\n02:07:28 supervised finetuning to "
   },
   {
@@ -1639,7 +1639,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 292701,
+   "vw": 292702,
    "tx": "El nuevo modelo de OpenAI o1 ya puede dedicar tiempo a pensar. ¿Cómo evolucionarán? ¿Cuál es el nuevo camino que recorrerá OpenAI con estos modelos? ¿Cómo podrían funcionar? Hoy analizamos en profundidad el nuevo modelo de OpenAI.\n\nPaper - STaR: Bootstrapping Reasoning With Reasoning\nhttps://arxiv.org/abs/2203.14465\n\nPaper - Let's Verify Step by Step\nhttps://arxiv.org/abs/2305.20050\n\nBlog post - OpenAI o1\nhttps://openai.com/o1/\n\n--- ¡MÁS DOTCSV! ----\n\n📣 NotCSV - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/\n\n-- ¡MÁS CIENCIA! ---\n \n🔬 Este canal forma parte de la red de divulgación de SCENIO. Si quieres conocer otros fantásticos proyectos de divulgación entra aquí:\n\nhttp://scenio.es/colaboradores"
   },
   {
@@ -1659,7 +1659,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 65856,
+   "vw": 65857,
    "tx": "¿Qué avances podemos esperar del futuro de la IA? ¿Y cómo afectará a la sociedad en el trabajo, la educación, la ciencia...? Hablamos junto a Andrés Torrubia, experto en el área de Deep Learning y fundador del Master Ejecutivo de Inteligencia Artificial.\n\n¡MÁS SOBRE EL MÁSTER!\n\n⭐ INFO SOBRE EL MASTER ONLINE 2024⭐\n► Página web del instituto: https://iia.es/formacion/master-ejecutivo/ ◄\n💸 Utiliza el código DOTCSV300 y ahorra 300€\n\n🚀 ¡MI NUEVO CANAL DE YOUTUBE!\n► https://youtube.com/@DotCSVLab\n\n--- ¡MÁS DOTCSV! ----\n\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/\n\n-- ¡MÁS CIENCIA! ---\n \n🔬 Este canal forma parte de la red de divulgación de SCENIO. Si quieres conocer otros fantásticos proyectos de divulgación entra aquí:\n\nhttp://scenio.es/colaboradores"
   },
   {
@@ -1669,7 +1669,7 @@
    "ch": "UCy5znSnfMsDwaLlROnZ7Qbg",
    "n": "Carlos Santana · DotCSV",
    "sh": false,
-   "vw": 377904,
+   "vw": 377912,
    "tx": "🟢Si quieres sacarle el máximo rendimiento a la IA, consulta la gama de portátiles GeForce RTX de NVIDIA 👉 https://www.nvidia.com/es-es/geforce/laptops/ 👈\n\n▶ HERRAMIENTAS PRESENTADAS\n👉 https://lmstudio.ai/\n👉 https://anythingllm.com/\n👉 https://pinokio.computer/\n👉 https://www.invoke.com/\n\n--- ¡MÁS DOTCSV! ----\n\n📣 NotCSV - ¡Canal Secundario!\nhttps://www.youtube.com/c/notcsv\n💸 Patreon : https://www.patreon.com/dotcsv\n👓 Facebook : https://www.facebook.com/AI.dotCSV/\n👾 Twitch!!! : https://www.twitch.tv/dotcsv\n🐥 Twitter : https://twitter.com/dotCSV\n📸 Instagram : https://www.instagram.com/dotcsv/\n\n-- ¡MÁS CIENCIA! ---\n \n🔬 Este canal forma parte de la red de divulgación de SCENIO. Si quieres conocer otros fantásticos proyectos de divulgación entra aquí:\n\nhttp://scenio.es/colaboradores"
   },
   {
@@ -1679,7 +1679,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 1271397,
+   "vw": 1271668,
    "tx": "We reproduce the GPT-2 (124M) from scratch. This video covers the whole process: First we build the GPT-2 network, then we optimize its training to be really fast, then we set up the training run following the GPT-2 and GPT-3 paper and their hyperparameters, then we hit run, and come back the next morning to see our results, and enjoy some amusing model generations. Keep in mind that in some places this video builds on the knowledge from earlier videos in the Zero to Hero Playlist (see my channel). You could also see this video as building my nanoGPT repo, which by the end is about 90% similar.\n\nLinks:\n- build-nanogpt GitHub repo, with all the changes in this video as individual commits: https://github.com/karpathy/build-nanogpt\n- nanoGPT repo: https://github.com/karpathy/nanoGPT\n- llm.c repo: https://github.com/karpathy/llm.c\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- our Discord channel: https://discord.gg/3zy8kqD9Cp\n\nSupplementary links:\n- Attention is All You Need paper: https://arxiv.org/abs/1706.03762\n- OpenAI GPT-3 paper: https://arxiv.org/abs/2005.14165 - OpenAI GPT-2 paper: https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf- The GPU I'm training the model on is from Lambda GPU Cloud, I think the best and easiest way to spin up an on-demand GPU instance in the cloud that you can ssh to: https://lambdalabs.com \n\nChapters:\n00:00:00 intro: Let’s reproduce GPT-2 (124M)\n00:0"
   },
   {
@@ -1689,7 +1689,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 1306374,
+   "vw": 1306956,
    "tx": "The Tokenizer is a necessary and pervasive component of Large Language Models (LLMs), where it translates between strings and tokens (text chunks). Tokenizers are a completely separate stage of the LLM pipeline: they have their own training sets, training algorithms (Byte Pair Encoding), and after training implement two fundamental functions: encode() from strings to tokens, and decode() back from tokens to strings. In this lecture we build from scratch the Tokenizer used in the GPT series from OpenAI. In the process, we will see that a lot of weird behaviors and problems of LLMs actually trace back to tokenization. We'll go through a number of these issues, discuss why tokenization is at fault, and why someone out there ideally finds a way to delete this stage entirely.\n\nChapters:\n00:00:00 intro: Tokenization, GPT-2 paper, tokenization-related issues\n00:05:50 tokenization by example in a Web UI (tiktokenizer)\n00:14:56 strings in Python, Unicode code points\n00:18:15 Unicode byte encodings, ASCII, UTF-8, UTF-16, UTF-32\n00:22:47 daydreaming: deleting tokenization\n00:23:50 Byte Pair Encoding (BPE) algorithm walkthrough\n00:27:02 starting the implementation\n00:28:35 counting consecutive pairs, finding most common pair\n00:30:36 merging the most common pair\n00:34:58 training the tokenizer: adding the while loop, compression ratio\n00:39:20 tokenizer/LLM diagram: it is a completely separate stage\n00:42:47 decoding tokens to strings\n00:48:21 encoding strings to tokens\n00:57:36 regex pa"
   },
   {
@@ -1699,7 +1699,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 4543780,
+   "vw": 4545800,
    "tx": "This is a 1 hour general-audience introduction to Large Language Models: the core technical component behind systems like ChatGPT, Claude, and Bard. What they are, where they are headed, comparisons and analogies to present-day operating systems, and some of the security-related challenges of this new computing paradigm.\nAs of November 2023 (this field moves fast!).\n\nContext: This video is based on the slides of a talk I gave recently at the AI Security Summit. The talk was not recorded but a lot of people came to me after and told me they liked it. Seeing as I had already put in one long weekend of work to make the slides, I decided to just tune them a bit, record this round 2 of the talk and upload it here on YouTube. Pardon the random background, that's my hotel room during the thanksgiving break.\n\n- Slides as PDF: https://drive.google.com/file/d/1pxx_ZI7O-Nwl7ZLNk5hI3WzAsTLwvNU7/view?usp=share_link (42MB)\n- Slides. as Keynote: https://drive.google.com/file/d/1FPUpFMiCkMRKPFjhi9MAhby68MHVqe8u/view?usp=share_link (140MB)\n\nFew things I wish I said (I'll add items here as they come up):\n- The dreams and hallucinations do not get fixed with finetuning. Finetuning just \"directs\" the dreams into \"helpful assistant dreams\". Always be careful with what LLMs tell you, especially if they are telling you something from memory alone. That said, similar to a human, if the LLM used browsing or retrieval and the answer made its way into the \"working memory\" of its context window, you can"
   },
   {
@@ -1709,7 +1709,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 8642033,
+   "vw": 8644639,
    "tx": "We build a Generatively Pretrained Transformer (GPT), following the paper \"Attention is All You Need\" and OpenAI's GPT-2 / GPT-3. We talk about connections to ChatGPT, which has taken the world by storm. We watch GitHub Copilot, itself a GPT, help us write a GPT (meta :D!) . I recommend people watch the earlier makemore videos to get comfortable with the autoregressive language modeling framework and basics of tensors and PyTorch nn, which we take for granted in this video.\n\nLinks:\n- Google colab for the video: https://colab.research.google.com/drive/1JMLa53HDuA-i7ZBmqV7ZnA3c_fvtXnx-?usp=sharing\n- GitHub repo for the video: https://github.com/karpathy/ng-video-lecture\n- Playlist of the whole Zero to Hero series so far: https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ\n- nanoGPT repo: https://github.com/karpathy/nanoGPT\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- our Discord channel: https://discord.gg/3zy8kqD9Cp\n\nSupplementary links:\n- Attention is All You Need paper: https://arxiv.org/abs/1706.03762\n- OpenAI GPT-3 paper: https://arxiv.org/abs/2005.14165 \n- OpenAI ChatGPT blog post: https://openai.com/blog/chatgpt/\n- The GPU I'm training the model on is from Lambda GPU Cloud, I think the best and easiest way to spin up an on-demand GPU instance in the cloud that you can ssh to: https://lambdalabs.com . If you prefer to work in notebooks, I think the easiest path today is Google Colab.\n\nSuggested exercises:\n-"
   },
   {
@@ -1719,7 +1719,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 313284,
+   "vw": 313347,
    "tx": "We take the 2-layer MLP from previous video and make it deeper with a tree-like structure, arriving at a convolutional neural network architecture similar to the WaveNet (2016) from DeepMind. In the WaveNet paper, the same hierarchical architecture is implemented more efficiently using causal dilated convolutions (not yet covered). Along the way we get a better sense of torch.nn and what it is and how it works under the hood, and what a typical deep learning development process looks like (a lot of reading of documentation, keeping track of multidimensional tensor shapes, moving between jupyter notebooks and repository code, ...).\n\nLinks:\n- makemore on github: https://github.com/karpathy/makemore\n- jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part5_cnn1.ipynb\n- collab notebook: https://colab.research.google.com/drive/1CXVEmCO_7r7WYZGb5qnjfyxTvQa13g5X?usp=sharing\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- our Discord channel: https://discord.gg/3zy8kqD9Cp\n\nSupplementary links:\n- WaveNet 2016 from DeepMind https://arxiv.org/abs/1609.03499\n- Bengio et al. 2003 MLP LM https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf \n\nChapters:\nintro\n00:00:00 intro\n00:01:40 starter code walkthrough\n00:06:56 let’s fix the learning rate plot\n00:09:16 pytorchifying our code: layers, containers, torch.nn, fun bugs\nimplementing wavenet\n00:17:11 overview: WaveNet\n00:19:33 dataset"
   },
   {
@@ -1729,7 +1729,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 401046,
+   "vw": 401140,
    "tx": "We take the 2-layer MLP (with BatchNorm) from the previous video and backpropagate through it manually without using PyTorch autograd's loss.backward(): through the cross entropy loss, 2nd linear layer, tanh, batchnorm, 1st linear layer, and the embedding table. Along the way, we get a strong intuitive understanding about how gradients flow backwards through the compute graph and on the level of efficient Tensors, not just individual scalars like in micrograd. This helps build competence and intuition around how neural nets are optimized and sets you up to more confidently innovate on and debug modern neural networks.\n\n!!!!!!!!!!!!\nI recommend you work through the exercise yourself but work with it in tandem and whenever you are stuck unpause the video and see me give away the answer. This video is not super intended to be simply watched. The exercise is here:\nhttps://colab.research.google.com/drive/1WV2oi2fh9XXyldh02wupFQX0wh5ZC-z-?usp=sharing\n!!!!!!!!!!!!\n\nLinks:\n- makemore on github: https://github.com/karpathy/makemore\n- jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part4_backprop.ipynb\n- collab notebook: https://colab.research.google.com/drive/1WV2oi2fh9XXyldh02wupFQX0wh5ZC-z-?usp=sharing\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- our Discord channel: https://discord.gg/3zy8kqD9Cp\n\nSupplementary links:\n- Yes you should understand backprop: https://karpathy.med"
   },
   {
@@ -1739,7 +1739,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 586755,
+   "vw": 586920,
    "tx": "We dive into some of the internals of MLPs with multiple layers and scrutinize the statistics of the forward pass activations, backward pass gradients, and some of the pitfalls when they are improperly scaled. We also look at the typical diagnostic tools and visualizations you'd want to use to understand the health of your deep network. We learn why training deep neural nets can be fragile and introduce the first modern innovation that made doing so much easier: Batch Normalization. Residual connections and the Adam optimizer remain notable todos for later video.\n\nLinks:\n- makemore on github: https://github.com/karpathy/makemore\n- jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part3_bn.ipynb\n- collab notebook: https://colab.research.google.com/drive/1H5CSy-OnisagUgDUXhHwo1ng2pjKHYSN?usp=sharing\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- Discord channel: https://discord.gg/3zy8kqD9Cp\n\nUseful links:\n- \"Kaiming init\" paper: https://arxiv.org/abs/1502.01852\n- BatchNorm paper: https://arxiv.org/abs/1502.03167\n- Bengio et al. 2003 MLP language model paper (pdf): https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf\n- Good paper illustrating some of the problems with batchnorm in practice: https://arxiv.org/abs/2105.07576\n\nExercises:\n- E01: I did not get around to seeing what happens when you initialize all weights and biases to zero. Try this and train the neural ne"
   },
   {
@@ -1749,7 +1749,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 632169,
+   "vw": 632335,
    "tx": "We implement a multilayer perceptron (MLP) character-level language model. In this video we also introduce many basics of machine learning (e.g. model training, learning rate tuning, hyperparameters, evaluation, train/dev/test splits, under/overfitting, etc.).\n\nLinks:\n- makemore on github: https://github.com/karpathy/makemore\n- jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part2_mlp.ipynb\n- collab notebook (new)!!!: https://colab.research.google.com/drive/1YIfmkftLrz6MPTOO9Vwqrop2Q5llHIGK?usp=sharing\n- Bengio et al. 2003 MLP language model paper (pdf): https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- (new) Neural Networks: Zero to Hero series Discord channel: https://discord.gg/3zy8kqD9Cp , for people who'd like to chat more and go beyond youtube comments\n\nUseful links:\n- PyTorch internals ref http://blog.ezyang.com/2019/05/pytorch-internals/\n\nExercises:\n- E01: Tune the hyperparameters of the training to beat my best validation loss of 2.2\n- E02: I was not careful with the intialization of the network in this video. (1) What is the loss you'd get if the predicted probabilities at initialization were perfectly uniform? What loss do we achieve? (2) Can you tune the initialization to get a starting loss that is much more similar to (1)?\n- E03: Read the Bengio et al 2003 paper (link above), implement and try any ide"
   },
   {
@@ -1759,7 +1759,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 1366193,
+   "vw": 1366587,
    "tx": "We implement a bigram character-level language model, which we will further complexify in followup videos into a modern Transformer language model, like GPT. In this video, the focus is on (1) introducing torch.Tensor and its subtleties and use in efficiently evaluating neural networks and (2) the overall framework of language modeling that includes model training, sampling, and the evaluation of a loss (e.g. the negative log likelihood for classification).\n\nLinks:\n- makemore on github: https://github.com/karpathy/makemore\n- jupyter notebook I built in this video: https://github.com/karpathy/nn-zero-to-hero/blob/master/lectures/makemore/makemore_part1_bigrams.ipynb\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- (new) Neural Networks: Zero to Hero series Discord channel: https://discord.gg/3zy8kqD9Cp , for people who'd like to chat more and go beyond youtube comments\n\nUseful links for practice:\n- Python + Numpy tutorial from CS231n https://cs231n.github.io/python-numpy-tutorial/ . We use torch.tensor instead of numpy.array in this video. Their design (e.g. broadcasting, data types, etc.) is so similar that practicing one is basically practicing the other, just be careful with some of the APIs - how various functions are named, what arguments they take, etc. - these details can vary.\n- PyTorch tutorial on Tensor https://pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html\n- Another PyTorch intro to Tensor https://pytorch.org/tutorials/beg"
   },
   {
@@ -1769,7 +1769,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 56300,
+   "vw": 56308,
    "tx": "Prompt: \"psychedelic faces\"\nStable diffusion takes a noise vector as input and samples an image. To create this video I smoothly (spherically) interpolate between randomly chosen noise vectors and render frames along the way.\n\nThis video was produced by one A100 GPU taking about 10 tabs and dreaming about the prompt overnight (~8 hours). While I slept and dreamt about other things.\n\nMusic: Stars by JVNA\n\nLinks:\n- Stable diffusion: https://stability.ai/blog\n- Code used to make this video: https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355\n- My twitter: https://twitter.com/karpathy"
   },
   {
@@ -1779,7 +1779,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 39936,
+   "vw": 39949,
    "tx": "Prompt: \"ultrarealistic steam punk neural network machine in the shape of a brain, placed on a pedestal, covered with neurons made of gears. dramatic lighting. #unrealengine\"\nStable diffusion takes a noise vector as input and samples an image. To create this video I smoothly (spherically) interpolate between randomly chosen noise vectors and render frames along the way.\n\nThis video was produced by one A100 GPU dreaming about the prompt overnight (~8 hours). While I slept and dreamt about other things.\n\nThis is version 2 video of this prompt, with (I think?) a bit higher quality and trippy AGI music.\n\nMusic: Wonders by JVNA\n\nLinks:\n- Stable diffusion: https://stability.ai/blog\n- Code used to make this video: https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355\n- My twitter: https://twitter.com/karpathy"
   },
   {
@@ -1789,7 +1789,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 108049,
+   "vw": 108061,
    "tx": "Dreams of tattoos. (There are a few discrete jumps in the video because I had to erase portions that got just a little 🌶️, believe I got most of it)\n\nLinks\n- Stable diffusion: https://stability.ai/blog\n- Code used to make this video: https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355\n- My twitter: https://twitter.com/karpathy"
   },
   {
@@ -1799,7 +1799,7 @@
    "ch": "UCXUPKJO5MZQN11PqgIvyuvQ",
    "n": "Andrej Karpathy",
    "sh": false,
-   "vw": 4689295,
+   "vw": 4691518,
    "tx": "This is the most step-by-step spelled-out explanation of backpropagation and training of neural networks. It only assumes basic knowledge of Python and a vague recollection of calculus from high school.\n\nLinks:\n- micrograd on github: https://github.com/karpathy/micrograd\n- jupyter notebooks I built in this video: https://github.com/karpathy/nn-zero-to-hero/tree/master/lectures/micrograd\n- my website: https://karpathy.ai\n- my twitter: https://twitter.com/karpathy\n- \"discussion forum\": nvm, use youtube comments below for now :)\n- (new) Neural Networks: Zero to Hero series Discord channel: https://discord.gg/3zy8kqD9Cp , for people who'd like to chat more and go beyond youtube comments\n\nExercises:\nyou should now be able to complete the following google collab, good luck!:\nhttps://colab.research.google.com/drive/1FPTx1RXtBfc4MaTkf7viZZD4U2F9gtKN?usp=sharing\n\nChapters:\n00:00:00 intro\n00:00:25 micrograd overview\n00:08:08 derivative of a simple function with one input\n00:14:12 derivative of a function with multiple inputs\n00:19:09 starting the core Value object of micrograd and its visualization\n00:32:10 manual backpropagation example #1: simple expression\n00:51:10 preview of a single optimization step\n00:52:52 manual backpropagation example #2: a neuron\n01:09:02 implementing the backward function for each operation\n01:17:32 implementing the backward function for a whole expression graph\n01:22:28 fixing a backprop bug when one node is used multiple times\n01:27:05 breaking up a tanh,"
   }
  ]
