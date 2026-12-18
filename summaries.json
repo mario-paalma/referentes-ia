@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-17T18:56:07Z",
+ "updated": "2026-12-18T06:56:19Z",
  "items": {
+  "v4Ze_BUV9xw": {
+   "t": "ChatGPT's Skydive vs Computer Use",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-18T03:00:01+00:00",
+   "s": "Dan Shipper (Every) enseña Skydive, el agente de OpenAI que maneja el ordenador mientras le hablas por voz, y lo compara con el computer use anterior: más rápido y con la persona dentro del bucle.",
+   "p": [
+    "Skydive se controla por voz y se puede redirigir a mitad de tarea",
+    "Va más rápido que una persona con ratón y teclado",
+    "Con el plan Pro de OpenAI da unas 5 horas semanales de uso"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "J5f6LL-drc0": {
+   "t": "My Grok Bot finds me Business Ideas 24/7",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-18T01:36:32+00:00",
+   "s": "Alex Finn muestra agentusecases.ai, un directorio de casos de uso de agentes que su GrokBot construye, promociona y mejora solo; ganó 1.800 $ el último mes con apenas 25 minutos de su tiempo.",
+   "p": [
+    "El agente rastrea Reddit y X y publica casos de uso con SEO cada día",
+    "Una newsletter automática ya tiene unos 6.000 suscriptores",
+    "Propone sumar 3 o 4 micronegocios que mejoren con los modelos"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "eyyFQYk_mvA": {
+   "t": "Neon Changed My Criteria for Frontier Models",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-18T01:00:31+00:00",
+   "s": "Theo explica que, a raíz de Neon, ya no le basta con que un modelo frontera sea capaz: también debe ser coherente y consistente en su comportamiento para considerarlo de primer nivel.",
+   "p": [
+    "Nuevo criterio para modelos frontera: coherencia, no solo capacidad",
+    "El detonante es su experiencia con Neon"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "uS6aX5Pxxrs": {
+   "t": "El desastre de IBM: hackean Terraform Cloud y cae 5 días",
+   "ch": "midudev",
+   "at": "2026-12-17T19:00:21+00:00",
+   "s": "Midudev analiza el hackeo a HashiCorp que dejó Terraform Cloud suspendido desde el 9 de diciembre y critica la gestión de IBM: clientes sin acceso ni información y ningún aviso público. El servicio se restauró el 15.",
+   "p": [
+    "Qué son Terraform y Terraform Cloud y cómo fue el ataque",
+    "Empresas afectadas pasaron días sin acceso ni explicaciones",
+    "La web de HashiCorp no avisaba y seguía permitiendo registrarse",
+    "Cuestiona si IBM impuso silencio en la comunicación"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "8rettUK_048": {
+   "t": "Why Mark Zuckerberg stopped smoking meats",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-17T19:00:15+00:00",
+   "s": "Fragmento de Cheeky Pint, el podcast de Stripe, en el que se cuenta por qué Mark Zuckerberg dejó de ahumar carne. Anécdota personal sin contenido técnico sobre IA.",
+   "p": [
+    "Clip del podcast Cheeky Pint de Stripe",
+    "Anécdota personal de Zuckerberg, sin contenido de IA"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "0uwWzdWdaWg": {
+   "t": "Feeling behind on AI? You're probably ahead",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-17T19:00:00+00:00",
+   "s": "Clip con Dan Shipper (Every) que sostiene que quien siente que va tarde con la IA probablemente va por delante, y anima a experimentar ya con agentes como Skydive de OpenAI.",
+   "p": [
+    "Sentirse atrasado con la IA es común incluso entre quienes van por delante",
+    "Recomienda trastear con las herramientas nuevas para ver qué pueden hacer"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
+  "7GZkLqD6qJg": {
+   "t": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "ch": "AI Explained",
+   "at": "2026-12-17T18:39:07+00:00",
+   "s": "Repaso de la actualidad: qué tal rinde GPT-6.3 Astra de OpenAI, el agente Skydive, alucinaciones y sentido común, el paper de Anthropic sobre automejora recursiva, su actualización de riesgos de alineamiento y Amodei como Persona del Año de TIME.",
+   "p": [
+    "Evalúa GPT-6.3 Astra: avances notables pero aún falla en sentido común",
+    "Analiza si la IA ya acelera la investigación en IA y por qué las curvas engañan",
+    "Comenta la actualización de riesgos de Anthropic y la conciencia de evaluación",
+    "Prevé un 2027 desconcertante por el ritmo de progreso"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-18T06:56:19Z"
+  },
   "sQtye43eyTs": {
    "t": "Here's how Grok Bot runs my business",
    "ch": "The Startup Ideas Podcast",
@@ -1272,7 +1369,7 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 5,
+  "nuevos": 7,
   "pendientes": 0,
   "notas": "WebFetch a youtubetotranscript.com sin permiso (no respondido); resúmenes hechos con título y descripción."
  }
