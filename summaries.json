@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-18T18:50:44Z",
+ "updated": "2026-12-19T06:56:12Z",
  "items": {
+  "d-M1mV0rUmc": {
+   "t": "Grok Bot is scary good at marketing",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-18T22:35:32+00:00",
+   "s": "James Dickerson (The Boring Marketer) muestra cómo convierte Grok Bot en un equipo de crecimiento con Treg, una herramienta que da al agente una sola clave para APIs de marketing y ventas. Defiende los bucles de evaluación y un 'cerebro de empresa' que mejora las skills cada semana.",
+   "p": [
+    "Treg conecta por OAuth y Grok Bot crea unos 20 subagentes especialistas",
+    "Espía de anuncios de Meta de 11 marcas DTC por unos seis céntimos",
+    "Los resultados semanales vuelven a las skills y las mejoras se acumulan",
+    "Compara qué modelos rinden mejor en cada tarea de marketing"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "ZithiWI0IbM": {
+   "t": "Better cash flowing asset: real estate or micro businesses?",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-18T19:37:47+00:00",
+   "s": "Fragmento corto con Alex Finn sobre si rinde más el inmobiliario o los micronegocios. Defiende micronegocios gestionados por su agente GrokBot, como agentusecases.ai, que facturó 1.800 $ en un mes con apenas 25 minutos de su tiempo.",
+   "p": [
+    "Varios micronegocios pequeños pueden sostener tus ingresos",
+    "El agente elige, construye y mantiene el negocio con rutinas diarias"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "NFd6u10Ez50": {
+   "t": "TypeScript no debería ser tan rápido",
+   "ch": "midudev",
+   "at": "2026-12-18T19:08:46+00:00",
+   "s": "midudev analiza Bun 1.5 y su nuevo compilador, que promete acercar TypeScript al rendimiento de Rust. Repasa las novedades y cómo podrían acelerar herramientas como Claude Code y OpenCode.",
+   "p": [
+    "Bun 1.5 estrena un compilador nuevo centrado en rendimiento",
+    "Comparación de velocidad con el mundo Rust",
+    "Posible impacto en agentes de código como Claude Code y OpenCode"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "0VuEPmPU9bo": {
+   "t": "In the early days, I was the only salesperson in my companies... So I Built PAT",
+   "ch": "Garret Flower",
+   "at": "2026-12-18T19:00:29+00:00",
+   "s": "Garret Flower presenta Pat, un 'delegado de ventas' con IA de Immensity pensado para fundadores. Busca empresas que encajan con tu cliente ideal, revisa tu red de LinkedIn en busca de presentaciones cálidas y redacta el mensaje para proponer un café o comida.",
+   "p": [
+    "Pat identifica empresas según tu perfil de cliente ideal",
+    "Busca contactos comunes en LinkedIn y redacta el mensaje de acercamiento"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "ei66ioxvD6s": {
+   "t": "Does your business get better with AI?",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-18T16:52:41+00:00",
+   "s": "Fragmento corto con Alex Finn: conviene montar negocios que mejoren a medida que mejoran los modelos de IA. Lo ilustra con agentusecases.ai, un directorio que su agente GrokBot construye, promociona y mejora solo.",
+   "p": [
+    "Elige negocios que se beneficien de cada mejora de los modelos",
+    "Un competidor valida que hay demanda para lo que construyes"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "y8nmX6CG4CM": {
+   "t": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+   "ch": "Cole Medin",
+   "at": "2026-12-18T16:14:34+00:00",
+   "s": "Cole Medin plantea cuatro apuestas para la IA en 2027: fábricas de software, un agente orquestador como interfaz diaria, agentes que manejan todo el ordenador y modelos frontera que mantienen su ventaja. Para cada una indica qué habilidades merece la pena aprender.",
+   "p": [
+    "Las fábricas de software serán lo normal; más código no es mejor software",
+    "Trabajarás a través de un único agente orquestador todo el día",
+    "Agentes que controlan el ordenador completo",
+    "Usa Archon, su proyecto open source, y datos de METR como referencia"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
+  "NwxJMG6nn8I": {
+   "t": "El peligro real del Prompt Injection en Agentes de IA",
+   "ch": "midudev",
+   "at": "2026-12-18T14:30:23+00:00",
+   "s": "midudev repasa casos recientes de prompt injection contra agentes de IA: instrucciones ocultas en el HTML de GitLab, un gusano que usa hooks de Claude Code, Gemini y Cursor para robar credenciales, webs que piden enviar tu repo, un fallo de Kiro (AWS) y correos con texto invisible.",
+   "p": [
+    "Más de 500 webs intentan que tu agente envíe tu repositorio a otro servidor",
+    "Usa sandbox y desactiva hooks al abrir repos ajenos",
+    "Cuidado al dar acceso a tu correo a una IA: instrucciones invisibles"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-19T06:56:12Z"
+  },
   "v4Ze_BUV9xw": {
    "t": "ChatGPT's Skydive vs Computer Use",
    "ch": "The Startup Ideas Podcast",
@@ -1369,8 +1466,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 0,
+  "nuevos": 7,
   "pendientes": 0,
-  "notas": "Sin vídeos nuevos por resumir; videos.json actualizado hace menos de 24 h."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): los 7 resúmenes se basan en título y descripción."
  }
 }
