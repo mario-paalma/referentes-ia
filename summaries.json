@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-19T06:56:12Z",
+ "updated": "2026-12-19T18:55:58Z",
  "items": {
+  "pd-BCSNYurE": {
+   "t": "24h Inside a $1B-Backed Nuclear Fusion Startup Trying to Power the AI Boom",
+   "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
+   "at": "2026-12-19T02:07:11+00:00",
+   "s": "Will Phillips pasa un día con los fundadores de Pacific Fusion, startup con más de 1.000 M$ comprometidos (ronda liderada por General Catalyst) que busca electricidad comercial por fusión comprimiendo combustible con pulsos eléctricos cortos, pensando en la demanda de los centros de datos.",
+   "p": [
+    "Pacific Fusion nace en 2023, tras la ignición lograda en Lawrence Livermore",
+    "Su sistema de demostración en Albuquerque busca más energía de fusión de la almacenada",
+    "Diseñan el hardware con piezas fabricables en volumen para futuras plantas",
+    "Ven negocio en suministrar energía a la red ante el auge de los data centers"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-19T18:55:58Z"
+  },
+  "XR8DKGE-fMM": {
+   "t": "/swarm is amazing (kinda)",
+   "ch": "UCbRP3c757lWg9M-U7TyEkXA",
+   "at": "2026-12-19T01:23:06+00:00",
+   "s": "Theo analiza los enjambres de agentes de IA (/swarm), un tema de moda en programación asistida, y discute cuándo merece la pena usarlos y cuándo no; su valoración es positiva pero con reservas, como indica el título.",
+   "p": [
+    "Qué son los swarms: varios agentes de IA trabajando en paralelo en una tarea",
+    "Casos en los que compensan frente a un único agente",
+    "Limitaciones y costes que hacen que no siempre sean la mejor opción"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-19T18:55:58Z"
+  },
   "d-M1mV0rUmc": {
    "t": "Grok Bot is scary good at marketing",
    "ch": "The Startup Ideas Podcast",
@@ -1466,8 +1495,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 7,
+  "nuevos": 2,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): los 7 resúmenes se basan en título y descripción."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): los 2 resúmenes se basan en título y descripción."
  }
 }
