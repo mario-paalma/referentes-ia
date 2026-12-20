@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-19T18:55:58Z",
+ "updated": "2026-12-20T06:56:14Z",
  "items": {
+  "0cEWUld-zhg": {
+   "t": "Anthropic va a nerfear Claude para todos... menos para ellos.\n\nVan a limitar su capacidad para inves",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-19T18:03:45+00:00",
+   "s": "Short de midudev sobre la decisión de Anthropic de limitar el uso de Claude para investigar y crear modelos de IA: si se detecta ese uso, se deriva a un modelo inferior. Critica que la restricción no aplique a la propia Anthropic y recoge las quejas de usuarios.",
+   "p": [
+    "Anthropic restringirá usar Claude para investigar o entrenar otros modelos de IA",
+    "Quien lo intente será redirigido a un modelo peor",
+    "midudev ve un doble rasero: la limitación no afecta a Anthropic"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-20T06:56:14Z"
+  },
+  "6LlnlY19ny8": {
+   "t": "Claude Code se ha creado una cuenta él solo",
+   "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
+   "at": "2026-12-19T15:30:25+00:00",
+   "s": "midudev pide a Claude Code un generador de miniaturas y el agente crea por sí solo una cuenta temporal de Cloudinary (Claimable Cloud) sin registro. Con foto y título genera miniaturas de YouTube, Short, Open Graph e Instagram, quitando fondo y mejorando la imagen con IA.",
+   "p": [
+    "Claimable Cloud: nube temporal de Cloudinary que el agente crea con un comando",
+    "Se puede reclamar en 24 h; genera 4 formatos de miniatura",
+    "Quita fondo, mejora la foto y genera fondos por prompt con IA",
+    "Compara cuándo compensa frente a usar solo un modelo de imágenes"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-20T06:56:14Z"
+  },
   "pd-BCSNYurE": {
    "t": "24h Inside a $1B-Backed Nuclear Fusion Startup Trying to Power the AI Boom",
    "ch": "UCefxh9MfWURhoW4g7zXiTCQ",
@@ -1497,6 +1526,6 @@
   "ok": true,
   "nuevos": 2,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): los 2 resúmenes se basan en título y descripción."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): resúmenes basados en título y descripción. videos.json con 5 canales fallidos (HTTP 503)."
  }
 }
