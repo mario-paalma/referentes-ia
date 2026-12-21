@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-21T06:55:48Z",
+ "updated": "2026-12-21T18:55:53Z",
  "items": {
+  "k2YUvrvLItk": {
+   "t": "¡Nuevo lenguaje de programación: Rattle! 🐍\n\nEs de Anthropic, los creadores de Claude.\n\nCada función",
+   "ch": "midudev",
+   "at": "2026-12-21T14:45:29+00:00",
+   "s": "midudev presenta Rattle, un lenguaje experimental de Anthropic en el que cada función declara un contrato y el compilador demuestra matemáticamente que se cumple, hasta el binario. La idea: verificar código de IA que ya no da tiempo a revisar.",
+   "p": [
+    "Rattle: lenguaje de Anthropic en research preview",
+    "Cada función define qué recibe y qué promete devolver",
+    "El compilador exige prueba formal hasta los bytes del ejecutable",
+    "Motivo: la IA genera más código del que podemos revisar"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-21T18:55:53Z"
+  },
+  "tQT2NSGckb0": {
+   "t": "Ola de ciberataques + nuevo lenguaje de programación + Anthropic nerfea Opus + la IA puede espiarte",
+   "ch": "midudev",
+   "at": "2026-12-21T09:20:28+00:00",
+   "s": "Repaso de noticias de midudev: una ola de ciberataques, el nuevo lenguaje de programación de Anthropic (Rattle), quejas de que Anthropic habría rebajado el rendimiento de Claude Opus y riesgos de privacidad por los que la IA podría espiar a usuarios.",
+   "p": [
+    "Ola reciente de ciberataques",
+    "Rattle, nuevo lenguaje experimental de Anthropic",
+    "Polémica sobre un posible 'nerfeo' de Claude Opus",
+    "Riesgos de privacidad: la IA podría espiarte"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-21T18:55:53Z"
+  },
   "mu7fZ-MOf4Q": {
    "t": "Day in the life of running an AI startup in New York",
    "ch": "Garret Flower",
@@ -1579,8 +1609,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 1,
+  "nuevos": 2,
   "pendientes": 0,
-  "notas": "Transcripción no accesible (WebFetch sin permiso); 1 resumen con título/descripción."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 2 resúmenes con título/descripción."
  }
 }
