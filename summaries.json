@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-20T18:56:02Z",
+ "updated": "2026-12-21T06:55:48Z",
  "items": {
+  "mu7fZ-MOf4Q": {
+   "t": "Day in the life of running an AI startup in New York",
+   "ch": "Garret Flower",
+   "at": "2026-12-20T19:30:15+00:00",
+   "s": "Short de Garret Flower que muestra un día en su vida como fundador de una startup de IA en Nueva York. No hay descripción ni transcripción, así que no se conocen las herramientas o conclusiones concretas.",
+   "p": [
+    "Formato «un día en la vida» de un fundador de IA",
+    "Ambientado en Nueva York",
+    "Resumen basado solo en el título"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-21T06:55:48Z"
+  },
   "8m89zd891xo": {
    "t": "Everything I Hate About T3 Code",
    "ch": "Theo - t3.gg",
@@ -1565,8 +1579,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 3,
+  "nuevos": 1,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso de WebFetch no concedido): resúmenes basados en título y descripción."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 1 resumen con título/descripción."
  }
 }
