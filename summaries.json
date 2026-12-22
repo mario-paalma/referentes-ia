@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-22T06:56:02Z",
+ "updated": "2026-12-22T18:56:10Z",
  "items": {
+  "e8V4A3G0cnQ": {
+   "t": "What if hiring wasn't the bottleneck? #Shorts",
+   "ch": "Garret Flower",
+   "at": "2026-12-22T15:09:41+00:00",
+   "s": "Short promocional sobre los 'AI Delegate': agentes de IA que actúan en nombre de un negocio para que contratar personal deje de ser el cuello de botella al crecer.",
+   "p": [
+    "Plantea qué haría tu negocio si contratar no limitara el crecimiento",
+    "Propone un 'AI Delegate' que actúa por la empresa para escalar"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-22T18:56:10Z"
+  },
+  "q3SOAWtNSu0": {
+   "t": "OpenAI tiene un nuevo modelo... y no puedes usarlo",
+   "ch": "midudev",
+   "at": "2026-12-22T14:44:12+00:00",
+   "s": "midudev analiza GPT-Ada, el modelo más potente de OpenAI, que solo estará disponible para empresas e investigadores del programa OpenAI Voyager. Repasa sus demos y benchmarks y se pregunta si se acaba tener la mejor IA por suscripción.",
+   "p": [
+    "Demos: núcleo RISC-V que arranca Linux, escena de rally en Blender y juego 3D en dos semanas",
+    "Escribió un motor de JavaScript en Rust en dos días",
+    "Acceso restringido vía OpenAI Voyager, no por suscripción",
+    "También comenta vídeo con código de Higgsfield y un clon de Apple Notes en 50 min"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-22T18:56:10Z"
+  },
+  "ezKv7ToxU60": {
+   "t": "Opus is back on top?",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-22T06:33:49+00:00",
+   "s": "Theo prueba Claude Opus 5.6, lanzado hoy por Anthropic, con acceso anticipado, para ver qué puede hacer en programación y si vuelve a situar a Anthropic a la cabeza.",
+   "p": [
+    "Prueba con acceso anticipado de Claude Opus 5.6 de Anthropic",
+    "Pone a prueba sus capacidades de programación",
+    "Plantea si Opus vuelve a ser el mejor modelo"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-22T18:56:10Z"
+  },
+  "JUw0z5xuh14": {
+   "t": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-21T21:21:04+00:00",
+   "s": "Conversación con Louise de Sadeleer sobre cómo marketers y comerciales pueden usar GitHub con agentes de IA: leer un repo, pasárselo a Claude, revisar su calidad y seguridad y publicar uno propio para atraer clientes.",
+   "p": [
+    "Un repo es una carpeta con código, skills, prompts o markdown",
+    "Pega la URL del repo en Claude y pregúntale cómo usarlo",
+    "Revisa estrellas, issues, mantenimiento y requisitos antes de instalar",
+    "Una herramienta gratis ligada a una tendencia en X da distribución"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-22T18:56:10Z"
+  },
+  "LUknbl8bMIQ": {
+   "t": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+   "ch": "Cole Medin",
+   "at": "2026-12-21T20:42:06+00:00",
+   "s": "Cole Medin explica por qué muchos agentes pasan las evals por respuesta y aun así frustran al cliente, y enseña a evaluar la conversación completa con una skill para Claude Code, usando trazas de Langfuse; a gran escala muestra Conviva.",
+   "p": [
+    "Las evals por turno no detectan que el cliente repita, corrija o abandone",
+    "Analiza un agente de ejemplo trazado en Langfuse",
+    "Ofrece una skill 'agent-experience' para Claude Code",
+    "Para gran volumen, Agent Experience Insights de Conviva (colaboración)"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-22T18:56:10Z"
+  },
   "_sj8ACzU7-8": {
    "s": "Short del podcast Cheeky Pint (de Stripe) con un fragmento sobre lo que, según Meta, les falta a otros laboratorios de IA. La descripción no detalla el argumento concreto.",
    "p": [
@@ -1637,8 +1709,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 2,
+  "nuevos": 5,
   "pendientes": 0,
-  "notas": "Transcripción no accesible (WebFetch sin permiso); 2 resúmenes con título/descripción. Feeds con 503: Startup Ideas Podcast, DotCSV, Cole Medin, midudev."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 5 resúmenes con título/descripción."
  }
 }
