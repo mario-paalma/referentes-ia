@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-21T18:55:53Z",
+ "updated": "2026-12-22T06:56:02Z",
  "items": {
+  "_sj8ACzU7-8": {
+   "s": "Short del podcast Cheeky Pint (de Stripe) con un fragmento sobre lo que, según Meta, les falta a otros laboratorios de IA. La descripción no detalla el argumento concreto.",
+   "p": [
+    "Clip corto del podcast Cheeky Pint, producido por Stripe",
+    "Tema: la visión de Meta sobre carencias de otros laboratorios de IA",
+    "Sin transcripción: detalle del argumento no disponible"
+   ],
+   "f": "short",
+   "t": "What Meta thinks other labs are missing",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-21T19:00:02+00:00",
+   "src": "descripcion",
+   "ts": "2026-12-22T06:56:02Z"
+  },
+  "4I3xRJ5xwtA": {
+   "s": "Theo comenta que se ha cumplido la predicción de Dario Amodei (Anthropic) de que los agentes escribirían el 90% del código, y analiza qué supone para la programación y los desarrolladores.",
+   "p": [
+    "Retoma la predicción de Dario Amodei de hace dos años sobre el 90% del código",
+    "Sostiene que la mayoría del código ya lo escriben agentes de IA",
+    "Reflexiona sobre el impacto en el oficio de programar"
+   ],
+   "f": "noticias",
+   "t": "It finally happened...",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-21T18:43:19+00:00",
+   "src": "descripcion",
+   "ts": "2026-12-22T06:56:02Z"
+  },
   "k2YUvrvLItk": {
    "t": "¡Nuevo lenguaje de programación: Rattle! 🐍\n\nEs de Anthropic, los creadores de Claude.\n\nCada función",
    "ch": "midudev",
@@ -1611,6 +1639,6 @@
   "ok": true,
   "nuevos": 2,
   "pendientes": 0,
-  "notas": "Transcripción no accesible (WebFetch sin permiso); 2 resúmenes con título/descripción."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 2 resúmenes con título/descripción. Feeds con 503: Startup Ideas Podcast, DotCSV, Cole Medin, midudev."
  }
 }
