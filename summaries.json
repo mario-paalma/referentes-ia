@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-23T06:56:03Z",
+ "updated": "2026-12-23T18:56:22Z",
  "items": {
+  "AoGPb2Ofdrw": {
+   "t": "Do you need to be technical to build an app?",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-23T01:00:31+00:00",
+   "s": "Fragmento de la charla con Louise de Sadeleer: no hace falta ser técnico para crear una app, porque agentes como Claude permiten a marketers y comerciales construir y compartir sus propias herramientas.",
+   "p": [
+    "Perfiles de marketing y ventas están cerca del cliente y pueden crear herramientas",
+    "Claude hace de puente para quien no programa",
+    "Ejemplo: herramienta propia para recortar episodios largos en clips"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
+  },
+  "FD9kC7JXLj4": {
+   "t": "Don't know how publish your project to GitHub just ask Claude to do it",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-22T23:00:37+00:00",
+   "s": "Clip del episodio con Louise de Sadeleer sobre GitHub para no programadores: si no sabes publicar tu proyecto, puedes pedir a Claude que escriba el README y lo suba a GitHub por ti.",
+   "p": [
+    "Claude puede redactar el README del proyecto",
+    "También puede publicar el repositorio en GitHub",
+    "Un buen README y perfil atraen usuarios, empleadores e inversores"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
+  },
+  "SPEqYSJbp8s": {
+   "t": "Want to use a GitHub repo but don't know how? just ask claude",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-22T21:00:17+00:00",
+   "s": "Clip del episodio con Louise de Sadeleer: para usar un repositorio de GitHub basta con pegar su URL en Claude y preguntarle qué hacer, revisando antes calidad y seguridad.",
+   "p": [
+    "Un repo es una carpeta con código, skills, prompts u otros archivos",
+    "Pega la URL en Claude y pídele instrucciones",
+    "Mira estrellas, issues abiertos, mantenimiento y requisitos de pago"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
+  },
   "NIF_Wiexz4c": {
    "s": "midudev presenta Claude Opus 5.6 con una escena de una ardilla en un bosque generada solo con unas 2.500 líneas de Python escritas por el modelo con un único prompt, tras más de 10 horas en esfuerzo máximo. También menciona la llegada de Sonnet 5.6.",
    "p": [
@@ -16,6 +58,20 @@
    "at": "2026-12-22T19:04:23+00:00",
    "ts": "2026-12-23T06:56:03Z"
   },
+  "grV8pLFMx3g": {
+   "t": "Open Sourcing is great way to grow your app",
+   "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
+   "at": "2026-12-22T18:56:18+00:00",
+   "s": "Clip del episodio con Louise de Sadeleer: publicar como open source una herramienta gratuita es una vía para dar a conocer un producto y atraer clientes.",
+   "p": [
+    "Un repo gratuito puede traer clientes al negocio",
+    "Crear una herramienta ligada a una tendencia en X da distribución",
+    "GitHub como habilidad clave para 2027 según el presentador"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
+  },
   "1AcIFwhkWhM": {
    "s": "midudev analiza la ola de ciberataques en España (Renfe, Redsys, Hacienda, DGT, LaLiga), cómo pudo filtrarse el CVV de medio millón de tarjetas y el papel de la IA en el récord de vulnerabilidades. Critica la falta de transparencia y multas, y pide registro público y compensaciones.",
    "p": [
@@ -30,6 +86,35 @@
    "ch": "UC8LeXCWOalN8SxlrPcG-PaQ",
    "at": "2026-12-22T18:30:37+00:00",
    "ts": "2026-12-23T06:56:03Z"
+  },
+  "pNbU_2ptEfI": {
+   "t": "The government shut down my business idea...",
+   "ch": "UCuyIbwg4OA1WFiyPr5BnYvw",
+   "at": "2026-12-22T18:00:35+00:00",
+   "s": "Garret Flower cuenta que tras estudiar contabilidad intentó montar el primer parque solar de Irlanda, pero el gobierno lo rechazó alegando falta de sol; después una empresa alemana invirtió 500 millones en ese mismo terreno.",
+   "p": [
+    "Idea rechazada por la administración con un argumento erróneo",
+    "Una empresa alemana invirtió luego 500 M en la misma parcela",
+    "Pregunta a la audiencia por ideas que les dijeron que no funcionarían"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
+  },
+  "DUvM458rSL4": {
+   "t": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+   "ch": "UCbfYPyITQ-7l4upoX8nvctg",
+   "at": "2026-12-22T17:09:08+00:00",
+   "s": "Two Minute Papers comenta un preprint publicado por OpenAI el 19 de diciembre sobre la conjetura de Birch y Swinnerton-Dyer para curvas elípticas sobre los racionales, uno de los Problemas del Milenio dotados con un millón de dólares.",
+   "p": [
+    "Preprint de OpenAI en su repositorio de matemáticas en GitHub",
+    "Tema: conjetura de Birch y Swinnerton-Dyer (curvas elípticas sobre Q)",
+    "Es un Problema del Milenio con premio de un millón de dólares",
+    "Resumen basado solo en título y descripción"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-23T18:56:22Z"
   },
   "e8V4A3G0cnQ": {
    "t": "What if hiring wasn't the bottleneck? #Shorts",
@@ -1739,8 +1824,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 2,
+  "nuevos": 6,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): resúmenes desde la descripción. videos.json con 10 canales fallidos por HTTP 503."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 6 resúmenes salen de título y descripción."
  }
 }
