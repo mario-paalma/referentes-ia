@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-23T18:56:22Z",
+ "updated": "2026-12-24T06:56:19Z",
  "items": {
+  "UWYktifEeEc": {
+   "t": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-23T21:00:07+00:00",
+   "s": "Clase en solitario sobre cómo trabajar con agentes de IA (Claude, Codex, Gemini): en qué se diferencian de un chatbot y qué construir alrededor del modelo. Defiende que los resultados dependen del entorno: briefs, memoria, skills, evals y tareas programadas.",
+   "p": [
+    "Mismos modelos dan resultados distintos según el contexto que se les da",
+    "Claves: delegar bien, dar memoria, skills, evals y ejecuciones programadas",
+    "Demasiadas reglas ralentizan al agente; los límites de seguridad, en código",
+    "Propone un plan de 20 minutos para empezar y otro de tres semanas"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "1hGUB4SjSA0": {
+   "t": "Ante las brechas y vulnerabilidades que están asolando España y otros paises... \n\nLlega la solución",
+   "ch": "midudev",
+   "at": "2026-12-23T19:03:49+00:00",
+   "s": "Short irónico sobre la ola de brechas de seguridad en España: comenta una propuesta real de que ciertas páginas web tengan horario de apertura como medida de protección.",
+   "p": [
+    "Critica con humor una medida de ciberseguridad basada en horarios web",
+    "Contexto: brechas y vulnerabilidades recientes en España"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "2Ny67SAw7JA": {
+   "t": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+   "ch": "midudev",
+   "at": "2026-12-23T19:00:24+00:00",
+   "s": "midudev crea 'The Last Xmas', una película interactiva navideña de zombis: GPT-6.3-Astra le ayuda con guion y escenas y los vídeos salen de Muse Video 2 (Higgsfield). Explica cómo la programó, cuánto costó y cómo mantener la continuidad entre escenas.",
+   "p": [
+    "Compara Muse Video 2 con Seedance, Kling, Wan y MiniMax",
+    "Genera vídeo e imagen desde Claude Code y Codex con el MCP de Higgsfield",
+    "Usa Video Extend para dar continuidad entre escenas",
+    "Toma como referencia el formato de Black Mirror: Bandersnatch"
+   ],
+   "f": "tutorial",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "ogCP_rpWhUU": {
+   "t": "Mark's first message to Alex Wang",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-23T19:00:00+00:00",
+   "s": "Fragmento del podcast Cheeky Pint (Stripe) sobre el primer mensaje que Mark envió a Alex Wang, el fundador de Scale AI, para contactar con él.",
+   "p": [
+    "Anécdota sobre cómo empezó la relación entre Mark y Alex Wang",
+    "Extracto corto del podcast Cheeky Pint de Stripe"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "so5A6pXcFi8": {
+   "t": "What will your business do with time AI frees up?",
+   "ch": "Garret Flower",
+   "at": "2026-12-23T18:15:17+00:00",
+   "s": "Short que plantea qué harán las empresas con el tiempo que liberan los 'AI Delegates' al encargarse de tareas rutinarias.",
+   "p": [
+    "Los delegados de IA asumen tareas repetitivas del negocio",
+    "Pregunta abierta: a qué dedicar el tiempo liberado"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "3WUUP6vLi9A": {
+   "t": "Anthropic creó su propio lenguaje de programación.",
+   "ch": "midudev",
+   "at": "2026-12-23T16:00:14+00:00",
+   "s": "midudev presenta Rattle, el lenguaje de investigación de Anthropic inspirado en Rust que permite verificar matemáticamente que un programa cumple su especificación mediante contratos. También enseña Bob, un motor 3D para agentes de ~1 MB, y advierte que no es para producción.",
+   "p": [
+    "Contratos con requires y ensures para verificar el código",
+    "Compilador que se compila a sí mismo; aún experimental",
+    "Anthropic lo justifica porque la IA escribe cada vez más código",
+    "Bob, motor 3D para agentes hecho en Rattle, frente a Blender"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
+  "Ucphgl14Iok": {
+   "t": "Meet Margo: an AI Delegate for marketing",
+   "ch": "Garret Flower",
+   "at": "2026-12-23T15:15:38+00:00",
+   "s": "Short que presenta a Margo, un 'AI Delegate' de marketing que prepara presentaciones y material, y sigue tendencias y competidores para la marca.",
+   "p": [
+    "Margo genera presentaciones y material de marketing",
+    "Vigila tendencias y competencia de la marca"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-24T06:56:19Z"
+  },
   "AoGPb2Ofdrw": {
    "t": "Do you need to be technical to build an app?",
    "ch": "UCPjNBjflYl0-HQtUvOx0Ibw",
@@ -1824,8 +1921,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 6,
+  "nuevos": 7,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 6 resúmenes salen de título y descripción."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 7 resúmenes salen de título y descripción."
  }
 }
