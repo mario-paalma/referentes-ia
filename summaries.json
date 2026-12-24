@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-24T06:56:19Z",
+ "updated": "2026-12-24T18:56:14Z",
  "items": {
+  "vndWIXZtD1A": {
+   "t": "How I'm Using My 2x Claude Usage Bonus",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-24T16:46:30+00:00",
+   "s": "Theo explica cómo aprovechar la promoción de uso doble de Claude que Anthropic ofrece hasta Año Nuevo. Repasa en qué tareas de programación conviene gastar ese margen extra antes de que termine.",
+   "p": [
+    "Anthropic duplica el uso de Claude hasta Año Nuevo",
+    "Ideas para exprimir el límite extra en trabajo de código",
+    "Promoción temporal: conviene usarla antes de que acabe"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-24T18:56:14Z"
+  },
+  "sv32lXG0BRQ": {
+   "t": "OpenAI's AI Took On A Million Dollar Math Problem",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-24T16:44:59+00:00",
+   "s": "Short de Two Minute Papers sobre un modelo de OpenAI que se enfrenta a un problema matemático con premio de un millón de dólares. Sin descripción: solo consta el título.",
+   "p": [
+    "Un modelo de OpenAI aborda un problema matemático del millón",
+    "Formato Short; detalles no disponibles en la descripción"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-24T18:56:14Z"
+  },
+  "3oZgQfKyVsI": {
+   "t": "Anthropic limita a Claude (menos para ellos)",
+   "ch": "midudev",
+   "at": "2026-12-24T15:00:06+00:00",
+   "s": "midudev analiza la decisión de Anthropic de impedir usar Claude para investigar o entrenar otros modelos de IA, mientras sus modelos internos no tienen ese límite. Critica el argumento de que «es su producto» y comenta la licencia MIT-NC, que excluye a Anthropic.",
+   "p": [
+    "Anthropic restringe usar Claude para entrenar o investigar modelos",
+    "Sus modelos internos quedan fuera de esas restricciones",
+    "Rebate el argumento «es su producto, pueden hacer lo que quieran»",
+    "Licencia MIT-NC: MIT para todos salvo Anthropic; no es open source"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-24T18:56:14Z"
+  },
   "UWYktifEeEc": {
    "t": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
    "ch": "The Startup Ideas Podcast",
@@ -1921,8 +1963,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 7,
+  "nuevos": 3,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 7 resúmenes salen de título y descripción."
+  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 3 resúmenes salen de título y descripción."
  }
 }
