@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:56:20Z",
+ "updated": "2026-12-25T18:50:58Z",
  "items": {
   "0m_ksWy_J9c": {
    "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
@@ -2006,8 +2006,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 3,
+  "nuevos": 0,
   "pendientes": 0,
-  "notas": "Sin acceso a youtubetotranscript.com (permiso no concedido): los 3 resúmenes salen de título y descripción; el short de DeepSeek no tenía descripción."
+  "notas": "Sin vídeos nuevos en los últimos 10 días pendientes de resumir; videos.json al día."
  }
 }
