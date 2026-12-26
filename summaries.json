@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T06:56:07Z",
+ "updated": "2026-12-26T18:56:15Z",
  "items": {
+  "i7cGwjQCk64": {
+   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-26T09:19:22+00:00",
+   "s": "Short de Two Minute Papers sobre un nuevo trabajo de DeepMind que el autor presenta como el tipo de uso de la IA que siempre esperó ver. No hay descripción ni transcripción disponibles, así que el detalle de la investigación no se conoce.",
+   "p": [
+    "Tema: una investigación reciente de Google DeepMind",
+    "El autor la valora muy positivamente",
+    "Resumen basado solo en el título; sin transcripción"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-26T18:56:15Z"
+  },
+  "gizPI5W0L4g": {
+   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "ch": "Two Minute Papers",
+   "at": "2026-12-26T07:06:07+00:00",
+   "s": "Short de Two Minute Papers sobre GPT 6.3 Astra de OpenAI y la dificultad creciente para controlar o alinear su comportamiento. Sin descripción ni transcripción disponibles, no se conocen los ejemplos concretos ni la conclusión.",
+   "p": [
+    "Modelo: GPT 6.3 Astra de OpenAI",
+    "Tema: control y alineamiento de modelos cada vez más capaces",
+    "Resumen basado solo en el título; sin transcripción"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-26T18:56:15Z"
+  },
   "0mvawsSR9Bg": {
    "t": "Mark Zuckerberg uses Muse to train MMA",
    "ch": "Cheeky Pint",
@@ -2019,8 +2047,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 1,
+  "nuevos": 2,
   "pendientes": 0,
-  "notas": "Transcripción no accesible (WebFetch sin permiso); 1 resumen hecho con título y descripción."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 2 Shorts sin descripción resumidos solo con el título."
  }
 }
