@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-25T18:50:58Z",
+ "updated": "2026-12-26T06:56:07Z",
  "items": {
+  "0mvawsSR9Bg": {
+   "t": "Mark Zuckerberg uses Muse to train MMA",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-25T19:00:03+00:00",
+   "s": "Short del podcast Cheeky Pint (de Stripe) en el que se cuenta que Mark Zuckerberg usa Muse para entrenar MMA. Sin transcripción disponible; el resumen se basa solo en el título.",
+   "p": [
+    "Mark Zuckerberg y su uso de Muse en el entrenamiento de MMA",
+    "Fragmento corto del podcast Cheeky Pint, producido por Stripe"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-26T06:56:07Z"
+  },
   "0m_ksWy_J9c": {
    "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
    "ch": "Two Minute Papers",
@@ -2006,8 +2019,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 0,
+  "nuevos": 1,
   "pendientes": 0,
-  "notas": "Sin vídeos nuevos en los últimos 10 días pendientes de resumir; videos.json al día."
+  "notas": "Transcripción no accesible (WebFetch sin permiso); 1 resumen hecho con título y descripción."
  }
 }
