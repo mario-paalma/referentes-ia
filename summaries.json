@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-29T06:50:54Z",
+ "updated": "2026-12-29T18:56:19Z",
  "items": {
+  "_yxRkmcomOk": {
+   "t": "Bun quiere sustituir a todas tus herramientas",
+   "ch": "midudev",
+   "at": "2026-12-29T15:15:37+00:00",
+   "s": "Repaso a Bun 1.5, que suma comprobador de tipos, linter, formateador y compilador para TypeScript, comparado con TypeScript, ESLint y Prettier. Midudev ve su punto débil en el despliegue a producción. También trata TypeScript 7.1 y novedades de Safari 27.3.",
+   "p": [
+    "Bun 1.5 quiere sustituir a TypeScript, ESLint y Prettier en una sola herramienta",
+    "Claude Code se beneficia de compilarse con Bun",
+    "Pega principal de Bun: llevarlo a producción",
+    "TypeScript 7.1 trae content mappers para tipar archivos de Astro, Vue o SQL"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-29T18:56:19Z"
+  },
+  "VRpBVit33pI": {
+   "t": "🩸 Blood: el nuevo lenguaje de programación de los creadores de OpenCode.\n\nLleva una semana publicad",
+   "ch": "midudev",
+   "at": "2026-12-29T14:34:16+00:00",
+   "s": "Short sobre Blood, lenguaje de los creadores de OpenCode que supera 21.000 estrellas en una semana. Muestra proyectos hechos con él (cliente de Spotify de 7 MB, navegador sin Chromium, DOOM). Frente a Rust, en pruebas externas suele empatar o perder; está en pre-alfa.",
+   "p": [
+    "Blood viene del equipo de OpenCode y crece muy rápido en GitHub",
+    "Proyectos de ejemplo: Bloodify, Hemoglobin, BLOOM y Bloodshot",
+    "Más rápido que Rust según sus creadores; en pruebas externas no siempre",
+    "Pre-alfa: para experimentar, no para producción"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-29T18:56:19Z"
+  },
+  "2El36Mm0i5I": {
+   "t": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
+   "ch": "midudev",
+   "at": "2026-12-29T09:57:44+00:00",
+   "s": "Resumen de noticias de programación e IA de midudev: un hackeo que afecta a Google, críticas de privacidad sobre Claude, el uso de Rust en el ecosistema de React y el nuevo lenguaje Blood. Sin descripción detallada; resumen basado en el título.",
+   "p": [
+    "Noticia sobre un hackeo relacionado con Google",
+    "Polémica de privacidad en torno a Claude",
+    "React apostará por herramientas en Rust",
+    "Presentación del lenguaje Blood"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-29T18:56:19Z"
+  },
+  "iG5mGnMM0zc": {
+   "t": "Please stop using SSH",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-29T00:20:40+00:00",
+   "s": "Theo cuestiona si SSH sigue teniendo sentido como estándar ahora que los agentes de IA escriben la mayor parte del código. Plantea cómo cambia el acceso a máquinas remotas en flujos de trabajo con agentes. Resumen basado en la descripción.",
+   "p": [
+    "SSH ha sido el estándar de acceso remoto durante años",
+    "Los agentes de código cambian cómo se trabaja con servidores",
+    "Theo defiende dejar de depender de SSH en el día a día"
+   ],
+   "f": "explicacion",
+   "src": "descripcion",
+   "ts": "2026-12-29T18:56:19Z"
+  },
+  "ITJs0RaRNEc": {
+   "t": "AI Agents for Marketing FULL COURSE (2027)",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-28T23:00:14+00:00",
+   "s": "Cody Schneider (Graphed) muestra cómo crear software de marketing propio con un agente de código instalando skills: estudio de anuncios UGC, espía de anuncios, enriquecimiento de leads y un empleado de marketing con IA en Slack. Defiende herramientas flexibles mientras cambian modelos y harnesses.",
+   "p": [
+    "Las skills de marketing permiten instalar software completo con un agente",
+    "Demos: anuncios UGC con IA, ad spy, enriquecimiento de leads",
+    "Un 'empleado IA' de marketing integrado en Slack",
+    "Propone el rol de marketing engineer como salida profesional"
+   ],
+   "f": "podcast",
+   "src": "descripcion",
+   "ts": "2026-12-29T18:56:19Z"
+  },
   "l1KH7jmTB3w": {
    "t": "Why Mark Zuckerberg wants his employees to fight",
    "ch": "Cheeky Pint",
@@ -2088,8 +2162,8 @@
  },
  "last_run": {
   "ok": true,
-  "nuevos": 0,
+  "nuevos": 5,
   "pendientes": 0,
-  "notas": "Sin vídeos nuevos pendientes; videos.json actualizado."
+  "notas": "Transcripciones no accesibles (WebFetch sin permiso); los 5 resúmenes se basan en título y descripción."
  }
 }
