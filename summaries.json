@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-30T06:50:54Z",
+ "updated": "2026-12-30T18:56:24Z",
  "items": {
+  "EuJ8WNFwaXE": {
+   "t": "Best thing we've done is adding our agent to slack",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-30T03:00:09+00:00",
+   "s": "Fragmento del episodio con Cody Schneider (Graphed): defiende que integrar su agente de IA de marketing en Slack es lo más útil que han hecho, porque el equipo le pide tareas desde donde ya trabaja.",
+   "p": [
+    "Agente de marketing con IA que vive en Slack",
+    "Pertenece al directorio de skills de marketing de Graphed",
+    "Clip del episodio sobre marketing hecho con agentes"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "eX_L63VC_-M": {
+   "t": "My AI Agent runs my Google Search Ads",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-30T02:00:29+00:00",
+   "s": "Clip con Cody Schneider (Graphed) sobre cómo un agente de IA gestiona sus campañas de anuncios de búsqueda en Google, dentro de su idea de construir software de marketing a medida con agentes de código.",
+   "p": [
+    "Agente de IA que gestiona Google Search Ads",
+    "Software de marketing a medida con agentes de código",
+    "Extracto del episodio con Graphed"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "BVEaHSNR7eE": {
+   "t": "Use AI Agents to scale your UGC marketing",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-30T00:00:23+00:00",
+   "s": "Fragmento con Cody Schneider sobre usar agentes de IA para producir anuncios UGC (contenido estilo usuario) a escala; en el episodio instala en directo un 'UGC ad studio' y se discute si estos anuncios funcionan.",
+   "p": [
+    "Agentes para generar anuncios UGC en volumen",
+    "Herramienta UGC ad studio de Graphed",
+    "Debate sobre si los anuncios UGC con IA dan resultados"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "9bsJENyY1uk": {
+   "t": "Marketing Engineering is the most in demand marketing job",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-29T22:30:04+00:00",
+   "s": "Clip en el que se defiende que el 'marketing engineer', quien construye herramientas de marketing con agentes de código, es hoy el perfil de marketing más demandado.",
+   "p": [
+    "Marketing engineering: marketing más construcción de software",
+    "Agentes de código para crear herramientas propias",
+    "Perfil señalado como el más buscado del sector"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "VFamaT0uaH8": {
+   "t": "¡Han hackeado a Google!",
+   "ch": "midudev",
+   "at": "2026-12-29T22:04:48+00:00",
+   "s": "midudev explica el hackeo confirmado por Google: entre el 24 y 25 de diciembre un atacante accedió a un entorno de pruebas y copió código de Gemini 4 Hydrogen y Carbon. Repasa el aviso 8-K a la SEC, la duda sobre los pesos y advierte de torrents falsos.",
+   "p": [
+    "Acceso a un entorno de pruebas de Google en Navidad",
+    "Afectado código de Gemini 4 Hydrogen y Gemini 4 Carbon",
+    "Alphabet lo notificó a la SEC (8-K); no se sabe si robaron pesos",
+    "Las supuestas descargas de Gemini serán casi seguro estafas"
+   ],
+   "f": "noticias",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "y5oHwVreTn8": {
+   "t": "Claude gave up. I didn't.",
+   "ch": "Theo - t3.gg",
+   "at": "2026-12-29T21:42:57+00:00",
+   "s": "Theo intenta que agentes de IA como Claude aceleren un 80% T3 Code, pero solo logran un 30% y con concesiones; acaba optimizándolo él mismo leyendo el código. Conclusión: los agentes aún se quedan cortos en optimización profunda.",
+   "p": [
+    "Objetivo: T3 Code un 80% más rápido",
+    "Los agentes se quedaron en ~30% con compromisos",
+    "Theo termina el trabajo a mano leyendo el código"
+   ],
+   "f": "prueba",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "EeaX-g7Vlp0": {
+   "t": "Why Mark is the best CEO for Meta",
+   "ch": "Cheeky Pint",
+   "at": "2026-12-29T19:00:03+00:00",
+   "s": "Short del podcast Cheeky Pint (de Stripe) en el que se argumenta por qué Mark Zuckerberg sería el mejor CEO posible para Meta.",
+   "p": [
+    "Defensa de Zuckerberg al frente de Meta",
+    "Clip del podcast Cheeky Pint de Stripe"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
+  "WT8ZdDHtS_8": {
+   "t": "Start this agency in 2027",
+   "ch": "The Startup Ideas Podcast",
+   "at": "2026-12-29T17:23:09+00:00",
+   "s": "Clip con Cody Schneider proponiendo montar en 2027 una agencia de marketing apoyada en agentes de IA y herramientas propias, como las de su directorio de skills de Graphed.",
+   "p": [
+    "Idea de negocio: agencia de marketing con agentes de IA",
+    "Herramientas instalables del directorio de Graphed",
+    "Dirigido a quien vende servicios de marketing"
+   ],
+   "f": "short",
+   "src": "descripcion",
+   "ts": "2026-12-30T18:56:24Z"
+  },
   "_yxRkmcomOk": {
    "t": "Bun quiere sustituir a todas tus herramientas",
    "ch": "midudev",
@@ -2162,8 +2274,8 @@
  },
  "last_run": {
   "ok": false,
-  "nuevos": 0,
+  "nuevos": 8,
   "pendientes": 0,
-  "notas": "videos.json (06:02 UTC) llegó sin vídeos: los 12 feeds de YouTube fallaron con HTTP 503. Sin candidatos."
+  "notas": "WebFetch a youtubetotranscript.com bloqueado (permiso sin respuesta): todos los resúmenes hechos con título y descripción."
  }
 }
