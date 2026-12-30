@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:56:19Z",
+ "updated": "2026-12-30T06:50:54Z",
  "items": {
   "_yxRkmcomOk": {
    "t": "Bun quiere sustituir a todas tus herramientas",
@@ -2161,9 +2161,9 @@
   }
  },
  "last_run": {
-  "ok": true,
-  "nuevos": 5,
+  "ok": false,
+  "nuevos": 0,
   "pendientes": 0,
-  "notas": "Transcripciones no accesibles (WebFetch sin permiso); los 5 resúmenes se basan en título y descripción."
+  "notas": "videos.json (06:02 UTC) llegó sin vídeos: los 12 feeds de YouTube fallaron con HTTP 503. Sin candidatos."
  }
 }
